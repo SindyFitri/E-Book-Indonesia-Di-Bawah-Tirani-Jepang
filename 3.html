@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3: Transformasi Pemerintahan pada Masa Pendudukan Jepang — Indonesia di Bawah Tirani Jepang</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; line-height:1.7; color:#333; background:#f5f5f5; }
+    a { color:#DC143C; }
+    .topnav { background:linear-gradient(135deg,#8B0000,#DC143C); padding:1rem 2rem; position:sticky; top:0; z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.3); }
+    .topnav .brand { color:#FFD700; font-weight:700; letter-spacing:2px; text-align:center; font-size:.9rem; margin-bottom:.4rem; }
+    .topnav ul { list-style:none; display:flex; justify-content:center; flex-wrap:wrap; gap:1.5rem; }
+    .topnav a { color:#fff; text-decoration:none; font-weight:500; }
+    .topnav a:hover { color:#FFD700; }
+    .chapter-banner { background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)), url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1200') center/cover; color:#fff; text-align:center; padding:3.5rem 1.5rem; }
+    .chapter-banner .label { background:#DC143C; color:#fff; padding:.3rem 1rem; border-radius:20px; font-size:.85rem; letter-spacing:1px; }
+    .chapter-banner h1 { font-size:2.4rem; margin:1rem 0 .5rem; color:#FFD700; text-shadow:2px 2px 4px rgba(0,0,0,.6); }
+    .chapter-banner p { max-width:800px; margin:0 auto; font-style:italic; }
+    .nav-buttons { text-align:center; margin:1.5rem 0; }
+    .btn { display:inline-block; padding:.7rem 1.5rem; border:none; border-radius:5px; text-decoration:none; font-weight:700; cursor:pointer; margin:.3rem; transition:all .3s; font-size:1rem; }
+    .btn-primary { background:#DC143C; color:#fff; }
+    .btn-primary:hover { background:#8B0000; transform:translateY(-2px); }
+    .btn-gold { background:#FFD700; color:#8B0000; }
+    .btn-gold:hover { background:#fff; }
+    .btn-outline { background:transparent; border:2px solid #DC143C; color:#DC143C; }
+    .btn-outline:hover { background:#DC143C; color:#fff; }
+    .btn-dark { background:#2c2c2c; color:#fff; }
+    .btn-dark:hover { background:#555; }
+    .container { max-width:1000px; margin:0 auto; padding:2rem 1.5rem; }
+    section.content { background:#fff; border-radius:10px; padding:2rem; box-shadow:0 4px 15px rgba(0,0,0,.08); margin-bottom:2rem; }
+    h2 { color:#8B0000; border-bottom:3px solid #DC143C; padding-bottom:.5rem; margin-bottom:1.2rem; font-size:1.7rem; }
+    h3 { color:#DC143C; margin:1.5rem 0 .8rem; font-size:1.25rem; }
+    h4 { color:#8B0000; margin:1.2rem 0 .6rem; }
+    p { margin-bottom:1rem; text-align:justify; }
+    ul, ol { margin:0 0 1rem 1.5rem; }
+    li { margin-bottom:.4rem; }
+    .box { border-radius:8px; padding:1.2rem 1.5rem; margin:1.5rem 0; }
+    .box-video { background:#111; color:#fff; text-align:center; }
+    .box-video .frame { background:#333; border:2px dashed #666; border-radius:8px; padding:2.5rem 1rem; margin:.8rem 0; font-size:1.1rem; }
+    .box-key { background:#fff8e1; border-left:5px solid #FFD700; }
+    .box-key h4 { color:#8B0000; }
+    .box-case { background:#eef6ff; border-left:5px solid #1565C0; }
+    .box-case h4 { color:#0D47A1; }
+    .box-reflect { background:#f3fff3; border-left:5px solid #2E7D32; }
+    .box-reflect h4 { color:#1B5E20; }
+    .box-tip { background:#fff5f5; border-left:5px solid #DC143C; }
+    .box-warn { background:#fdecea; border-left:5px solid #c0392b; }
+    .box-warn h4 { color:#c0392b; }
+    .box-quran { background:linear-gradient(135deg,#e8f5e9,#f1f8e9); border:2px solid #2E7D32; border-radius:10px; padding:1.3rem 1.5rem; margin:1.5rem 0; }
+    .box-quran .arab { font-size:1.5rem; text-align:right; direction:rtl; color:#1B5E20; margin:.5rem 0; line-height:2; }
+    .box-quran .translation { font-style:italic; }
+    .box-quran .source { font-weight:700; color:#2E7D32; font-size:.9rem; }
+    table { width:100%; border-collapse:collapse; margin:1.2rem 0; font-size:.95rem; }
+    th { background:#8B0000; color:#fff; padding:.7rem .8rem; text-align:left; }
+    td { padding:.6rem .8rem; border-bottom:1px solid #eee; vertical-align:top; }
+    tr:nth-child(even) td { background:#faf6f6; }
+    .table-scroll { overflow-x:auto; }
+    .quiz-header { background:linear-gradient(135deg,#8B0000,#DC143C); color:#fff; text-align:center; padding:2rem; border-radius:10px 10px 0 0; }
+    .quiz-header h2 { color:#FFD700; border:none; }
+    .quiz-body { background:#fff; border-radius:0 0 10px 10px; padding:2rem; box-shadow:0 4px 15px rgba(0,0,0,.1); }
+    .quiz-note { background:#fff8e1; border:1px solid #FFD700; border-radius:6px; padding:.8rem 1rem; margin-bottom:1.2rem; font-weight:600; color:#7a5c00; }
+    .fieldset { border:2px solid #eee; border-radius:8px; padding:1.2rem; margin-bottom:1.5rem; }
+    .fieldset legend { font-weight:700; color:#8B0000; padding:0 .6rem; }
+    .form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; }
+    label { font-weight:600; font-size:.9rem; display:block; margin-bottom:.3rem; }
+    input[type=text], input[type=email], input[type=date], select, textarea {
+        width:100%; padding:.6rem .8rem; border:2px solid #ddd; border-radius:6px; font-family:inherit; font-size:.95rem;
+    }
+    input:focus, select:focus, textarea:focus { outline:none; border-color:#DC143C; }
+    .q { margin-bottom:1.3rem; padding-bottom:1rem; border-bottom:1px dashed #ddd; }
+    .q:last-child { border-bottom:none; }
+    .q-text { font-weight:600; margin-bottom:.6rem; }
+    .opt { display:block; padding:.45rem .7rem; margin:.25rem 0; border:2px solid #eee; border-radius:6px; cursor:pointer; transition:.2s; }
+    .opt:hover { background:#fff5f5; border-color:#DC143C; }
+    .opt input { margin-right:.5rem; }
+    textarea { min-height:90px; resize:vertical; }
+    .result-box { background:#f9f9f9; border:2px solid #8B0000; border-radius:10px; padding:1.5rem; text-align:center; margin:1.5rem 0; display:none; }
+    .result-box .big { font-size:2.5rem; font-weight:800; color:#DC143C; }
+    .bar { height:14px; background:#eee; border-radius:7px; overflow:hidden; margin:.4rem 0 1rem; }
+    .bar > div { height:100%; background:linear-gradient(90deg,#DC143C,#FFD700); width:0; transition:width .8s; }
+    .msg { padding:1rem; border-radius:8px; margin:1rem 0; display:none; font-weight:600; }
+    .msg.err { background:#fdecea; color:#c0392b; border:1px solid #c0392b; }
+    .msg.ok { background:#e8f5e9; color:#1B5E20; border:1px solid #2E7D32; }
+    .action-row { text-align:center; }
+    footer { background:#2c2c2c; color:#ccc; text-align:center; padding:1.8rem; margin-top:2rem; }
+    footer a { color:#FFD700; text-decoration:none; }
+    @media(max-width:700px){ .chapter-banner h1{font-size:1.6rem;} h2{font-size:1.4rem;} }
+</style>
+</head>
+<body id="top">
+
+<!-- NAVIGASI -->
+<nav class="topnav">
+    <div class="brand">📖 INDONESIA DI BAWAH TIRANI JEPANG — Venny Sindya Fitri</div>
+    <ul>
+        <li><a href="index.html">🏠 Beranda</a></li>
+        <li><a href="index.html#about">Tentang</a></li>
+        <li><a href="index.html#toc">📚 Daftar Pertemuan</a></li>
+        <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+</nav>
+
+<!-- BANNER BAB -->
+<div class="chapter-banner">
+    <span class="label">BAB 3 — DI BAWAH TIRANI JEPANG</span>
+    <h1>Pertemuan ke-3<br>Transformasi Pemerintahan pada Masa Pendudukan Jepang</h1>
+    <p>Membongkar perubahan struktur politik, pembubaran organisasi pergerakan, pelarangan bahasa Belanda,
+    dan lahirnya organisasi bentukan Jepang yang menjadi "pedang bermata dua" bagi kemerdekaan.</p>
+</div>
+
+<div class="nav-buttons">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Pertemuan</a>
+    <a href="#pendahuluan" class="btn btn-primary">Mulai Membaca</a>
+    <a href="4.html" class="btn btn-gold">Pertemuan Berikutnya →</a>
+</div>
+
+<div class="container">
+
+<!-- PENDAHULUAN -->
+<section class="content" id="pendahuluan">
+    <h2>Pendahuluan</h2>
+    <p>
+        Pertemuan ke-1 dan ke-2 telah mengantar kita memahami <em>mengapa</em> Jepang datang dan <em>bagaimana</em>
+        mereka membangun mesin pemerintahan militer di Nusantara. Pertemuan ketiga ini membawa kita masuk ke
+        inti transformasi: <strong>bagaimana Jepang mengubah wajah politik, budaya, dan organisasi pergerakan
+        Indonesia</strong> — dan bagaimana perubahan itu, secara paradoks, justru mempercepat kematangan
+        identitas nasional.
+    </p>
+    <p>
+        Fokus pertemuan ini adalah empat transformasi besar: (1) <strong>pembubaran seluruh organisasi
+        pergerakan nasional</strong> yang telah tumbuh sejak era Budi Oetomo hingga GAPI; (2) <strong>pelarangan
+        bahasa Belanda</strong> dan pengangkatan bahasa Indonesia sebagai bahasa resmi; (3) <strong>transformasi
+        sistem hukum dan peradilan</strong> dari sipil-kolonial menjadi militer-Jepang; dan (4) <strong>pembentukan
+        organisasi bentukan Jepang</strong> seperti Putera, Jawa Hokokai, dan Masyumi yang menjadi "pedang
+        bermata dua" — di satu sisi alat propaganda Jepang, di sisi lain wadah bagi tokoh nasional untuk
+        mendekati rakyat.
+    </p>
+    <p>
+        Memahami transformasi ini penting karena ia menjelaskan mengapa Proklamasi 1945 bisa terjadi:
+        Jepang yang datang untuk mengikat, tanpa sadar telah menciptakan infrastruktur politik, bahasa,
+        dan organisasi yang kelak digunakan bangsa Indonesia untuk merdeka. Inilah yang disebut sejarawan
+        <strong>George McTurnan Kahin</strong> sebagai <em>"the unintended consequences of Japanese occupation"</em>
+        — konsekuensi tak sengaja dari pendudukan Jepang.
+    </p>
+</section>
+
+<!-- VIDEO 1 -->
+<section class="content">
+    <h2>🎥 Video: Transformasi Politik di Bawah Pendudukan Jepang</h2>
+    <p>Simak video berikut untuk memahami bagaimana Jepang mengubah wajah politik Indonesia dalam 3,5 tahun.</p>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+    <div class="box box-key">
+        <h4>🔑 Konsep Kunci</h4>
+        <p><strong>Kooperasi vs Non-Kooperasi:</strong> Dua strategi tokoh nasional menghadapi Jepang — bekerja sama dari dalam (Soekarno-Hatta) vs menolak total (Sutan Sjahrir, Amir Sjarifuddin).</p>
+        <p><strong>Pedang Bermata Dua:</strong> Organisasi bentukan Jepang yang di satu sisi melayani kepentingan Jepang, di sisi lain menjadi wadah pergerakan nasional.</p>
+        <p><strong>Seikeirei:</strong> Ritual wajib membungkuk ke arah Istana Kekaisaran Tokyo setiap pagi — simbol penghambaan spiritual yang ditolak banyak ulama.</p>
+        <p><strong>Osamu Seirei No. 1 (1942):</strong> Peraturan yang membubarkan semua organisasi politik dan sosial warisan Belanda.</p>
+    </div>
+</section>
+
+<!-- STUDI KASUS 1 -->
+<section class="content">
+    <h2>📖 Studi Kasus 1: Pembubaran MIAI dan Lahirnya Masyumi</h2>
+    <div class="box box-case">
+        <h4>Kasus: Dari Majelis Islam A'la Indonesia ke Masyumi (1942–1943)</h4>
+        <p>
+            <strong>MIAI (Majelis Islam A'la Indonesia)</strong>, yang didirikan tahun 1937 sebagai wadah
+            bersama organisasi Islam (NU, Muhammadiyah, Persis, dll.), awalnya diizinkan Jepang karena
+            dianggap bisa membantu mobilisasi umat. Namun ketika MIAI mulai menunjukkan sikap kritis —
+            terutama menolak <em>Seikeirei</em> (ritual membungkuk ke arah Kaisar) karena bertentangan
+            dengan akidah Islam — Jepang membubarkannya pada Oktober 1943.
+        </p>
+        <p>
+            Sebagai gantinya, Jepang membentuk <strong>Masyumi (Majelis Syura Muslimin Indonesia)</strong>
+            pada November 1943, dengan harapan lebih mudah dikontrol. Namun Masyumi justru menjadi wadah
+            paling efektif bagi umat Islam untuk berorganisasi, dan setelah kemerdekaan menjadi salah satu
+            partai politik terbesar di Indonesia.
+        </p>
+        <p><strong>Pelajaran:</strong> Niat penguasa untuk mengontrol umat, justru melahirkan kekuatan yang lebih terorganisir. Ini adalah sunnatullah: <em>"Mereka hendak memadamkan cahaya Allah dengan mulut-mulut mereka, tetapi Allah tetap menyempurnakan cahaya-Nya."</em> (QS. At-Taubah [9]: 32).</p>
+    </div>
+    <div class="box box-reflect">
+        <h4>💭 Refleksi untuk Peserta Didik Indonesia</h4>
+        <p>
+            Para ulama dan tokoh Islam pada masa itu memilih jalan <em>kooperasi kritis</em>: bekerja sama
+            dalam hal yang tidak bertentangan dengan agama (pendidikan, sosial), tetapi tegas menolak yang
+            bertentangan dengan akidah (Seikeirei). Sikap ini disebut <em>"at-tawazun"</em> (keseimbangan)
+            dalam Islam — tidak ekstrem menolak semua, tidak pula menerima semua. Sebagai pelajar SMA IT,
+            kita perlu meneladani sikap ini: kritis terhadap pengaruh asing yang merusak akidah, tetapi
+            terbuka terhadap ilmu dan teknologi yang bermanfaat.
+        </p>
+    </div>
+</section>
+
+<!-- 3.1 LANDASAN TEORETIS -->
+<section class="content">
+    <h2>3.1 Landasan Teoretis: Transformasi Politik di Bawah Pendudukan</h2>
+    <p>
+        Transformasi pemerintahan pada masa pendudukan Jepang dapat dianalisis melalui beberapa kerangka
+        teoretis yang menjelaskan dinamika kolaborasi, resistensi, dan nation-building.
+    </p>
+
+    <h3>3.1.1 Teori Kooperasi dan Resistensi (George McTurnan Kahin)</h3>
+    <p>
+        Dalam karya klasiknya <em>"Nationalism and Revolution in Indonesia"</em> (1952), Kahin mengidentifikasi
+        dua strategi utama tokoh nasional menghadapi penjajah:
+    </p>
+    <ul>
+        <li><strong>Kooperasi (Kerja Sama):</strong> Strategi masuk ke dalam struktur kekuasaan untuk memanfaatkan fasilitas yang ada. Dipilih oleh Soekarno, Hatta, Ki Hajar Dewantara, Mas Mansyur. Logikanya: "Daripada Jepang menggunakan orang Jepang yang tidak paham Indonesia, lebih baik kita yang mengisi posisi itu demi rakyat."</li>
+        <li><strong>Non-Kooperasi (Perlawanan):</strong> Strategi menolak segala bentuk kerja sama. Dipilih oleh Sutan Sjahrir, Amir Sjarifuddin, Mohammad Yamin (pada periode tertentu). Logikanya: "Kerja sama dengan penjajah adalah pengkhianatan; kita harus membangun kekuatan bawah tanah."</li>
+    </ul>
+    <p>
+        Kedua strategi ini, menurut Kahin, sama-sama berkontribusi pada kemerdekaan. Kelompok kooperator
+        membangun infrastruktur politik dan massa; kelompok non-kooperator membangun jaringan intelijen
+        dan persiapan ideologis. Ketika <em>vacuum of power</em> terjadi Agustus 1945, keduanya bertemu
+        dalam Proklamasi.
+    </p>
+
+    <h3>3.1.2 Teori Akulturasi dan Asimilasi Budaya</h3>
+    <p>
+        <strong>Akulturasi</strong> adalah proses percampuran dua budaya tanpa menghilangkan budaya asli;
+        <strong>asimilasi</strong> adalah proses peleburan budaya kecil ke budaya besar. Kebijakan Jepang
+        terhadap Indonesia adalah <em>asimilasi paksa</em>: memaksa rakyat mengadopsi budaya Jepang
+        (bahasa, ritual Seikeirei, kalender Showa, hormat ke Tokyo). Namun yang terjadi justru sebaliknya:
+        budaya Indonesia <em>menyerap</em> unsur-unsur Jepang (kata serapan: <em>kaisya, romusha, seikerei</em>)
+        sambil tetap mempertahankan identitas sendiri. Ini membuktikan ketahanan budaya Nusantara.
+    </p>
+
+    <h3>3.1.3 Teori Nation-Building (Benedict Anderson)</h3>
+    <p>
+        Benedict Anderson (1983) dalam <em>"Imagined Communities"</em> berargumen bahwa bangsa adalah
+        <em>komunitas terbayang</em> yang dibentuk melalui bahasa, media, dan institusi bersama. Pendudukan
+        Jepang secara tidak sengaja mempercepat <em>nation-building</em> Indonesia melalui:
+    </p>
+    <ol>
+        <li><strong>Bahasa Indonesia sebagai bahasa resmi</strong> — menciptakan "komunitas terbayang" yang berbicara bahasa yang sama.</li>
+        <li><strong>Pendidikan massal (Kokumin Gakko)</strong> — menciptakan generasi yang melek huruf dan sadar nasional.</li>
+        <li><strong>Organisasi massa (Putera, Jawa Hokokai)</strong> — melatih keterampilan berorganisasi dan berpidato.</li>
+        <li><strong>Pelatihan militer (Peta, Heiho)</strong> — menciptakan kader bersenjata yang loyal kepada tanah air, bukan kepada Jepang.</li>
+    </ol>
+
+    <div class="table-scroll">
+    <table>
+        <tr><th>Teori</th><th>Pencetus</th><th>Inti Penjelasan</th><th>Relevansi dengan Transformasi Jepang</th></tr>
+        <tr><td>Kooperasi vs Resistensi</td><td>George McTurnan Kahin (1952)</td><td>Dua strategi menghadapi penjajah sama-sama berkontribusi pada kemerdekaan</td><td>Soekarno-Hatta (kooperasi) vs Sjahrir (non-kooperasi); keduanya bertemu di Proklamasi</td></tr>
+        <tr><td>Akulturasi & Asimilasi</td><td>Redfield, Linton, Herskovits (1936)</td><td>Proses percampuran budaya akibat kontak</td><td>Jepang memaksa asimilasi, tetapi budaya Indonesia justru menyerap selektif</td></tr>
+        <tr><td>Imagined Communities</td><td>Benedict Anderson (1983)</td><td>Bangsa dibentuk melalui bahasa, media, institusi</td><td>Bahasa Indonesia massal + organisasi bentukan Jepang mempercepat nation-building</td></tr>
+        <tr><td>Pedang Bermata Dua</td><td>Sejarawan Indonesia (Poesponegoro)</td><td>Organisasi bentukan Jepang memiliki fungsi ganda</td><td>Putera & Jawa Hokokai: alat propaganda Jepang sekaligus wadah pergerakan nasional</td></tr>
+        <tr><td>Strukturalisme Politik</td><td>Talcott Parsons (1951)</td><td>Perubahan struktur menghasilkan perubahan fungsi</td><td>Transformasi dari sipil-kolonial ke militer-Jepang mengubah fungsi politik Indonesia</td></tr>
+    </table>
+    </div>
+
+    <div class="box box-quran">
+        <h4>🕌 Dalil: Keteguhan dalam Prinsip di Tengah Tekanan</h4>
+        <div class="arab">فَاسْتَقِمْ كَمَا أُمِرْتَ وَمَنْ تَابَ مَعَكَ وَلَا تَطْغَوْا ۚ إِنَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ</div>
+        <p class="translation">"Maka tetaplah kamu pada jalan yang benar, sebagaimana diperintahkan kepadamu dan (juga) orang yang telah taubat beserta kamu dan janganlah kamu melampaui batas. Sesungguhnya Dia Maha Melihat apa yang kamu kerjakan." <span class="source">(QS. Hud [11]: 112)</span></p>
+        <p>Ayat ini menjadi pegangan bagi tokoh nasional yang memilih jalan kooperasi kritis: tetap pada prinsip (tidak menerima Seikeirei, tidak mengkhianati rakyat), tetapi fleksibel dalam strategi. Rasulullah ﷺ juga bersabda: <em>"Sesungguhnya amal itu tergantung niatnya..."</em> (HR. Bukhari-Muslim) — niat Soekarno-Hatta bekerja sama dengan Jepang adalah untuk rakyat, bukan untuk Jepang; inilah yang membedakan kooperasi dari kolaborasi.</p>
+    </div>
+
+    <div class="box box-quran">
+        <h4>🕌 Dalil: Larangan Menjadikan Penjajah sebagai Pemimpin</h4>
+        <div class="arab">يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا الْيَهُودَ وَالنَّصَارَىٰ أَوْلِيَاءَ ۘ بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ ۚ وَمَنْ يَتَوَلَّهُمْ مِنْكُمْ فَإِنَّهُ مِنْهُمْ</div>
+        <p class="translation">"Hai orang-orang yang beriman, janganlah kamu mengambil orang-orang Yahudi dan Nasrani menjadi pemimpin-pemimpin(mu); sebahagian mereka adalah pemimpin bagi sebahagian yang lain. Barangsiapa di antara kamu mengambil mereka menjadi pemimpin, maka sesungguhnya orang itu termasuk golongan mereka." <span class="source">(QS. Al-Maidah [5]: 51)</span></p>
+        <p>Ayat ini menjadi landasan teologis bagi kelompok non-kooperasi (Sjahrir, Amir Sjarifuddin) yang menolak kerja sama dengan Jepang kafir. Namun ulama seperti Hasyim Asy'ari (NU) dan Mas Mansyur (Muhammadiyah) memberikan fatwa nuanced: kerja sama diperbolehkan selama tidak menyentuh akidah dan tidak mengkhianati umat. Perbedaan ijtihad ini memperkaya khazanah pemikiran Islam Indonesia.</p>
+    </div>
+
+    <div class="box box-key">
+        <h4>📚 Referensi Teoretis</h4>
+        <p>Anderson, B. (1983). <em>Imagined Communities: Reflections on the Origin and Spread of Nationalism</em>. London: Verso.</p>
+        <p>Kahin, G.M. (1952). <em>Nationalism and Revolution in Indonesia</em>. Ithaca: Cornell University Press.</p>
+        <p>Poesponegoro, M.D. & Notosusanto, N. (2008). <em>Sejarah Nasional Indonesia VI</em>. Jakarta: Balai Pustaka.</p>
+        <p>Redfield, R., Linton, R., & Herskovits, M.J. (1936). Memorandum for the Study of Acculturation. <em>American Anthropologist</em>, 38(1), 149-152.</p>
+    </div>
+</section>
+
+<!-- VIDEO 2 -->
+<section class="content">
+    <h2>🎥 Video: Landasan Teoretis Transformasi Politik</h2>
+    <p>Video ini menjelaskan teori kooperasi-resistensi, akulturasi, dan nation-building dalam konteks pendudukan Jepang.</p>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+</section>
+
+<!-- 3.2 PEMBUBARAN ORGANISASI -->
+<section class="content">
+    <h2>3.2 Pembubaran Organisasi Pergerakan Nasional</h2>
+    <p>
+        Salah satu kebijakan paling drastis Jepang adalah <strong>Osamu Seirei No. 1</strong> (Peraturan
+        Pemerintah No. 1) yang dikeluarkan pada Maret 1942, yang <strong>membubarkan semua organisasi
+        politik dan sosial</strong> warisan Hindia Belanda. Kebijakan ini bertujuan melumpuhkan setiap
+        kekuatan independen yang bisa menyaingi kendali Jepang.
+    </p>
+    <div class="table-scroll">
+    <table>
+        <tr><th>Organisasi yang Dibubarkan</th><th>Tahun Berdiri</th><th>Tokoh Utama</th><th>Karakter</th><th>Nasib di Era Jepang</th></tr>
+        <tr><td><strong>Boedi Oetomo</strong></td><td>1908</td><td>Soetomo, Cipto Mangunkusumo</td><td>Nasionalis sekuler, elit Jawa</td><td>Dibubarkan 1942; anggotanya dialihkan ke Putera/Jawa Hokokai</td></tr>
+        <tr><td><strong>Sarekat Islam (PSII)</strong></td><td>1911/1923</td><td>H.O.S. Tjokroaminoto, Abikoesno Tjokrosoejoso</td><td>Islam-nasionalis, massa besar</td><td>Dibubarkan 1942; kader Islam kemudian masuk Masyumi</td></tr>
+        <tr><td><strong>PNI (Partai Nasional Indonesia)</strong></td><td>1927</td><td>Soekarno, Hatta (PNI Baru)</td><td>Nasionalis radikal, non-kooperasi</td><td>Dibubarkan 1942; Soekarno-Hatta "ditarik" ke dalam Putera</td></tr>
+        <tr><td><strong>Parindra</strong></td><td>1935</td><td>Soetomo, Moh. Husni Thamrin</td><td>Nasionalis moderat, kooperasi</td><td>Dibubarkan 1942</td></tr>
+        <tr><td><strong>GAPI</strong></td><td>1939</td><td>Moh. Husni Thamrin, Amir Sjarifuddin</td><td>Gabungan partai, menuntut "Indonesia Berparlemen"</td><td>Dibubarkan 1942; Thamrin wafat dalam tahanan Belanda (sebelum Jepang masuk)</td></tr>
+        <tr><td><strong>MIAI</strong></td><td>1937</td><td>Wondoamiseno, Mas Mansyur</td><td>Wadah bersama organisasi Islam</td><td>Dibubarkan Oktober 1943; diganti Masyumi</td></tr>
+    </table>
+    </div>
+    <p>
+        Pembubaran ini menciptakan <strong>kekosongan politik</strong> yang paradoks: di satu sisi, rakyat
+        kehilangan wadah perjuangan yang telah dibangun puluhan tahun; di sisi lain, kekosongan ini
+        memaksa tokoh-tokoh nasional untuk berpikir lebih kreatif — dan akhirnya melahirkan organisasi
+        baru yang lebih massal dan lebih nasionalis.
+    </p>
+    <div class="box box-case">
+        <h4>📖 Studi Kasus 2: Nasib Amir Sjarifuddin</h4>
+        <p>
+            <strong>Amir Sjarifuddin</strong>, tokoh PSII dan GAPI yang terkenal non-kooperasi, ditangkap
+            Jepang pada 1943 karena diketahui menerima dana dari Belanda (melalui jaringan intelijen) untuk
+            mengorganisir perlawanan bawah tanah. Ia dijatuhi hukuman mati, tetapi dibebaskan setelah
+            Soekarno-Hatta memohon kepada Gunseikan. Setelah bebas, Amir justru <em>berpindah strategi</em>:
+            ia masuk ke dalam organisasi bentukan Jepang (Putera) untuk menggerakkan perlawanan dari dalam.
+            Pasca-kemerdekaan, Amir menjadi Perdana Menteri RI (1947-1948).
+        </p>
+        <p><strong>Pelajaran:</strong> Strategi perjuangan bisa berubah sesuai situasi, tetapi prinsip tetap teguh. Inilah yang dalam fiqih Islam disebut <em>"at-tadarruj"</em> (bertahap) dan <em>"fiqh al-waqi'"</em> (memahami realitas).</p>
+    </div>
+</section>
+
+<!-- 3.3 BAHASA & BUDAYA -->
+<section class="content">
+    <h2>3.3 Pelarangan Bahasa Belanda dan Pengangkatan Bahasa Indonesia</h2>
+    <p>
+        Kebijakan paling revolusioner — dan paling ironis — dari pendudukan Jepang adalah <strong>pelarangan
+        total bahasa Belanda</strong> dan <strong>pengangkatan bahasa Indonesia</strong> sebagai bahasa
+        resmi administrasi, pendidikan, dan media. Kebijakan ini, yang dimaksudkan untuk melumpuhkan
+        warisan Belanda, justru menjadi <em>katalisator terbesar</em> bagi nation-building Indonesia.
+    </p>
+    <h3>3.3.1 Dampak Kebijakan Bahasa</h3>
+    <div class="table-scroll">
+    <table>
+        <tr><th>Aspek</th><th>Era Belanda</th><th>Era Jepang</th><th>Dampak Jangka Panjang</th></tr>
+        <tr><td>Bahasa administrasi</td><td>Belanda (resmi), bahasa daerah (rakyat)</td><td>Bahasa Indonesia & Jepang</td><td>Bahasa Indonesia menjadi bahasa negara pasca-1945</td></tr>
+        <tr><td>Bahasa pendidikan</td><td>Belanda di ELS/HBS; bahasa daerah di Sekolah Desa</td><td>Bahasa Indonesia di Kokumin Gakko</td><td>Generasi 1945 melek huruf berbahasa Indonesia</td></tr>
+        <tr><td>Bahasa media</td><td>Surat kabar berbahasa Belanda & daerah</td><td>Surat kabar berbahasa Indonesia (Asia Raya, Sinar Baru)</td><td>Industri pers Indonesia berkembang</td></tr>
+        <tr><td>Kosakata</td><td>Banyak serapan Belanda (kantor, polisi, kantor pos)</td><td>Serapan Jepang (kaisya, romusha, seikerei, taisho)</td><td>Kosakata Indonesia bertambah; beberapa kata Jepang masih dipakai (mis. "kaigun", "rikugun")</td></tr>
+        <tr><td>Akses ilmu</td><td>Terbatas untuk elite Belanda & pribumi tertentu</td><td>Lebih massal, meski dengan indoktrinasi</td><td>Demokratisasi pengetahuan</td></tr>
+    </table>
+    </div>
+    <p>
+        <strong>Contoh konkret:</strong> sebelum 1942, hanya sekitar <strong>2% penduduk Hindia Belanda</strong>
+        yang bisa berbahasa Belanda. Setelah 3,5 tahun pendudukan Jepang, jutaan rakyat biasa bisa membaca,
+        menulis, dan berpidato dalam bahasa Indonesia. Inilah modal utama yang memungkinkan Proklamasi
+        1945 "didengar" oleh seluruh Nusantara — bukan hanya oleh elite terpelajar.
+    </p>
+    <div class="box box-tip">
+        <h4>💡 Fakta Menarik</h4>
+        <p>
+            Sumpah Pemuda 1928 sudah mencanangkan bahasa Indonesia sebagai bahasa persatuan, tetapi
+            implementasinya lambat di era Belanda. Jepang-lah yang <em>memaksa</em> implementasi itu
+            secara massal — sebuah ironi sejarah: penjajah yang ingin mengikat, justru menggenapi cita-cita
+            Sumpah Pemuda.
+        </p>
+    </div>
+</section>
+
+<!-- 3.4 ORGANISASI BENTUKAN -->
+<section class="content">
+    <h2>3.4 Organisasi Bentukan Jepang: "Pedang Bermata Dua"</h2>
+    <p>
+        Setelah membubarkan semua organisasi pergerakan, Jepang membentuk organisasi baru yang sepenuhnya
+        dikendalikan oleh <em>Gunseikanbu</em>. Namun organisasi-organisasi ini, yang dimaksudkan sebagai
+        alat propaganda dan mobilisasi, justru menjadi <strong>"pedang bermata dua"</strong> — di satu sisi
+        melayani Jepang, di sisi lain menjadi wadah bagi tokoh nasional untuk menggerakkan rakyat.
+    </p>
+    <div class="table-scroll">
+    <table>
+        <tr><th>Organisasi</th><th>Tahun</th><th>Tokoh</th><th>Tujuan Jepang</th><th>Fungsi Nyata bagi Indonesia</th></tr>
+        <tr><td><strong>Gerakan 3A</strong></td><td>1942</td><td>Mr. Syamsuddin</td><td>Propaganda: Nippon Cahaya, Pelindung, Pemimpin Asia</td><td>Gagal total; tidak menyentuh kebutuhan rakyat; dibubarkan 1943</td></tr>
+        <tr><td><strong>Putera</strong> (Pusat Tenaga Rakyat)</td><td>Maret 1943</td><td>4 Serangkai: Soekarno, Hatta, Ki Hajar Dewantara, Mas Mansyur</td><td>Mobilisasi dukungan rakyat untuk Perang Asia Timur Raya</td><td>Wadah paling efektif bagi tokoh nasional untuk mendekati rakyat; Soekarno berpidato di depan ribuan orang; "pedang bermata dua" paling tajam</td></tr>
+        <tr><td><strong>Jawa Hokokai</strong> (Himpunan Kebaktian Jawa)</td><td>Maret 1944</td><td>Soekarno (pemimpin), Jepang (pengendali)</td><td>Mobilisasi total untuk "Perang Suci"; pengganti Putera yang dianggap kurang loyal</td><td>Lebih dikontrol Jepang; namun tetap menjadi wadah latihan berorganisasi; memiliki sayap Fujinkai (wanita), Keibodan (polisi), Seinendan (pemuda)</td></tr>
+        <tr><td><strong>Masyumi</strong> (Majelis Syura Muslimin Indonesia)</td><td>Nov 1943</td><td>Hasyim Asy'ari, Mas Mansyur, Wahid Hasyim</td><td>Mobilisasi umat Islam untuk perang</td><td>Wadah terbesar umat Islam; menjadi partai politik pasca-kemerdekaan; kader-kadernya menjadi tokoh penting (Natsir, Roem, dll.)</td></tr>
+    </table>
+    </div>
+    <h3>3.4.1 Putera: "Pedang Bermata Dua" Paling Tajam</h3>
+    <p>
+        <strong>Putera</strong> adalah contoh paling jelas dari "pedang bermata dua". Jepang berharap 4
+        Serangkai (Soekarno, Hatta, Ki Hajar, Mas Mansyur) bisa memobilisasi rakyat untuk mendukung perang.
+        Namun yang terjadi sebaliknya:
+    </p>
+    <ul>
+        <li>Soekarno menggunakan pidato-pidatonya untuk <em>menanamkan nasionalisme</em>, bukan pro-Jepang.</li>
+        <li>Hatta menggunakan ceramahnya untuk <em>mendidik rakyat tentang pemerintahan modern</em>.</li>
+        <li>Ki Hajar Dewantara menggunakan Putera untuk <em>memperkuat pendidikan nasional</em>.</li>
+        <li>Mas Mansyur menggunakan Putera untuk <em>memperkuat organisasi Islam</em>.</li>
+    </ul>
+    <p>
+        Karena dianggap "terlalu nasionalis", Jepang membubarkan Putera pada Maret 1944 dan menggantinya
+        dengan <strong>Jawa Hokokai</strong> yang lebih dikontrol militer. Namun pada saat itu, benih
+        nasionalisme sudah tertanam terlalu dalam untuk dicabut.
+    </p>
+</section>
+
+<!-- 3.5 TRANSFORMASI HUKUM -->
+<section class="content">
+    <h2>3.5 Transformasi Sistem Hukum dan Peradilan</h2>
+    <p>
+        Pendudukan Jepang juga mengubah sistem hukum warisan Belanda. Beberapa perubahan penting:
+    </p>
+    <ul>
+        <li><strong>Raad van Justitie</strong> (pengadilan sipil Belanda) dihapus; diganti <strong>Saiko Hooin</strong> (Mahkamah Agung versi Jepang).</li>
+        <li><strong>Hukum adat</strong> sebagian dipertahankan untuk perkara perdata rakyat kecil.</li>
+        <li><strong>Hukum militer Jepang</strong> berlaku untuk perkara pidana berat; hukuman mati mudah dijatuhkan.</li>
+        <li><strong>Kempetai</strong> (polisi militer Jepang) memiliki kekuasaan luar biasa: menangkap, menginterogasi, dan menghukum tanpa proses peradilan sipil.</li>
+        <li><strong>Keibodan</strong> (organisasi polisi bantu) melibatkan rakyat biasa dalam pengawasan — cikal bakal Hansip.</li>
+    </ul>
+    <div class="box box-warn">
+        <h4>⚠️ Kempetai: Momok yang Ditakuti</h4>
+        <p>
+            <strong>Kempetai</strong> adalah polisi militer Jepang yang terkenal kejam. Mereka memiliki
+            jaringan intelijen di setiap <em>tonarigumi</em>, bisa menangkap siapa saja yang dicurigai
+            "anti-Jepang", dan sering menggunakan penyiksaan. Banyak tokoh nasional (termasuk Sutan Sjahrir
+            dan Amir Sjarifuddin) pernah ditahan Kempetai. Trauma terhadap Kempetai menjadi salah satu
+            alasan mengapa rakyat Indonesia <em>lega</em> ketika Jepang kalah pada 1945.
+        </p>
+    </div>
+</section>
+
+<!-- 3.6 PERBANDINGAN KOMPREHENSIF -->
+<section class="content">
+    <h2>3.6 Perbandingan Komprehensif: Era Belanda vs Era Jepang</h2>
+    <div class="table-scroll">
+    <table>
+        <tr><th>Aspek Transformasi</th><th>Era Hindia Belanda</th><th>Era Pendudukan Jepang</th><th>Dampak bagi Kemerdekaan</th></tr>
+        <tr><td>Organisasi politik</td><td>Beragam (BO, SI, PNI, Parindra, GAPI, MIAI)</td><td>Semua dibubarkan; diganti Putera, Jawa Hokokai, Masyumi</td><td>Organisasi baru lebih massal dan nasionalis</td></tr>
+        <tr><td>Bahasa resmi</td><td>Belanda (elite), bahasa daerah (rakyat)</td><td>Bahasa Indonesia & Jepang; Belanda dilarang</td><td>Bahasa Indonesia menjadi bahasa negara</td></tr>
+        <tr><td>Pendidikan</td><td>Diskriminatif (ELS/HBS untuk Eropa; HIS/Sekolah Desa untuk pribumi)</td><td>Massal 6 tahun (Kokumin Gakko), indoktrinasi Seikeirei</td><td>Generasi melek huruf; kesadaran nasional meningkat</td></tr>
+        <tr><td>Sistem hukum</td><td>Raad van Justitie, Landraad, Pengadilan Adat</td><td>Saiko Hooin, hukum militer, Kempetai</td><td>Rakyat mengenal sistem peradilan modern; trauma terhadap kesewenang-wenangan</td></tr>
+        <tr><td>Strategi tokoh nasional</td><td>Kooperasi (Volksraad) & Non-kooperasi (PNI)</td><td>Kooperasi kritis (Soekarno-Hatta) & Bawah tanah (Sjahrir)</td><td>Kedua strategi bertemu di Proklamasi 1945</td></tr>
+        <tr><td>Media massa</td><td>Terbatas, disensor ketat</td><td>Asia Raya, Sinar Baru, Cahaya (berbahasa Indonesia)</td><td>Pers Indonesia berkembang; keterampilan jurnalistik tumbuh</td></tr>
+        <tr><td>Kontrol sosial</td><td>Polisi kolonial, PID (intelijen)</td><td>Tonarigumi, Kempetai, Keibodan, Seikeirei</td><td>Rakyat terlatih disiplin; namun juga trauma</td></tr>
+        <tr><td>Warisan tak sengaja</td><td>Birokrasi modern, infrastruktur, bahasa Indonesia (via Sumpah Pemuda)</td><td>Bahasa Indonesia massal, kader Peta, struktur RT/RW, semangat nasional</td><td>Keduanya menjadi fondasi negara merdeka</td></tr>
+    </table>
+    </div>
+    <p>
+        Tabel ini menunjukkan bahwa transformasi pemerintahan pada masa Jepang, meskipun bertujuan
+        mengikat, justru <em>mempercepat pematangan</em> bangsa Indonesia. Inilah yang membuat periode
+        1942-1945 menjadi <strong>jembatan kritis</strong> antara era kolonial dan era kemerdekaan.
+    </p>
+</section>
+
+<!-- VIDEO 3 -->
+<section class="content">
+    <h2>🎥 Video: Putera dan Jawa Hokokai sebagai "Pedang Bermata Dua"</h2>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+</section>
+
+<!-- KESIMPULAN -->
+<section class="content">
+    <h2>Kesimpulan</h2>
+    <p>
+        Transformasi pemerintahan pada masa pendudukan Jepang adalah salah satu babak paling kompleks
+        dalam sejarah Indonesia. Jepang membubarkan semua organisasi pergerakan warisan Belanda, melarang
+        bahasa Belanda, mengangkat bahasa Indonesia, mengubah sistem hukum, dan membentuk organisasi
+        bentukan sendiri (Putera, Jawa Hokokai, Masyumi). Namun, secara paradoks, setiap kebijakan yang
+        dimaksudkan untuk mengikat justru <em>mempercepat pematangan</em> identitas nasional Indonesia.
+    </p>
+    <p>
+        Strategi <strong>kooperasi kritis</strong> yang dipilih Soekarno-Hatta — bekerja sama dari dalam
+        tanpa mengkhianati prinsip — terbukti efektif: mereka menggunakan Putera untuk mendekati rakyat,
+        menggunakan pidato untuk menanamkan nasionalisme, dan menggunakan fasilitas Jepang untuk
+        mempersiapkan kemerdekaan. Di sisi lain, strategi <strong>non-kooperasi</strong> Sutan Sjahrir
+        dan Amir Sjarifuddin — membangun jaringan bawah tanah — juga berkontribusi penting ketika
+        <em>vacuum of power</em> terjadi pada Agustus 1945.
+    </p>
+    <p>
+        Renungkan QS. Al-Anfal [8]: 60 — <em>"Dan siapkanlah untuk menghadapi mereka kekuatan apa saja
+        yang kamu sanggupi..."</em> Ayat ini menjadi pegangan bagi para tokoh nasional: mereka "menyiapkan
+        kekuatan" melalui organisasi, bahasa, pendidikan, dan militer — meskipun di bawah tekanan
+        pendudukan. Kekuatan itu kelak digunakan untuk memproklamasikan kemerdekaan.
+    </p>
+</section>
+
+<!-- DAFTAR PUSTAKA -->
+<section class="content">
+    <h2>📚 Daftar Pustaka</h2>
+    <ul>
+        <li>Anderson, B. (1983). <em>Imagined Communities: Reflections on the Origin and Spread of Nationalism</em>. London: Verso.</li>
+        <li>De Jong, L. (1985). <em>The Netherlands Indies and the War, 1941–1945</em>.</li>
+        <li>Kahin, G.M. (1952). <em>Nationalism and Revolution in Indonesia</em>. Ithaca: Cornell University Press.</li>
+        <li>Poesponegoro, M.D. & Notosusanto, N. (2008). <em>Sejarah Nasional Indonesia VI</em>. Jakarta: Balai Pustaka.</li>
+        <li>Purwanto, B. (1993). <em>Ekonomi Politik Jepang di Jawa 1942–1945</em>. Yogyakarta: Tiara Wacana.</li>
+        <li>Redfield, R., Linton, R., & Herskovits, M.J. (1936). Memorandum for the Study of Acculturation. <em>American Anthropologist</em>, 38(1), 149-152.</li>
+        <li>Ricklefs, M.C. (2008). <em>Sejarah Indonesia Modern 1200–2008</em>. Jakarta: Serambi.</li>
+        <li>Shiraishi, T. (1990). <em>An Age in Motion: Popular Radicalism in Java, 1912–1926</em>. Ithaca: Cornell University Press.</li>
+    </ul>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="quiz-header">
+    <h2>📋 Uji Formatif Pertemuan 3</h2>
+    <p>Transformasi Pemerintahan pada Masa Pendudukan Jepang</p>
+    <p style="font-size:.9rem;">📝 Bagian A: Pilihan Ganda (10 soal × 10 = 100) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 = 100) &nbsp;|&nbsp; 📚 Materi: pembubaran organisasi, bahasa, Putera, Jawa Hokokai, Masyumi, kooperasi vs non-kooperasi</p>
+</div>
+
+<div class="quiz-body">
+    <div class="quiz-note">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum menekan tombol kirim!</div>
+    <div class="msg err" id="msgErr"></div>
+    <div class="msg ok" id="msgOk"></div>
+
+    <!-- DATA PESERTA -->
+    <fieldset class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="form-grid">
+            <div><label>* Nama Lengkap</label><input type="text" id="dNama" placeholder="Nama lengkap..."></div>
+            <div><label>* NIS / NISN</label><input type="text" id="dNis" placeholder="Nomor induk siswa..."></div>
+            <div><label>* Kelas</label><input type="text" id="dKelas" placeholder="Contoh: XI IPS 1"></div>
+            <div><label>📅 Tanggal Ujian</label><input type="date" id="dTanggal"></div>
+            <div><label>Mata Pelajaran</label><input type="text" id="dMapel" value="Sejarah Indonesia" readonly></div>
+            <div><label>Sekolah</label><input type="text" id="dSekolah" value="SMA IT ABI Center" readonly></div>
+            <div><label>Semester</label>
+                <select id="dSemester"><option value="Genap (Semester 2)" selected>Genap (Semester 2)</option><option>Ganjil (Semester 1)</option></select>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- BAGIAN A -->
+    <fieldset class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+
+        <div class="q"><div class="q-text">1. Peraturan Pemerintah Jepang yang membubarkan semua organisasi politik warisan Belanda pada Maret 1942 adalah...</div>
+            <label class="opt"><input type="radio" name="pg1" value="a"> a. Osamu Seirei No. 1</label>
+            <label class="opt"><input type="radio" name="pg1" value="b"> b. Hakko Ichiu</label>
+            <label class="opt"><input type="radio" name="pg1" value="c"> c. Seikeirei</label>
+            <label class="opt"><input type="radio" name="pg1" value="d"> d. Kokumin Gakko</label></div>
+
+        <div class="q"><div class="q-text">2. Organisasi yang dibentuk Jepang pada November 1943 sebagai pengganti MIAI adalah...</div>
+            <label class="opt"><input type="radio" name="pg2" value="a"> a. Putera</label>
+            <label class="opt"><input type="radio" name="pg2" value="b"> b. Jawa Hokokai</label>
+            <label class="opt"><input type="radio" name="pg2" value="c"> c. Masyumi</label>
+            <label class="opt"><input type="radio" name="pg2" value="d"> d. Gerakan 3A</label></div>
+
+        <div class="q"><div class="q-text">3. "4 Serangkai" yang memimpin Putera (Pusat Tenaga Rakyat) adalah...</div>
+            <label class="opt"><input type="radio" name="pg3" value="a"> a. Soekarno, Hatta, Sjahrir, Yamin</label>
+            <label class="opt"><input type="radio" name="pg3" value="b"> b. Soekarno, Hatta, Ki Hajar Dewantara, Mas Mansyur</label>
+            <label class="opt"><input type="radio" name="pg3" value="c"> c. Soekarno, Hatta, Amir Sjarifuddin, Tjokroaminoto</label>
+            <label class="opt"><input type="radio" name="pg3" value="d"> d. Soekarno, Hatta, Supriyadi, Sudirman</label></div>
+
+        <div class="q"><div class="q-text">4. Strategi yang dipilih Soekarno-Hatta dalam menghadapi Jepang disebut...</div>
+            <label class="opt"><input type="radio" name="pg4" value="a"> a. Non-kooperasi</label>
+            <label class="opt"><input type="radio" name="pg4" value="b"> b. Kooperasi kritis</label>
+            <label class="opt"><input type="radio" name="pg4" value="c"> c. Isolasionisme</label>
+            <label class="opt"><input type="radio" name="pg4" value="d"> d. Kolaborasi total</label></div>
+
+        <div class="q"><div class="q-text">5. Tokoh yang memilih strategi non-kooperasi dan membangun jaringan bawah tanah adalah...</div>
+            <label class="opt"><input type="radio" name="pg5" value="a"> a. Soekarno</label>
+            <label class="opt"><input type="radio" name="pg5" value="b"> b. Mohammad Hatta</label>
+            <label class="opt"><input type="radio" name="pg5" value="c"> c. Sutan Sjahrir</label>
+            <label class="opt"><input type="radio" name="pg5" value="d"> d. Mas Mansyur</label></div>
+
+        <div class="q"><div class="q-text">6. Ritual wajib membungkuk ke arah Istana Kekaisaran Tokyo setiap pagi yang ditolak banyak ulama disebut...</div>
+            <label class="opt"><input type="radio" name="pg6" value="a"> a. Seikeirei</label>
+            <label class="opt"><input type="radio" name="pg6" value="b"> b. Hakko Ichiu</label>
+            <label class="opt"><input type="radio" name="pg6" value="c"> c. Bushido</label>
+            <label class="opt"><input type="radio" name="pg6" value="d"> d. Kokutai</label></div>
+
+        <div class="q"><div class="q-text">7. Organisasi pengganti Putera yang dibentuk pada Maret 1944 dan lebih dikontrol langsung oleh Jepang adalah...</div>
+            <label class="opt"><input type="radio" name="pg7" value="a"> a. Masyumi</label>
+            <label class="opt"><input type="radio" name="pg7" value="b"> b. Gerakan 3A</label>
+            <label class="opt"><input type="radio" name="pg7" value="c"> c. Jawa Hokokai</label>
+            <label class="opt"><input type="radio" name="pg7" value="d"> d. Peta</label></div>
+
+        <div class="q"><div class="q-text">8. Polisi militer Jepang yang terkenal kejam dan memiliki kekuasaan menangkap tanpa proses peradilan disebut...</div>
+            <label class="opt"><input type="radio" name="pg8" value="a"> a. Keibodan</label>
+            <label class="opt"><input type="radio" name="pg8" value="b"> b. Seinendan</label>
+            <label class="opt"><input type="radio" name="pg8" value="c"> c. Kempetai</label>
+            <label class="opt"><input type="radio" name="pg8" value="d"> d. Fujinkai</label></div>
+
+        <div class="q"><div class="q-text">9. Menurut Benedict Anderson, bangsa adalah "komunitas terbayang" yang dibentuk melalui...</div>
+            <label class="opt"><input type="radio" name="pg9" value="a"> a. Perang dan senjata</label>
+            <label class="opt"><input type="radio" name="pg9" value="b"> b. Bahasa, media, dan institusi bersama</label>
+            <label class="opt"><input type="radio" name="pg9" value="c"> c. Darah dan keturunan</label>
+            <label class="opt"><input type="radio" name="pg9" value="d"> d. Agama yang sama</label></div>
+
+        <div class="q"><div class="q-text">10. Dampak paling penting dari pelarangan bahasa Belanda oleh Jepang adalah...</div>
+            <label class="opt"><input type="radio" name="pg10" value="a"> a. Rakyat Indonesia menjadi buta huruf</label>
+            <label class="opt"><input type="radio" name="pg10" value="b"> b. Bahasa Indonesia menjadi bahasa resmi dan mempercepat nation-building</label>
+            <label class="opt"><input type="radio" name="pg10" value="c"> c. Bahasa Jepang menjadi bahasa ibu rakyat Indonesia</label>
+            <label class="opt"><input type="radio" name="pg10" value="d"> d. Tidak ada dampak signifikan</label></div>
+    </fieldset>
+
+    <!-- BAGIAN B -->
+    <fieldset class="fieldset">
+        <legend>✍️ Bagian B – Essay</legend>
+        <div class="q"><div class="q-text">1. Jelaskan perbedaan strategi kooperasi dan non-kooperasi dalam menghadapi Jepang, lengkap dengan tokoh, organisasi, dan kontribusi masing-masing strategi terhadap Proklamasi 1945!</div>
+            <textarea id="e1" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">2. Analisis konsep "pedang bermata dua" pada organisasi Putera dan Jawa Hokokai! Berikan contoh konkret bagaimana organisasi tersebut di satu sisi melayani Jepang, di sisi lain menguntungkan pergerakan nasional!</div>
+            <textarea id="e2" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">3. Uraikan transformasi sistem bahasa pada masa pendudukan Jepang dan jelaskan mengapa kebijakan pelarangan bahasa Belanda justru menjadi "katalisator" bagi nation-building Indonesia!</div>
+            <textarea id="e3" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">4. Bandingkan nasih MIAI dan Masyumi: mengapa MIAI dibubarkan Jepang, sementara Masyumi justru menjadi wadah terbesar umat Islam? Kaitkan dengan sikap terhadap Seikeirei!</div>
+            <textarea id="e4" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">5. Refleksi: kaitkan strategi "kooperasi kritis" Soekarno-Hatta dengan konsep "fiqh al-waqi'" (memahami realitas) dalam Islam. Apakah bekerja sama dengan pihak yang tidak seiman diperbolehkan? Jelaskan dengan dalil!</div>
+            <textarea id="e5" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+    </fieldset>
+
+    <!-- HASIL -->
+    <div class="result-box" id="resultBox">
+        <div class="big" id="hasilTotal">0</div>
+        <p><strong>Nilai Total</strong> (rata-rata Bagian A & B)</p>
+        <p>🔵 Bagian A (PG): <strong id="hasilPG">0/100</strong></p>
+        <div class="bar"><div id="barPG"></div></div>
+        <p>🟠 Bagian B (Essay): <strong id="hasilEssay">0/100</strong> <small>(skor otomatis sementara — nilai final ditentukan guru)</small></p>
+        <div class="bar"><div id="barEssay"></div></div>
+    </div>
+
+    <div class="action-row">
+        <button class="btn btn-primary" id="btnKirim">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button class="btn btn-dark" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-dark" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-outline" id="btnEmail">✉️ KIRIM EMAIL GURU</button>
+        <button class="btn btn-outline" id="btnReset">🔄 MULAI ULANG</button>
+    </div>
+</div>
+
+<div class="nav-buttons" style="margin-top:2rem;">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Pertemuan</a>
+    <a href="#top" class="btn btn-gold">↑ Ke Atas</a>
+    <a href="4.html" class="btn btn-primary">Pertemuan 4: Dampak Penjajahan Jepang →</a>
+</div>
+
+</div><!-- /container -->
+
+<footer>
+    <p>© 2026 Venny Sindya Fitri — SMA IT ABI Center</p>
+    <p>📧 <a href="mailto:venny.sindya38@guru.smp.belajar.id">venny.sindya38@guru.smp.belajar.id</a> | <a href="index.html">Beranda</a> | <a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></p>
+    <p style="font-style:italic;margin-top:.5rem;color:#999;">"Bangsa yang besar adalah bangsa yang menghargai sejarahnya sendiri."</p>
+</footer>
+
+<script>
+/* =========================================================
+   UJI FORMATIF — SKOR, VALIDASI, FORMSUBMIT.CO, PDF
+   ========================================================= */
+const EMAIL_GURU = "venny.sindya38@guru.smp.belajar.id";
+const FORMSUBMIT_URL = "https://formsubmit.co/ajax/" + EMAIL_GURU;
+const JUDUL_BAB = "Pertemuan 3: Transformasi Pemerintahan pada Masa Pendudukan Jepang";
+
+// Kunci jawaban PG
+const PG_KEY = { pg1:"a", pg2:"c", pg3:"b", pg4:"b", pg5:"c", pg6:"a", pg7:"c", pg8:"c", pg9:"b", pg10:"b" };
+const PG_LABEL = {
+ pg1:["Osamu Seirei No. 1","Hakko Ichiu","Seikeirei","Kokumin Gakko"],
+ pg2:["Putera","Jawa Hokokai","Masyumi","Gerakan 3A"],
+ pg3:["Soekarno, Hatta, Sjahrir, Yamin","Soekarno, Hatta, Ki Hajar Dewantara, Mas Mansyur","Soekarno, Hatta, Amir Sjarifuddin, Tjokroaminoto","Soekarno, Hatta, Supriyadi, Sudirman"],
+ pg4:["Non-kooperasi","Kooperasi kritis","Isolasionisme","Kolaborasi total"],
+ pg5:["Soekarno","Mohammad Hatta","Sutan Sjahrir","Mas Mansyur"],
+ pg6:["Seikeirei","Hakko Ichiu","Bushido","Kokutai"],
+ pg7:["Masyumi","Gerakan 3A","Jawa Hokokai","Peta"],
+ pg8:["Keibodan","Seinendan","Kempetai","Fujinkai"],
+ pg9:["Perang dan senjata","Bahasa, media, dan institusi bersama","Darah dan keturunan","Agama yang sama"],
+ pg10:["Rakyat Indonesia menjadi buta huruf","Bahasa Indonesia menjadi bahasa resmi dan mempercepat nation-building","Bahasa Jepang menjadi bahasa ibu rakyat Indonesia","Tidak ada dampak signifikan"]
+};
+const LETTER = {a:"a",b:"b",c:"c",d:"d"};
+
+// Kata kunci untuk skor otomatis essay
+const ESSAY_KEY = {
+ e1:["kooperasi","non-kooperasi","soekarno","hatta","sjahrir","amir","putera","bawah tanah","proklamasi","vacuum of power","kahin","strategi","pergerakan"],
+ e2:["pedang bermata dua","putera","jawa hokokai","4 serangkai","propaganda","mobilisasi","nasionalisme","pidato","rakyat","jepang","kontrol","paradoks"],
+ e3:["bahasa indonesia","belanda dilarang","kokumin gakko","nation-building","anderson","imagined communities","sumpah pemuda","media","pers","massal","identitas","katalisator"],
+ e4:["miai","masyumi","seikeirei","akidah","islam","hasyim asy'ari","mas mansyur","dibubarkan","umat","organisasi","tolak","ritual","tokyo"],
+ e5:["kooperasi kritis","fiqh al-waqi","realitas","ijtihad","niat","amal","al-maidah","hud","prinsip","fleksibel","ulama","fatwa","akidah","khianat"]
+};
+
+function getData(){
+    return {
+        nama: v("dNama"), nis: v("dNis"), kelas: v("dKelas"),
+        tanggal: v("dTanggal") || new Date().toLocaleDateString("id-ID"),
+        mapel: v("dMapel"), sekolah: v("dSekolah"), semester: v("dSemester")
+    };
+}
+function v(id){ return document.getElementById(id).value.trim(); }
+
+function validateData(){
+    const d = getData();
+    if(!d.nama || !d.nis || !d.kelas){ showErr("⚠️ Lengkapi terlebih dahulu: Nama, NIS/NISN, dan Kelas!"); return null; }
+    hideMsg(); return d;
+}
+
+function scorePG(){
+    let s = 0, wrong = [];
+    for(const q in PG_KEY){
+        const sel = document.querySelector(`input[name=${q}]:checked`);
+        if(sel && sel.value === PG_KEY[q]) s += 10;
+        else wrong.push(q);
+    }
+    return {score:s, wrong};
+}
+function scoreEssay(){
+    let s = 0, empty = [];
+    for(const q in ESSAY_KEY){
+        const txt = (v(q) || "").toLowerCase();
+        if(txt.length < 10){ empty.push(q); }
+        let m = 0;
+        ESSAY_KEY[q].forEach(k => { if(txt.includes(k)) m++; });
+        s += Math.min(20, m * 4);
+    }
+    return {score:s, empty};
+}
+function showErr(t){ const e=document.getElementById("msgErr"); e.textContent=t; e.style.display="block"; document.getElementById("msgOk").style.display="none"; }
+function showOk(t){ const e=document.getElementById("msgOk"); e.textContent=t; e.style.display="block"; document.getElementById("msgErr").style.display="none"; }
+function hideMsg(){ document.getElementById("msgErr").style.display="none"; document.getElementById("msgOk").style.display="none"; }
+
+function renderResult(){
+    const pg = scorePG(), es = scoreEssay();
+    const total = Math.round((pg.score + es.score)/2);
+    document.getElementById("resultBox").style.display="block";
+    document.getElementById("hasilTotal").textContent = total;
+    document.getElementById("hasilPG").textContent = pg.score + "/100";
+    document.getElementById("hasilEssay").textContent = es.score + "/100";
+    document.getElementById("barPG").style.width = pg.score + "%";
+    document.getElementById("barEssay").style.width = es.score + "%";
+    return {pg, es, total};
+}
+
+function buildPayload(){
+    const d = getData();
+    const pg = scorePG(), es = scoreEssay();
+    const total = Math.round((pg.score + es.score)/2);
+    const payload = {
+        _subject: "📩 Hasil Uji Formatif Pertemuan 3 — " + d.nama + " (" + d.kelas + ")",
+        _template: "table",
+        _captcha: "false",
+        "Nama Peserta": d.nama,
+        "NIS/NISN": d.nis,
+        "Kelas": d.kelas,
+        "Tanggal Ujian": d.tanggal,
+        "Mata Pelajaran": d.mapel,
+        "Sekolah": d.sekolah,
+        "Semester": d.semester,
+        "Bab": JUDUL_BAB,
+        "Skor PG (Bagian A)": pg.score + "/100",
+        "Skor Essay (Bagian B, otomatis)": es.score + "/100",
+        "NILAI TOTAL": total
+    };
+    for(let i=1;i<=10;i++){
+        const sel = document.querySelector(`input[name=pg${i}]:checked`);
+        payload[`Jawaban PG ${i}`] = sel ? `${LETTER[sel.value]}. ${PG_LABEL["pg"+i][["a","b","c","d"].indexOf(sel.value)]}` : "(kosong)";
+    }
+    for(let i=1;i<=5;i++){ payload[`Jawaban Essay ${i}`] = v("e"+i) || "(kosong)"; }
+    return {payload, pg, es, total};
+}
+
+/* ---- KIRIM KE FORMSUBMIT.CO (AJAX) ---- */
+document.getElementById("btnKirim").addEventListener("click", async function(){
+    const d = validateData(); if(!d) return;
+    const pg = scorePG(); if(pg.wrong.length){ showErr("⚠️ Masih ada " + pg.wrong.length + " soal PG yang belum dijawab!"); return; }
+    const es = scoreEssay(); if(es.empty.length){ showErr("⚠️ Mohon isi semua " + es.empty.length + " soal essay terlebih dahulu!"); return; }
+    const {payload, total} = buildPayload();
+    this.disabled = true; this.textContent = "⏳ Mengirim...";
+    try{
+        const res = await fetch(FORMSUBMIT_URL, {
+            method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"},
+            body: JSON.stringify(payload)
+        });
+        const j = await res.json();
+        if(j.success === "true" || res.ok){
+            renderResult();
+            showOk("✅ Jawaban berhasil dikirim ke guru (" + EMAIL_GURU + "). Nilai kamu: " + total + ". Terima kasih, " + d.nama + "!");
+        } else { throw new Error(); }
+    }catch(e){
+        showErr("❌ Gagal mengirim. Pastikan koneksi internet aktif & email sudah diaktifkan di formSubmit. Silakan coba lagi.");
+    }
+    this.disabled = false; this.textContent = "✉️ KIRIM JAWABAN & LIHAT HASIL";
+});
+
+/* ---- UNDUH PDF LENGKAP ---- */
+document.getElementById("btnPdf").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF();
+    let y = 15; const W = 190;
+    const line = (t, size=10, style="normal") => {
+        doc.setFont("helvetica", style); doc.setFontSize(size);
+        const arr = doc.splitTextToSize(t, W);
+        if(y + arr.length*6 > 280){ doc.addPage(); y = 15; }
+        doc.text(arr, 10, y); y += arr.length*6 + 2;
+    };
+    line("HASIL UJI FORMATIF — " + JUDUL_BAB.toUpperCase(), 13, "bold");
+    line("Buku: INDONESIA DI BAWAH TIRANI JEPANG — Venny Sindya Fitri", 9);
+    line("------------------------------------------------------------------", 9);
+    line(`Nama: ${d.nama}   |   NIS/NISN: ${d.nis}   |   Kelas: ${d.kelas}`);
+    line(`Mapel: ${d.mapel}   |   Sekolah: ${d.sekolah}   |   Semester: ${d.semester}`);
+    line(`Tanggal: ${d.tanggal}`);
+    line("------------------------------------------------------------------", 9);
+    line("BAGIAN A — PILIHAN GANDA (Skor: " + pg.score + "/100)", 11, "bold");
+    for(let i=1;i<=10;i++){
+        const sel = document.querySelector(`input[name=pg${i}]:checked`);
+        const benar = sel && sel.value === PG_KEY["pg"+i];
+        line(`${i}. Jawaban: ${sel ? LETTER[sel.value] : "-"} | ${benar ? "✅ BENAR" : "❌ SALAH"}`, 9);
+    }
+    line("BAGIAN B — ESSAY (Skor otomatis: " + es.score + "/100)", 11, "bold");
+    for(let i=1;i<=5;i++){ line(`Essay ${i}: ${v("e"+i) || "(kosong)"}`, 9); }
+    line("------------------------------------------------------------------", 9);
+    line("NILAI TOTAL (rata-rata A & B): " + total, 14, "bold");
+    line("Catatan: Skor essay bersifat sementara; nilai final ditentukan oleh guru.", 8);
+    doc.save(`UjiFormatif-Pertemuan3-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+});
+
+/* ---- UNDUH SKOR SAJA ---- */
+document.getElementById("btnSkor").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const txt =
+`HASIL UJI FORMATIF
+${JUDUL_BAB}
+==============================
+Nama      : ${d.nama}
+NIS/NISN  : ${d.nis}
+Kelas     : ${d.kelas}
+Tanggal   : ${d.tanggal}
+Sekolah   : ${d.sekolah}
+------------------------------
+Skor PG     : ${pg.score}/100
+Skor Essay  : ${es.score}/100
+NILAI TOTAL : ${total}
+==============================`;
+    const blob = new Blob([txt], {type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `Skor-Pertemuan3-${d.nama.replace(/[^a-z0-9]/gi,"_")}.txt`;
+    a.click();
+});
+
+/* ---- KIRIM EMAIL GURU ---- */
+document.getElementById("btnEmail").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const body =
+`Kepada Ibu Venny Sindya Fitri,
+berikut hasil Uji Formatif Pertemuan 3 saya:
+
+Nama: ${d.nama}
+NIS: ${d.nis}
+Kelas: ${d.kelas}
+Tanggal: ${d.tanggal}
+
+Skor PG: ${pg.score}/100
+Skor Essay: ${es.score}/100
+NILAI TOTAL: ${total}
+
+Wassalamu'alaikum wr. wb.`;
+    window.location.href = `mailto:${EMAIL_GURU}?subject=${encodeURIComponent("Hasil Uji Formatif Pertemuan 3 — " + d.nama)}&body=${encodeURIComponent(body)}`;
+});
+
+/* ---- RESET ---- */
+document.getElementById("btnReset").addEventListener("click", function(){
+    document.querySelectorAll("input[type=radio]").forEach(r => r.checked = false);
+    document.querySelectorAll("textarea").forEach(t => t.value = "");
+    document.getElementById("dNama").value = ""; document.getElementById("dNis").value = ""; document.getElementById("dKelas").value = "";
+    document.getElementById("resultBox").style.display = "none";
+    hideMsg();
+    showOk("🔄 Form dikosongkan. Silakan isi kembali.");
+});
+
+// Isi tanggal otomatis
+document.getElementById("dTanggal").valueAsDate = new Date();
+</script>
+</body>
+</html>

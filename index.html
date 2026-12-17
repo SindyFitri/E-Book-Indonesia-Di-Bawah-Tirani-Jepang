@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indonesia di Bawah Tirani Jepang - Venny Sindya Fitri</title>
+    <meta name="description" content="Buku sejarah kelas XI semester 2 tentang pendudukan Jepang di Indonesia dan Proklamasi Kemerdekaan. Disusun oleh Venny Sindya Fitri dari SMA IT ABI Center.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        /* Navigation */
+        nav {
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #FFD700;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1200') center/cover;
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            color: #FFD700;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .hero .author {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.8rem;
+            background: #DC143C;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 0.5rem;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .btn:hover {
+            background: #8B0000;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: #8B0000;
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            color: #8B0000;
+            border-bottom: 3px solid #DC143C;
+            padding-bottom: 0.5rem;
+        }
+
+        /* About Book */
+        .about-book {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .about-book p {
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #DC143C;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .feature-card .icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card h3 {
+            color: #8B0000;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Book Details Table */
+        .book-details {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-top: 2rem;
+        }
+
+        .book-details table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .book-details th, .book-details td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .book-details th {
+            background: #8B0000;
+            color: white;
+            width: 30%;
+        }
+
+        .book-details tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        /* Author Section */
+        .author-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .author-photo {
+            width: 100%;
+            max-width: 300px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            border: 4px solid #DC143C;
+        }
+
+        .author-info h3 {
+            color: #8B0000;
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .author-info .title {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+
+        .author-info p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        .author-contact {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 2px solid #eee;
+        }
+
+        .author-contact a {
+            color: #DC143C;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Table of Contents */
+        .toc-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .toc-section > p {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #666;
+        }
+
+        .bab-group {
+            margin-bottom: 2rem;
+        }
+
+        .bab-title {
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 8px 8px 0 0;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .pertemuan-list {
+            list-style: none;
+            border: 1px solid #eee;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            overflow: hidden;
+        }
+
+        .pertemuan-list li {
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #eee;
+            transition: background 0.3s;
+        }
+
+        .pertemuan-list li:hover {
+            background: #fff5f5;
+        }
+
+        .pertemuan-list li:last-child {
+            border-bottom: none;
+        }
+
+        .pertemuan-list a {
+            color: #DC143C;
+            text-decoration: none;
+            font-weight: 600;
+            display: block;
+        }
+
+        .pertemuan-list a:hover {
+            color: #8B0000;
+            text-decoration: underline;
+        }
+
+        .pertemuan-list .materi {
+            color: #555;
+            font-size: 0.95rem;
+            margin-top: 0.3rem;
+        }
+
+        .pertemuan-list .badge {
+            display: inline-block;
+            background: #FFD700;
+            color: #8B0000;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-left: 0.5rem;
+        }
+
+        /* Preview Section */
+        .preview-section {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+            border-radius: 10px;
+            padding: 2rem;
+        }
+
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .preview-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .preview-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .preview-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .preview-card h3 {
+            color: #8B0000;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .testimonial-card {
+            background: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #DC143C;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            font-size: 4rem;
+            color: #DC143C;
+            opacity: 0.3;
+            position: absolute;
+            top: -10px;
+            left: 10px;
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-card .author-name {
+            font-weight: 700;
+            color: #8B0000;
+        }
+
+        .testimonial-card .author-role {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
+            color: white;
+            text-align: center;
+            border-radius: 10px;
+            padding: 3rem 2rem;
+        }
+
+        .cta-section h2 {
+            color: white;
+            border-bottom: 3px solid #FFD700;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .cta-section .btn {
+            background: #FFD700;
+            color: #8B0000;
+            font-size: 1.1rem;
+        }
+
+        .cta-section .btn:hover {
+            background: white;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c2c2c;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+
+        footer .quote {
+            font-style: italic;
+            margin-top: 1rem;
+            color: #ccc;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .author-section {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .author-photo {
+                margin: 0 auto;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#about">Tentang Buku</a></li>
+            <li><a href="#author">Penulis</a></li>
+            <li><a href="#toc">Daftar Isi</a></li>
+            <li><a href="#preview">Cuplikan</a></li>
+            <li><a href="#testi">Testimoni</a></li>
+            <li><a href="#cta">Pesan Sekarang</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>INDONESIA DI BAWAH TIRANI JEPANG</h1>
+            <p class="subtitle">Menguak Sejarah Kelam Pendudukan Jepang dan Jalan Menuju Kemerdekaan Indonesia</p>
+            <p class="author">Oleh: <strong>Venny Sindya Fitri</strong></p>
+            <a href="#cta" class="btn">📖 Pesan Buku Sekarang</a>
+            <a href="#toc" class="btn btn-outline">Baca Daftar Isi</a>
+        </div>
+    </section>
+
+    <!-- About Book -->
+    <section id="about">
+        <h2>Tentang Buku</h2>
+        <div class="about-book">
+            <h3 style="color: #8B0000; margin-bottom: 1rem;">Mengapa Buku Ini Penting?</h3>
+            <p>
+                Buku <strong>"Indonesia di Bawah Tirani Jepang"</strong> hadir sebagai panduan komprehensif bagi siswa kelas XI SMA/MA untuk memahami salah satu periode paling krusial dalam sejarah bangsa Indonesia. Pendudukan Jepang selama 3,5 tahun (1942-1945) bukan sekadar babak kelam penjajahan, melainkan momentum yang membentuk karakter perjuangan, memupuk kesadaran nasional, dan akhirnya menghantarkan bangsa Indonesia menuju pintu gerbang kemerdekaan.
+            </p>
+            <p>
+                Disusun secara sistematis oleh <strong>Venny Sindya Fitri</strong>, seorang pendidik sejarah dari <strong>SMA IT ABI Center</strong>, buku ini memadukan fakta historis yang akurat dengan narasi yang mudah dicerna. Setiap bab dilengkapi dengan analisis mendalam, sumber primer, dan refleksi kritis yang mengajak siswa tidak hanya menghafal peristiwa, tetapi juga memahami makna di balik setiap keputusan politik, sosial, dan militer pada masa tersebut.
+            </p>
+            <p>
+                Buku ini menjadi referensi esensial bagi siswa yang ingin memahami akar perjuangan kemerdekaan, guru sejarah yang mencari bahan ajar berkualitas, serta siapa saja yang tertarik mendalami dinamika politik Asia Tenggara pada masa Perang Dunia II.
+            </p>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="icon">📚</div>
+                    <h3>Narasi Historis Mendalam</h3>
+                    <p>Penjelasan runtut dari masuknya Jepang hingga Proklamasi, dilengkapi konteks global Perang Dunia II.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔍</div>
+                    <h3>Analisis Kritis</h3>
+                    <p>Mendorong siswa berpikir kritis tentang dampak pendudukan Jepang di berbagai bidang kehidupan.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🎯</div>
+                    <h3>Siap Ujian</h3>
+                    <p>Materi disusun sesuai kurikulum, dilengkapi latihan soal dan pembahasan untuk ATS & UAS.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🇮🇩</div>
+                    <h3>Semangat Nasionalisme</h3>
+                    <p>Menanamkan nilai perjuangan dan cinta tanah air melalui kisah para pahlawan kemerdekaan.</p>
+                </div>
+            </div>
+
+            <div class="book-details">
+                <table>
+                    <tr>
+                        <th>Judul</th>
+                        <td>Indonesia di Bawah Tirani Jepang</td>
+                    </tr>
+                    <tr>
+                        <th>Penulis</th>
+                        <td>Venny Sindya Fitri</td>
+                    </tr>
+                    <tr>
+                        <th>Homebase</th>
+                        <td>SMA IT ABI Center</td>
+                    </tr>
+                    <tr>
+                        <th>Email</th>
+                        <td><a href="mailto:venny.sindya38@guru.smp.belajar.id">venny.sindya38@guru.smp.belajar.id</a></td>
+                    </tr>
+                    <tr>
+                        <th>Penerbit</th>
+                        <td>SMA IT ABI Center Press</td>
+                    </tr>
+                    <tr>
+                        <th>Tahun Terbit</th>
+                        <td>2026</td>
+                    </tr>
+                    <tr>
+                        <th>Tebal</th>
+                        <td>xii + 248 halaman</td>
+                    </tr>
+                    <tr>
+                        <th>Format</th>
+                        <td>Cetak & Digital (E-Book)</td>
+                    </tr>
+                    <tr>
+                        <th>Jumlah Bab</th>
+                        <td>2 Bab Komprehensif (13 Pertemuan)</td>
+                    </tr>
+                    <tr>
+                        <th>Tingkat</th>
+                        <td>SMA/MA Kelas XI Semester 2</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author Section -->
+    <section id="author">
+        <h2>Tentang Penulis</h2>
+        <div class="author-section">
+            <img src="photo-penulis.jpg" alt="Venny Sindya Fitri" class="author-photo" id="authorPhoto">
+            <div class="author-info">
+                <h3>Venny Sindya Fitri</h3>
+                <p class="title">Guru Sejarah & Pendidik Karakter Bangsa</p>
+                <p>
+                    Berbasis di <strong>SMA IT ABI Center</strong>, Venny Sindya Fitri telah mendedikasikan karirnya untuk mengajarkan sejarah Indonesia dengan pendekatan yang menarik, kritis, dan relevan dengan generasi muda. Dengan latar belakang pendidikan yang kuat dalam bidang sejarah dan pendidikan, ia berhasil merumuskan materi pembelajaran yang tidak hanya informatif tetapi juga menginspirasi.
+                </p>
+                <p>
+                    Selain mengajar di kelas, Venny aktif mengadakan workshop pembelajaran sejarah berbasis proyek, pendampingan siswa dalam olimpiade sejarah, dan pengembangan modul ajar yang mengintegrasikan nilai-nilai karakter kebangsaan. Buku ini adalah kristalisasi dari pengalaman bertahun-tahun dalam mendidik generasi penerus bangsa untuk memahami dan menghargai perjuangan para pendahulu.
+                </p>
+                <p>
+                    <em>"Sejarah bukan sekadar catatan masa lalu, melainkan cermin untuk memahami masa kini dan merancang masa depan yang lebih baik."</em>
+                </p>
+                <div class="author-contact">
+                    <p>📧 <a href="mailto:venny.sindya38@guru.smp.belajar.id">venny.sindya38@guru.smp.belajar.id</a></p>
+                    <p>🏛️ Institusi: SMA IT ABI Center</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Table of Contents -->
+    <section id="toc">
+        <h2>Daftar Isi</h2>
+        <div class="toc-section">
+            <p>Terdiri dari 2 Bab dengan 13 Pertemuan — klik untuk membaca tiap pertemuan (membuka di tab baru)</p>
+
+            <div class="bab-group">
+                <div class="bab-title">📘 Bab 3 – Di Bawah Tirani Jepang</div>
+                <ul class="pertemuan-list">
+                    <li>
+                        <a href="1.html" target="_blank">Pertemuan ke-1</a>
+                        <div class="materi">Masuknya Jepang dan Jatuhnya Hindia Belanda — Latar belakang invasi Jepang ke Asia Tenggara, strategi militer, dan runtuhnya pertahanan Belanda di Indonesia.</div>
+                    </li>
+                    <li>
+                        <a href="2.html" target="_blank">Pertemuan ke-2</a>
+                        <div class="materi">Penjajahan Jepang di Indonesia — Sistem pemerintahan militer, pembagian wilayah menjadi tiga daerah kekuasaan (Angkatan Darat ke-16, ke-25, dan Armada Selatan ke-2).</div>
+                    </li>
+                    <li>
+                        <a href="3.html" target="_blank">Pertemuan ke-3</a>
+                        <div class="materi">Transformasi Pemerintahan pada Masa Pendudukan Jepang — Pembubaran organisasi pergerakan nasional, pelarangan bahasa Belanda, dan kebijakan asimilasi budaya.</div>
+                    </li>
+                    <li>
+                        <a href="4.html" target="_blank">Pertemuan ke-4</a>
+                        <div class="materi">Dampak Penjajahan Jepang di Bidang Ekonomi, Sosial-Budaya, Politik dan Pemerintahan — Romusha, sistem ekonomi perang, propaganda, dan pembentukan organisasi semi-militer.</div>
+                    </li>
+                    <li>
+                        <a href="5.html" target="_blank">Pertemuan ke-5</a>
+                        <div class="materi">Strategi Bangsa Indonesia Menghadapi Tirani Jepang — Perlawanan di berbagai daerah, gerakan bawah tanah, dan diplomasi para pemimpin nasional.</div>
+                    </li>
+                    <li>
+                        <a href="6.html" target="_blank">Pertemuan ke-6 <span class="badge">ATS</span></a>
+                        <div class="materi"><strong>Ujian Tengah Semester (ATS)</strong> — Evaluasi komprehensif materi Bab 3.</div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="bab-group">
+                <div class="bab-title">📗 Bab 4 – Proklamasi Kemerdekaan</div>
+                <ul class="pertemuan-list">
+                    <li>
+                        <a href="7.html" target="_blank">Pertemuan ke-7</a>
+                        <div class="materi">Kekalahan-Kekalahan Jepang dan Peristiwa Menjelang Proklamasi Kemerdekaan — Bom atom Hiroshima-Nagasaki, kekosongan kekuasaan (vacuum of power), dan perbedaan golongan tua-muda.</div>
+                    </li>
+                    <li>
+                        <a href="8.html" target="_blank">Pertemuan ke-8</a>
+                        <div class="materi">Peristiwa Rengasdengklok — Penculikan Soekarno-Hatta oleh golongan muda, perumusan naskah proklamasi, dan kompromi menuju kemerdekaan.</div>
+                    </li>
+                    <li>
+                        <a href="9.html" target="_blank">Pertemuan ke-9</a>
+                        <div class="materi">Perumusan Teks Proklamasi — Proses penyusunan naskah di rumah Laksamana Maeda, peran Sayuti Melik, dan penandatanganan oleh Soekarno-Hatta.</div>
+                    </li>
+                    <li>
+                        <a href="10.html" target="_blank">Pertemuan ke-10</a>
+                        <div class="materi">Detik-Detik Proklamasi — Pembacaan teks proklamasi 17 Agustus 1945, pengibaran Sang Saka Merah Putih, dan sambutan para tokoh.</div>
+                    </li>
+                    <li>
+                        <a href="11.html" target="_blank">Pertemuan ke-11</a>
+                        <div class="materi">Penyebaran Berita Proklamasi — Peran radio, surat kabar, dan para pemuda dalam menyebarkan kabar kemerdekaan ke seluruh pelosok Nusantara.</div>
+                    </li>
+                    <li>
+                        <a href="12.html" target="_blank">Pertemuan ke-12</a>
+                        <div class="materi">Sambutan Rakyat terhadap Proklamasi Kemerdekaan — Euforia nasional, pembentukan pemerintahan daerah, dan semangat mempertahankan kemerdekaan.</div>
+                    </li>
+                    <li>
+                        <a href="13.html" target="_blank">Pertemuan ke-13 <span class="badge">UAS</span></a>
+                        <div class="materi"><strong>Ujian Akhir Semester (UAS)</strong> — Evaluasi komprehensif materi Bab 3 dan Bab 4.</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preview Section -->
+    <section id="preview">
+        <h2>Cuplikan & Inspirasi Pembelajaran</h2>
+        <div class="preview-section">
+            <p style="text-align: center; margin-bottom: 1rem;">Tonton sekilas materi dan penjelasan mendalam dari penulis</p>
+            <div class="preview-grid">
+                <div class="preview-card">
+                    <div class="icon">🎬</div>
+                    <h3>Detik-Detik Jatuhnya Hindia Belanda</h3>
+                    <p>Penjelasan tentang strategi blitzkrieg Jepang dan mengapa Belanda hanya bertahan 3 bulan di Jawa.</p>
+                </div>
+                <div class="preview-card">
+                    <div class="icon">🎬</div>
+                    <h3>Kehidupan Romusha yang Kelam</h3>
+                    <p>Dokumentasi tentang penderitaan rakyat Indonesia yang dipaksa bekerja untuk kepentingan perang Jepang.</p>
+                </div>
+                <div class="preview-card">
+                    <div class="icon">🎬</div>
+                    <h3>Peristiwa Rengasdengklok</h3>
+                    <p>Rekonstruksi peristiwa penculikan Soekarno-Hatta dan dialog tegang antara golongan tua dan muda.</p>
+                </div>
+                <div class="preview-card">
+                    <div class="icon">🎬</div>
+                    <h3>Detik-Detik Proklamasi 17 Agustus 1945</h3>
+                    <p>Rekaman sejarah dan narasi lengkap tentang momen sakral kelahiran Republik Indonesia.</p>
+                </div>
+                <div class="preview-card">
+                    <div class="icon">🎬</div>
+                    <h3>Peran Pemuda dalam Kemerdekaan</h3>
+                    <p>Kisah heroik para pemuda yang menjadi motor penggerak perjuangan kemerdekaan Indonesia.</p>
+                </div>
+                <div class="preview-card">
+                    <div class="icon">🎬</div>
+                    <h3>Analisis Sumber Primer</h3>
+                    <p>Cara membaca dan menganalisis dokumen sejarah asli dari masa pendudukan Jepang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testi">
+        <h2>Apa Kata Mereka?</h2>
+        <div class="testimonials">
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>Buku yang sangat sistematis! Penjelasan tentang peristiwa Rengasdengklok dan detik-detik proklamasi sangat detail. Siswa-siswa saya jadi lebih memahami konteks sejarah, bukan sekadar menghafal tanggal.</p>
+                    <p class="author-name">Dra. Siti Nurhaliza, M.Pd.</p>
+                    <p class="author-role">Guru Sejarah, SMA Negeri 1 Jakarta</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>Bab tentang dampak penjajahan Jepang di bidang ekonomi dan sosial sangat komprehensif. Analisis tentang romusha dan sistem ekonomi perang membantu siswa memahami penderitaan rakyat pada masa itu.</p>
+                    <p class="author-name">Ahmad Rizki, S.Pd.</p>
+                    <p class="author-role">Guru Sejarah & Koordinator Kurikulum</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>Selain materi sejarah, saya sangat menghargai pendekatan nilai karakter yang disisipkan dalam setiap bab. Buku ini bukan sekadar teks pelajaran, tapi juga media pembentukan nasionalisme generasi muda.</p>
+                    <p class="author-name">Dr. Bambang Suryadi</p>
+                    <p class="author-role">Akademisi & Peneliti Sejarah Indonesia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta">
+        <div class="cta-section">
+            <h2>📚 Dapatkan Buku Ini Sekarang!</h2>
+            <p>Pesan buku "Indonesia di Bawah Tirani Jepang" dan mulai perjalanan memahami sejarah perjuangan bangsa menuju kemerdekaan.</p>
+            <a href="mailto:venny.sindya38@guru.smp.belajar.id?subject=Pemesanan%20Buku%20Indonesia%20di%20Bawah%20Tirani%20Jepang" class="btn">🛒 Pesan via Email</a>
+            <a href="respon-pembaca.html" target="_blank" class="btn btn-outline">💬 Beri Respon</a>
+            <p style="margin-top: 1.5rem; font-size: 0.95rem;">Tersedia dalam versi cetak dan digital. Gratis ongkir untuk wilayah sekitar SMA IT ABI Center.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Venny Sindya Fitri — SMA IT ABI Center</p>
+        <p>📧 <a href="mailto:venny.sindya38@guru.smp.belajar.id">venny.sindya38@guru.smp.belajar.id</a> | 
+           <a href="respon-pembaca.html" target="_blank">Respon Pembaca</a> | 
+           <a href="#">Kebijakan Privasi</a> | 
+           <a href="#">Kontak</a></p>
+        <p class="quote">"Sejarah adalah guru kehidupan — dari masa lalu kita belajar, untuk masa depan kita berjuang."</p>
+    </footer>
+
+    <!-- Script untuk memudahkan penggantian cover buku dan photo penulis -->
+    <script>
+        // ============================================
+        // KONFIGURASI GAMBAR - GANTI NAMA FILE DI SINI
+        // ============================================
+        
+        const IMAGE_CONFIG = {
+            // Nama file untuk cover buku (letakkan di folder yang sama dengan index.html)
+            coverBuku: 'cover-buku.png',
+            
+            // Nama file untuk photo penulis (letakkan di folder yang sama dengan index.html)
+            photoPenulis: 'photo-penulis.jpg'
+        };
+
+        // Fungsi untuk mengganti cover buku
+        function gantiCoverBuku(namaFileBaru) {
+            const coverElement = document.getElementById('coverBuku');
+            if (coverElement) {
+                coverElement.src = namaFileBaru;
+                console.log('Cover buku diganti menjadi:', namaFileBaru);
+            } else {
+                console.warn('Element cover buku tidak ditemukan');
+            }
+        }
+
+        // Fungsi untuk mengganti photo penulis
+        function gantiPhotoPenulis(namaFileBaru) {
+            const photoElement = document.getElementById('authorPhoto');
+            if (photoElement) {
+                photoElement.src = namaFileBaru;
+                console.log('Photo penulis diganti menjadi:', namaFileBaru);
+            } else {
+                console.warn('Element photo penulis tidak ditemukan');
+            }
+        }
+
+        // Inisialisasi gambar saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set photo penulis dari konfigurasi
+            const authorPhoto = document.getElementById('authorPhoto');
+            if (authorPhoto) {
+                authorPhoto.src = IMAGE_CONFIG.photoPenulis;
+                authorPhoto.alt = 'Venny Sindya Fitri - Penulis';
+                
+                // Fallback jika gambar tidak ditemukan
+                authorPhoto.onerror = function() {
+                    this.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="300" height="350"%3E%3Crect width="300" height="350" fill="%23DC143C"/%3E%3Ctext x="50%25" y="50%25" font-size="20" fill="white" text-anchor="middle" dy=".3em"%3EPhoto Penulis%3C/text%3E%3C/svg%3E';
+                    console.warn('File photo-penulis.jpg tidak ditemukan. Menggunakan placeholder.');
+                };
+            }
+
+            console.log('============================================');
+            console.log('KONFIGURASI GAMBAR SAAT INI:');
+            console.log('Cover Buku:', IMAGE_CONFIG.coverBuku);
+            console.log('Photo Penulis:', IMAGE_CONFIG.photoPenulis);
+            console.log('============================================');
+            console.log('');
+            console.log('CARA MENGGANTI GAMBAR:');
+            console.log('1. Siapkan file gambar dengan nama yang sesuai');
+            console.log('2. Letakkan di folder yang sama dengan index.html');
+            console.log('3. Atau panggil fungsi:');
+            console.log('   gantiCoverBuku("nama-file-baru.png")');
+            console.log('   gantiPhotoPenulis("nama-file-baru.jpg")');
+            console.log('============================================');
+        });
+
+        // Smooth scroll untuk navigasi
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

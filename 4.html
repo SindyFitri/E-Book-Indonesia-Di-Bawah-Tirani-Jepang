@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 4: Dampak Penjajahan Jepang di Bidang Ekonomi, Sosial-Budaya, Politik dan Pemerintahan — Indonesia di Bawah Tirani Jepang</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; line-height:1.7; color:#333; background:#f5f5f5; }
+    a { color:#DC143C; }
+    .topnav { background:linear-gradient(135deg,#8B0000,#DC143C); padding:1rem 2rem; position:sticky; top:0; z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.3); }
+    .topnav .brand { color:#FFD700; font-weight:700; letter-spacing:2px; text-align:center; font-size:.9rem; margin-bottom:.4rem; }
+    .topnav ul { list-style:none; display:flex; justify-content:center; flex-wrap:wrap; gap:1.5rem; }
+    .topnav a { color:#fff; text-decoration:none; font-weight:500; }
+    .topnav a:hover { color:#FFD700; }
+    .chapter-banner { background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)), url('https://images.unsplash.com/photo-1580136579312-94651dfd596d?w=1200') center/cover; color:#fff; text-align:center; padding:3.5rem 1.5rem; }
+    .chapter-banner .label { background:#DC143C; color:#fff; padding:.3rem 1rem; border-radius:20px; font-size:.85rem; letter-spacing:1px; }
+    .chapter-banner h1 { font-size:2.4rem; margin:1rem 0 .5rem; color:#FFD700; text-shadow:2px 2px 4px rgba(0,0,0,.6); }
+    .chapter-banner p { max-width:800px; margin:0 auto; font-style:italic; }
+    .nav-buttons { text-align:center; margin:1.5rem 0; }
+    .btn { display:inline-block; padding:.7rem 1.5rem; border:none; border-radius:5px; text-decoration:none; font-weight:700; cursor:pointer; margin:.3rem; transition:all .3s; font-size:1rem; }
+    .btn-primary { background:#DC143C; color:#fff; }
+    .btn-primary:hover { background:#8B0000; transform:translateY(-2px); }
+    .btn-gold { background:#FFD700; color:#8B0000; }
+    .btn-gold:hover { background:#fff; }
+    .btn-outline { background:transparent; border:2px solid #DC143C; color:#DC143C; }
+    .btn-outline:hover { background:#DC143C; color:#fff; }
+    .btn-dark { background:#2c2c2c; color:#fff; }
+    .btn-dark:hover { background:#555; }
+    .container { max-width:1000px; margin:0 auto; padding:2rem 1.5rem; }
+    section.content { background:#fff; border-radius:10px; padding:2rem; box-shadow:0 4px 15px rgba(0,0,0,.08); margin-bottom:2rem; }
+    h2 { color:#8B0000; border-bottom:3px solid #DC143C; padding-bottom:.5rem; margin-bottom:1.2rem; font-size:1.7rem; }
+    h3 { color:#DC143C; margin:1.5rem 0 .8rem; font-size:1.25rem; }
+    h4 { color:#8B0000; margin:1.2rem 0 .6rem; }
+    p { margin-bottom:1rem; text-align:justify; }
+    ul, ol { margin:0 0 1rem 1.5rem; }
+    li { margin-bottom:.4rem; }
+    .box { border-radius:8px; padding:1.2rem 1.5rem; margin:1.5rem 0; }
+    .box-video { background:#111; color:#fff; text-align:center; }
+    .box-video .frame { background:#333; border:2px dashed #666; border-radius:8px; padding:2.5rem 1rem; margin:.8rem 0; font-size:1.1rem; }
+    .box-key { background:#fff8e1; border-left:5px solid #FFD700; }
+    .box-key h4 { color:#8B0000; }
+    .box-case { background:#eef6ff; border-left:5px solid #1565C0; }
+    .box-case h4 { color:#0D47A1; }
+    .box-reflect { background:#f3fff3; border-left:5px solid #2E7D32; }
+    .box-reflect h4 { color:#1B5E20; }
+    .box-tip { background:#fff5f5; border-left:5px solid #DC143C; }
+    .box-warn { background:#fdecea; border-left:5px solid #c0392b; }
+    .box-warn h4 { color:#c0392b; }
+    .box-quran { background:linear-gradient(135deg,#e8f5e9,#f1f8e9); border:2px solid #2E7D32; border-radius:10px; padding:1.3rem 1.5rem; margin:1.5rem 0; }
+    .box-quran .arab { font-size:1.5rem; text-align:right; direction:rtl; color:#1B5E20; margin:.5rem 0; line-height:2; }
+    .box-quran .translation { font-style:italic; }
+    .box-quran .source { font-weight:700; color:#2E7D32; font-size:.9rem; }
+    table { width:100%; border-collapse:collapse; margin:1.2rem 0; font-size:.95rem; }
+    th { background:#8B0000; color:#fff; padding:.7rem .8rem; text-align:left; }
+    td { padding:.6rem .8rem; border-bottom:1px solid #eee; vertical-align:top; }
+    tr:nth-child(even) td { background:#faf6f6; }
+    .table-scroll { overflow-x:auto; }
+    .quiz-header { background:linear-gradient(135deg,#8B0000,#DC143C); color:#fff; text-align:center; padding:2rem; border-radius:10px 10px 0 0; }
+    .quiz-header h2 { color:#FFD700; border:none; }
+    .quiz-body { background:#fff; border-radius:0 0 10px 10px; padding:2rem; box-shadow:0 4px 15px rgba(0,0,0,.1); }
+    .quiz-note { background:#fff8e1; border:1px solid #FFD700; border-radius:6px; padding:.8rem 1rem; margin-bottom:1.2rem; font-weight:600; color:#7a5c00; }
+    .fieldset { border:2px solid #eee; border-radius:8px; padding:1.2rem; margin-bottom:1.5rem; }
+    .fieldset legend { font-weight:700; color:#8B0000; padding:0 .6rem; }
+    .form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; }
+    label { font-weight:600; font-size:.9rem; display:block; margin-bottom:.3rem; }
+    input[type=text], input[type=email], input[type=date], select, textarea {
+        width:100%; padding:.6rem .8rem; border:2px solid #ddd; border-radius:6px; font-family:inherit; font-size:.95rem;
+    }
+    input:focus, select:focus, textarea:focus { outline:none; border-color:#DC143C; }
+    .q { margin-bottom:1.3rem; padding-bottom:1rem; border-bottom:1px dashed #ddd; }
+    .q:last-child { border-bottom:none; }
+    .q-text { font-weight:600; margin-bottom:.6rem; }
+    .opt { display:block; padding:.45rem .7rem; margin:.25rem 0; border:2px solid #eee; border-radius:6px; cursor:pointer; transition:.2s; }
+    .opt:hover { background:#fff5f5; border-color:#DC143C; }
+    .opt input { margin-right:.5rem; }
+    textarea { min-height:90px; resize:vertical; }
+    .result-box { background:#f9f9f9; border:2px solid #8B0000; border-radius:10px; padding:1.5rem; text-align:center; margin:1.5rem 0; display:none; }
+    .result-box .big { font-size:2.5rem; font-weight:800; color:#DC143C; }
+    .bar { height:14px; background:#eee; border-radius:7px; overflow:hidden; margin:.4rem 0 1rem; }
+    .bar > div { height:100%; background:linear-gradient(90deg,#DC143C,#FFD700); width:0; transition:width .8s; }
+    .msg { padding:1rem; border-radius:8px; margin:1rem 0; display:none; font-weight:600; }
+    .msg.err { background:#fdecea; color:#c0392b; border:1px solid #c0392b; }
+    .msg.ok { background:#e8f5e9; color:#1B5E20; border:1px solid #2E7D32; }
+    .action-row { text-align:center; }
+    footer { background:#2c2c2c; color:#ccc; text-align:center; padding:1.8rem; margin-top:2rem; }
+    footer a { color:#FFD700; text-decoration:none; }
+    @media(max-width:700px){ .chapter-banner h1{font-size:1.6rem;} h2{font-size:1.4rem;} }
+</style>
+</head>
+<body id="top">
+
+<!-- NAVIGASI -->
+<nav class="topnav">
+    <div class="brand">📖 INDONESIA DI BAWAH TIRANI JEPANG — Venny Sindya Fitri</div>
+    <ul>
+        <li><a href="index.html">🏠 Beranda</a></li>
+        <li><a href="index.html#about">Tentang</a></li>
+        <li><a href="index.html#toc">📚 Daftar Pertemuan</a></li>
+        <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+</nav>
+
+<!-- BANNER BAB -->
+<div class="chapter-banner">
+    <span class="label">BAB 3 — DI BAWAH TIRANI JEPANG</span>
+    <h1>Pertemuan ke-4<br>Dampak Penjajahan Jepang di Bidang Ekonomi, Sosial-Budaya, Politik dan Pemerintahan</h1>
+    <p>Menganalisis penderitaan romusha, krisis pangan, eksploitasi perempuan, sentralisasi politik, 
+    dan paradoks dampak pendudukan Jepang yang menyakitkan namun membentuk fondasi kemerdekaan.</p>
+</div>
+
+<div class="nav-buttons">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Pertemuan</a>
+    <a href="#pendahuluan" class="btn btn-primary">Mulai Membaca</a>
+    <a href="5.html" class="btn btn-gold">Pertemuan Berikutnya →</a>
+</div>
+
+<div class="container">
+
+<!-- PENDAHULUAN -->
+<section class="content" id="pendahuluan">
+    <h2>Pendahuluan</h2>
+    <p>
+        Tiga setengah tahun pendudukan Jepang (1942–1945) meninggalkan luka yang dalam bagi bangsa Indonesia. 
+        Jika pada pertemuan sebelumnya kita membahas <em>struktur</em> pemerintahan, pertemuan kali ini akan 
+        membedah <em>dampak nyata</em> dari struktur tersebut terhadap kehidupan sehari-hari rakyat. Dampak ini 
+        terasa di empat bidang utama: <strong>ekonomi, sosial-budaya, politik, dan pemerintahan</strong>.
+    </p>
+    <p>
+        Di bidang <strong>ekonomi</strong>, Jepang menerapkan sistem autarki (kemandirian wilayah) yang justru 
+        menghancurkan pertanian rakyat, memicu krisis pangan, dan memaksa jutaan orang menjadi <em>romusha</em> 
+        (pekerja paksa). Di bidang <strong>sosial-budaya</strong>, perempuan dimobilisasi melalui Fujinkai, 
+        seni dan budaya diarahkan untuk propaganda (Keimin Bunka Shidoso), dan jutaan perempuan menjadi korban 
+        <em>jugun ianfu</em>. Di bidang <strong>politik dan pemerintahan</strong>, kekuasaan disentralisasi secara 
+        militeristik, sementara rakyat diikat melalui sistem <em>tonarigumi</em> dan dilatih militer melalui 
+        Peta dan Heiho.
+    </p>
+    <p>
+        Namun, sejarah selalu memiliki paradoks. Di tengah penderitaan yang luar biasa, pendudukan Jepang secara 
+        tidak sengaja memberikan "hadiah" berupa bahasa Indonesia yang meluas, kader militer terlatih, dan 
+        kesadaran nasional yang matang. Memahami dampak multidimensi ini penting agar kita tidak hanya melihat 
+        sejarah sebagai hitam-putih, tetapi sebagai mozaik kompleks yang membentuk Indonesia modern.
+    </p>
+</section>
+
+<!-- VIDEO 1 -->
+<section class="content">
+    <h2>🎥 Video: Penderitaan Romusha dan Krisis Ekonomi Masa Jepang</h2>
+    <p>Simak video berikut untuk memahami bagaimana sistem ekonomi perang Jepang menghancurkan kehidupan rakyat kecil.</p>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+    <div class="box box-key">
+        <h4>🔑 Konsep Kunci</h4>
+        <p><strong>Romusha:</strong> Pekerja paksa yang dikerahkan Jepang untuk membangun infrastruktur perang; ratusan ribu tewas akibat kelaparan dan penyakit.</p>
+        <p><strong>Ekonomi Autarki:</strong> Kebijakan kemandirian ekonomi di setiap wilayah; setiap daerah harus memenuhi kebutuhannya sendiri untuk perang.</p>
+        <p><strong>Fujinkai:</strong> Organisasi wanita bentukan Jepang untuk memobilisasi perempuan mendukung perang.</p>
+        <p><strong>Jugun Ianfu:</strong> Perempuan Indonesia yang dipaksa menjadi budak seks oleh tentara Jepang; salah satu pelanggaran HAM terberat masa pendudukan.</p>
+        <p><strong>Keimin Bunka Shidoso:</strong> Pusat Kebudayaan bentukan Jepang untuk mengontrol seniman dan sastrawan agar karya mereka mendukung propaganda perang.</p>
+    </div>
+</section>
+
+<!-- STUDI KASUS 1 -->
+<section class="content">
+    <h2>📖 Studi Kasus 1: Tragedi Romusha dan Krisis Pangan di Jawa</h2>
+    <div class="box box-case">
+        <h4>Kasus: Desa yang Kehilangan Separuh Populasinya</h4>
+        <p>
+            Di banyak desa di Jawa dan Sumatra, Jepang menerapkan sistem <strong>setoran wajib</strong> hasil 
+            bumi. Petani dipaksa menyerahkan hingga 80% hasil panen padi mereka untuk logistik perang. 
+            Akibatnya, rakyat kelaparan. Untuk mengatasi kekurangan tenaga kerja di proyek militer 
+            (jalan, bandara, benteng), Jepang mewajibkan setiap desa mengirimkan <strong>romusha</strong>.
+        </p>
+        <p>
+            Di sebuah desa di Purwakarta, dari 500 laki-laki dewasa yang dikirim menjadi romusha pada 1944, 
+            hanya 120 yang kembali pada 1945. Sisanya tewas akibat malaria, kelaparan, atau kerja berlebihan 
+            di proyek jalur kereta api dan bandara. Perempuan, anak-anak, dan orang tua ditinggal di desa 
+            yang dilanda kelaparan dan wabah penyakit.
+        </p>
+        <p><strong>Pelajaran:</strong> Sistem ekonomi yang mengorbankan rakyat kecil demi ambisi penguasa adalah bentuk kezaliman struktural. Ketahanan pangan dan kedaulatan rakyat adalah hak asasi yang tidak boleh diinjak-injak.</p>
+    </div>
+    <div class="box box-reflect">
+        <h4>💭 Refleksi untuk Peserta Didik Indonesia</h4>
+        <p>
+            Penderitaan romusha mengajarkan kita bahwa kemerdekaan yang kita nikmati hari ini dibayar dengan 
+            darah, air mata, dan nyawa jutaan rakyat biasa yang namanya tidak tercatat di buku sejarah. 
+            Sebagai pelajar SMA IT, kita wajib menghargai jerih payah mereka dengan menjadi generasi yang 
+            berilmu, bertakwa, dan tidak menyia-nyiakan nikmat kemerdekaan. Allah SWT berfirman: 
+            <em>"Dan janganlah kamu sekalian mempergunakan harta benda kamu di antara kamu dengan jalan yang 
+            batil..."</em> (QS. Al-Baqarah [2]: 188) — eksploitasi manusia untuk keuntungan sepihak adalah 
+            jalan batil yang dilaknat Allah.
+        </p>
+    </div>
+</section>
+
+<!-- 4.1 LANDASAN TEORETIS -->
+<section class="content">
+    <h2>4.1 Landasan Teoretis: Dampak Pendudukan Militer</h2>
+    <p>
+        Dampak multidimensi pendudukan Jepang dapat dianalisis melalui beberapa kerangka teoretis yang 
+        menjelaskan hubungan antara kekuasaan, ekonomi, dan masyarakat.
+    </p>
+
+    <h3>4.1.1 Teori Ekonomi Perang (War Economy) dan Eksploitasi Kolonial</h3>
+    <p>
+        <strong>Ekonomi perang</strong> adalah sistem di mana seluruh sumber daya nasional (manusia, alam, 
+        industri) diarahkan untuk mendukung upaya militer. Jepang menerapkan ini secara ekstrem di Indonesia 
+        melalui kebijakan <strong>autarki</strong>: setiap wilayah harus mandiri dan menyetor surplus untuk 
+        perang. Dalam perspektif <strong>teori dependensi</strong> (Andre Gunder Frank, 1966), ini adalah 
+        bentuk eksploitasi di mana "pusat" (Jepang) menguras sumber daya "pinggiran" (Indonesia) tanpa 
+        memberikan pembangunan yang berarti.
+    </p>
+
+    <h3>4.1.2 Teori Mobilisasi Sosial Total (Total War Mobilization)</h3>
+    <p>
+        Sejarawan <strong>John W. Dower</strong> (1986) menjelaskan bahwa perang modern membutuhkan 
+        <em>total mobilization</em> — bukan hanya tentara, tetapi seluruh rakyat (laki-laki, perempuan, 
+        anak-anak) harus terlibat. Jepang menerapkan ini melalui <strong>Fujinkai</strong> (wanita), 
+        <strong>Seinendan</strong> (pemuda), dan <strong>Keibodan</strong> (polisi bantu). Masyarakat 
+        tidak lagi menjadi subjek, melainkan objek mesin perang.
+    </p>
+
+    <h3>4.1.3 Teori Dampak Sosial-Budaya: Akulturasi Paksa vs Resistensi</h3>
+    <p>
+        Dalam antropologi, kontak budaya di bawah tekanan kekuasaan menghasilkan dua respons: 
+        <strong>akulturasi paksa</strong> (masyarakat dipaksa mengadopsi budaya penguasa) dan 
+        <strong>resistensi budaya</strong> (masyarakat mempertahankan identitas sendiri secara diam-diam). 
+        Di Indonesia, Jepang memaksa <em>Seikeirei</em> (ritual ke Kaisar) dan bahasa Jepang, tetapi 
+        rakyat merespons dengan mempertahankan bahasa Indonesia dan nilai-nilai lokal — sebuah bentuk 
+        resistensi pasif yang luar biasa.
+    </p>
+
+    <div class="table-scroll">
+    <table>
+        <tr><th>Teori</th><th>Pencetus</th><th>Inti Penjelasan</th><th>Relevansi dengan Dampak Jepang</th></tr>
+        <tr><td>Ekonomi Perang & Dependensi</td><td>Andre Gunder Frank (1966)</td><td>Pusat menguras sumber daya pinggiran</td><td>Jepang menguras beras, minyak, dan tenaga kerja Indonesia untuk perang</td></tr>
+        <tr><td>Total War Mobilization</td><td>John W. Dower (1986)</td><td>Seluruh rakyat dimobilisasi untuk perang</td><td>Fujinkai, Seinendan, romusha — tidak ada yang luput dari cengkeraman Jepang</td></tr>
+        <tr><td>Akulturasi & Resistensi Budaya</td><td>Redfield, Linton, Herskovits</td><td>Proses percampuran dan perlawanan budaya</td><td>Pemaksaan budaya Jepang vs ketahanan budaya Indonesia (bahasa, seni)</td></tr>
+        <tr><td>Strukturalisme Kekerasan</td><td>Johan Galtung (1969)</td><td>Kekerasan yang tertanam dalam sistem sosial</td><td>Sistem romusha dan jugun ianfu adalah kekerasan struktural yang dilegalkan negara</td></tr>
+    </table>
+    </div>
+
+    <div class="box box-quran">
+        <h4>🕌 Dalil: Larangan Membuat Kerusakan di Muka Bumi</h4>
+        <div class="arab">وَإِذَا تَوَلَّىٰ سَعَىٰ فِي الْأَرْضِ لِيُفْسِدَ فِيهَا وَيُهْلِكَ الْحَرْثَ وَالنَّسْلَ ۗ وَاللَّهُ لَا يُحِبُّ الْفَسَادَ</div>
+        <p class="translation">"Dan apabila ia berpaling (dari mukamu), ia berjalan di bumi untuk mengadakan kerusakan padanya, dan merusak tanam-tanaman dan binatang ternak, dan Allah tidak menyukai kebinasaan (kerusakan)." <span class="source">(QS. Al-Baqarah [2]: 205)</span></p>
+        <p>Sistem romusha yang menghancurkan tenaga kerja, perampasan hasil panen yang merusak pertanian (<em>harth</em>), dan penderitaan rakyat (<em>nasl</em> / keturunan) adalah bentuk <em>fasad</em> (kerusakan) yang secara tegas tidak disukai Allah. Ayat ini menjadi landasan moral mengapa penjajahan dan eksploitasi manusia adalah dosa besar.</p>
+    </div>
+
+    <div class="box box-quran">
+        <h4>🕌 Dalil: Perintah Menyayangi Makhluk di Bumi</h4>
+        <p>Rasulullah ﷺ bersabda: <em>"Orang-orang yang penyayang akan disayangi oleh Allah Yang Maha Penyayang. Sayangilah orang-orang yang ada di bumi, niscaya yang di langit akan menyayangimu."</em> <span class="source">(HR. Abu Dawud & At-Tirmidzi)</span></p>
+        <p>Perlakuan kejam Jepang terhadap romusha, jugun ianfu, dan rakyat sipil adalah pengkhianatan terhadap nilai kemanusiaan universal. Sebagai muslim, kita diajarkan untuk menyayangi sesama manusia, tanpa memandang suku atau bangsa. Penderitaan masa lalu harus menjadi pelajaran agar kita tidak mengulangi kezaliman yang sama.</p>
+    </div>
+
+    <div class="box box-key">
+        <h4>📚 Referensi Teoretis</h4>
+        <p>Dower, J. W. (1986). <em>War Without Mercy: Race and Power in the Pacific War</em>. New York: Pantheon.</p>
+        <p>Frank, A. G. (1966). <em>The Development of Underdevelopment</em>. Boston: New England Free Press.</p>
+        <p>Galtung, J. (1969). Violence, Peace, and Peace Research. <em>Journal of Peace Research</em>, 6(3), 167-191.</p>
+        <p>Poesponegoro, M.D. & Notosusanto, N. (2008). <em>Sejarah Nasional Indonesia VI</em>. Jakarta: Balai Pustaka.</p>
+    </div>
+</section>
+
+<!-- VIDEO 2 -->
+<section class="content">
+    <h2>🎥 Video: Dampak Sosial-Budaya dan Peran Perempuan Masa Jepang</h2>
+    <p>Video ini membahas mobilisasi perempuan melalui Fujinkai dan tragedi jugun ianfu.</p>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+</section>
+
+<!-- 4.2 DAMPAK EKONOMI -->
+<section class="content">
+    <h2>4.2 Dampak di Bidang Ekonomi</h2>
+    <p>
+        Kebijakan ekonomi Jepang di Indonesia sepenuhnya diarahkan untuk mendukung <strong>Perang Asia 
+        Timur Raya</strong>. Prinsipnya sederhana: <em>Indonesia adalah lumbung logistik, rakyat adalah 
+        tenaga kerja</em>.
+    </p>
+    <h3>4.2.1 Sistem Autarki dan Krisis Pangan</h3>
+    <p>
+        Jepang membagi Indonesia menjadi daerah-daerah autarki. Setiap daerah wajib memenuhi kebutuhan 
+        sendiri dan menyetor surplus ke pusat. Petani dipaksa menanam <strong>jarak</strong> (untuk pelumas 
+        pesawat) dan <strong>kapas</strong> (untuk seragam tentara) di lahan yang seharusnya untuk padi. 
+        Akibatnya, produksi pangan anjlok. Ditambah dengan perampasan hasil panen oleh militer, 
+        <strong>kelaparan massal</strong> melanda Jawa dan Sumatra pada 1944-1945.
+    </p>
+    <h3>4.2.2 Romusha: Tenaga Kerja Paksa</h3>
+    <p>
+        <strong>Romusha</strong> adalah sistem kerja paksa yang paling kejam. Jutaan laki-laki dewasa 
+        dikerahkan untuk membangun jalan, bandara, benteng, dan jalur kereta api. Mereka bekerja 12-16 
+        jam sehari tanpa makanan yang cukup, tanpa perawatan medis, dan di bawah ancaman cambuk atau 
+        hukuman mati. Diperkirakan <strong>4 hingga 10 juta rakyat Indonesia</strong> menjadi romusha, 
+        dan <strong>200.000 hingga 400.000 tewas</strong> akibat kerja berlebihan, kelaparan, dan penyakit.
+    </p>
+    <h3>4.2.3 Hiperinflasi dan Runtuhnya Ekonomi Rakyat</h3>
+    <p>
+        Untuk membiayai perang, Jepang mencetak uang secara besar-besaran tanpa jaminan emas. Akibatnya, 
+        terjadi <strong>hiperinflasi</strong> yang menghancurkan daya beli rakyat. Uang Belanda (Gulden) 
+        dan uang Jepang (Invasi) beredar tanpa kendali. Petani yang sebelumnya bisa menukar beras dengan 
+        barang, kini harus menukar dengan uang kertas yang nilainya terus merosot.
+    </p>
+    <div class="box box-warn">
+        <h4>⚠️ Catatan Penting</h4>
+        <p>
+            Penderitaan ekonomi masa Jepang jauh lebih berat daripada masa Belanda. Jika Belanda mengeksploitasi 
+            untuk keuntungan jangka panjang (perkebunan), Jepang mengeksploitasi untuk <em>kelangsungan hidup 
+            perang</em> yang bersifat jangka pendek dan destruktif. Ini menjelaskan mengapa rakyat Indonesia 
+            lebih "lega" ketika Jepang kalah pada 1945.
+        </p>
+    </div>
+</section>
+
+<!-- 4.3 DAMPAK SOSIAL-BUDAYA -->
+<section class="content">
+    <h2>4.3 Dampak di Bidang Sosial-Budaya</h2>
+    <h3>4.3.1 Mobilisasi Perempuan: Fujinkai dan Jugun Ianfu</h3>
+    <p>
+        Jepang memobilisasi perempuan melalui <strong>Fujinkai</strong> (Himpunan Wanita). Mereka diwajibkan 
+        mengikuti latihan militer dasar, mengumpulkan barang logam untuk perang, dan memasak untuk tentara. 
+        Di satu sisi, ini memberikan perempuan pengalaman berorganisasi; di sisi lain, ini adalah bentuk 
+        eksploitasi gender.
+    </p>
+    <p>
+        Sisi paling gelap dari pendudukan Jepang adalah <strong>jugun ianfu</strong> — perempuan Indonesia 
+        (dan Asia lainnya) yang diculik atau dipaksa menjadi budak seks bagi tentara Jepang. Diperkirakan 
+        <strong>200.000 hingga 300.000 perempuan Asia</strong> (termasuk ribuan dari Indonesia) menjadi korban. 
+        Ini adalah pelanggaran HAM berat yang baru diakui secara internasional pada tahun 1990-an.
+    </p>
+    <h3>4.3.2 Seni dan Budaya: Keimin Bunka Shidoso</h3>
+    <p>
+        Jepang membentuk <strong>Keimin Bunka Shidoso</strong> (Pusat Kebudayaan) pada 1943 untuk mengontrol 
+        seniman, sastrawan, dan musisi. Karya seni diarahkan untuk propaganda perang: lukisan tentang 
+        kepahlawanan tentara Jepang, lagu-lagu semangat perang, dan drama yang menggambarkan Sekutu sebagai 
+        musuh. Namun, seniman Indonesia seperti <strong>Affandi, S. Sudjojono, dan Basoeki Abdullah</strong> 
+        menggunakan kesempatan ini untuk mengembangkan teknik seni modern, meskipun di bawah tekanan.
+    </p>
+    <h3>4.3.3 Bahasa dan Pendidikan: Warisan yang Tak Terduga</h3>
+    <p>
+        Di tengah kegelapan, satu dampak positif mencolok: <strong>bahasa Indonesia berkembang pesat</strong>. 
+        Larangan bahasa Belanda dan pendirian <em>Kokumin Gakko</em> (Sekolah Rakyat) membuat jutaan orang 
+        belajar membaca dan menulis dalam bahasa Indonesia. Ini adalah fondasi utama bagi nation-building 
+        pasca-kemerdekaan.
+    </p>
+</section>
+
+<!-- 4.4 DAMPAK POLITIK & PEMERINTAHAN -->
+<section class="content">
+    <h2>4.4 Dampak di Bidang Politik dan Pemerintahan</h2>
+    <h3>4.4.1 Sentralisasi Militeristik</h3>
+    <p>
+        Pemerintahan sipil dihapus; semua kekuasaan dipegang militer. Keputusan politik tidak lagi melalui 
+        musyawarah atau parlemen (seperti Volksraad di era Belanda), tetapi melalui perintah komandan militer. 
+        Ini menciptakan budaya <em>top-down</em> yang keras dan tidak toleran terhadap oposisi.
+    </p>
+    <h3>4.4.2 Militerisasi Rakyat: Peta, Heiho, dan Seinendan</h3>
+    <p>
+        Untuk memperkuat pertahanan, Jepang melatih rakyat Indonesia dalam organisasi semi-militer:
+    </p>
+    <ul>
+        <li><strong>Peta (Pembela Tanah Air):</strong> Tentara sukarela yang dilatih secara intensif. Tokoh seperti Soedirman dan Soeharto adalah mantan perwira Peta. Peta menjadi cikal bakal TNI.</li>
+        <li><strong>Heiho:</strong> Prajurit Indonesia yang diintegrasikan langsung ke dalam angkatan perang Jepang; dikirim bahkan hingga ke Morotai dan Burma.</li>
+        <li><strong>Seinendan (Barisan Pemuda), Keibodan (Barisan Pembantu Polisi), Fujinkai (Wanita):</strong> Organisasi massa yang dimiliterisasi.</li>
+    </ul>
+    <p>
+        <strong>Paradoks:</strong> Jepang melatih rakyat Indonesia dengan senjata dan taktik militer dengan 
+        tujuan agar mereka membantu Jepang melawan Sekutu. Namun, ketika Jepang kalah, kader-kader terlatih 
+        ini justru menggunakan keterampilan mereka untuk <em>melawan Sekutu (Belanda)</em> yang ingin kembali 
+        menjajah. Inilah "pedang bermata dua" yang paling tajam.
+    </p>
+</section>
+
+<!-- 4.5 TABEL PERBANDINGAN KOMPREHENSIF -->
+<section class="content">
+    <h2>4.5 Tabel Perbandingan: Dampak Positif vs Negatif (Paradoks Sejarah)</h2>
+    <div class="table-scroll">
+    <table>
+        <tr><th>Bidang</th><th>Dampak Negatif (Penderitaan)</th><th>Dampak Positif (Tak Sengaja)</th></tr>
+        <tr><td><strong>Ekonomi</strong></td><td>Krisis pangan, hiperinflasi, perampasan hasil bumi, kemiskinan massal</td><td>Rakyat belajar bercocok tanam tanaman non-pangan (jarak, kapas); kesadaran akan pentingnya ketahanan pangan</td></tr>
+        <tr><td><strong>Sosial</strong></td><td>Romusha (jutaan tewas), jugun ianfu (trauma perempuan), keluarga hancur</td><td>Perempuan masuk ruang publik (Fujinkai); solidaritas sosial meningkat di tengah penderitaan</td></tr>
+        <tr><td><strong>Budaya</strong></td><td>Seni dikekang untuk propaganda, pemaksaan budaya Jepang (Seikeirei)</td><td>Bahasa Indonesia meluas, seni lukis modern berkembang (Affandi, Sudjojono), sastra nasional tumbuh</td></tr>
+        <tr><td><strong>Politik</strong></td><td>Partai dibubarkan, kebebasan dibungkam, represi Kempetai</td><td>Tokoh nasional mendapat panggung (Putera), kader politik terlatih, kesadaran nasional matang</td></tr>
+        <tr><td><strong>Pemerintahan</strong></td><td>Sentralisasi militeristik, birokrasi kaku, korupsi pejabat lokal</td><td>Struktur RT/RW (tonarigumi) efisien, kader pemerintahan terlatih, bahasa administrasi Indonesia</td></tr>
+        <tr><td><strong>Militer</strong></td><td>Rakyat dipaksa perang untuk kepentingan Jepang, Heiho dikirim ke luar negeri</td><td>Peta dan Heiho menjadi cikal bakal TNI; rakyat Indonesia pertama kali memegang senjata modern secara massal</td></tr>
+    </table>
+    </div>
+    <p>
+        Tabel ini menunjukkan bahwa sejarah tidak pernah hitam-putih. Penderitaan yang luar biasa di satu sisi, 
+        dan fondasi kemerdekaan yang tak terduga di sisi lain. Tugas kita sebagai pelajar adalah mengambil 
+        <em>ibrah</em> (pelajaran) dari keduanya: menolak segala bentuk penjajahan dan kezaliman, tetapi 
+        mensyukuri dan memanfaatkan setiap peluang untuk kemajuan bangsa.
+    </p>
+</section>
+
+<!-- VIDEO 3 -->
+<section class="content">
+    <h2>🎥 Video: Paradoks Dampak Pendudukan Jepang</h2>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+</section>
+
+<!-- KESIMPULAN -->
+<section class="content">
+    <h2>Kesimpulan</h2>
+    <p>
+        Dampak penjajahan Jepang di Indonesia bersifat multidimensi dan paradoks. Di bidang <strong>ekonomi</strong>, 
+        kebijakan autarki dan romusha menghancurkan pertanian rakyat, memicu kelaparan, dan menelan ratusan 
+        ribu nyawa. Di bidang <strong>sosial-budaya</strong>, perempuan dieksploitasi melalui Fujinkai dan 
+        jugun ianfu, sementara seni dikekang untuk propaganda — namun bahasa Indonesia justru berkembang pesat. 
+        Di bidang <strong>politik dan pemerintahan</strong>, kekuasaan disentralisasi secara militeristik, 
+        tetapi pelatihan Peta dan Heiho secara tidak sengaja menciptakan angkatan bersenjata yang kelak 
+        mempertahankan kemerdekaan.
+    </p>
+    <p>
+        Renungkan QS. Ali 'Imran [3]: 139 — <em>"Janganlah kamu bersikap lemah, dan janganlah (pula) kamu 
+        bersedih hati, padahal kamulah orang-orang yang paling tinggi (derajatnya), jika kamu orang-orang 
+        yang beriman."</em> Ayat ini menjadi pengingat bahwa seberat apapun penderitaan yang dialami bangsa 
+        Indonesia di bawah tirani Jepang, semangat iman dan persatuan akhirnya mengantarkan pada kemenangan: 
+        Proklamasi 17 Agustus 1945.
+    </p>
+</section>
+
+<!-- DAFTAR PUSTAKA -->
+<section class="content">
+    <h2>📚 Daftar Pustaka</h2>
+    <ul>
+        <li>Dower, J. W. (1986). <em>War Without Mercy: Race and Power in the Pacific War</em>. New York: Pantheon.</li>
+        <li>Frank, A. G. (1966). <em>The Development of Underdevelopment</em>. Boston: New England Free Press.</li>
+        <li>Galtung, J. (1969). Violence, Peace, and Peace Research. <em>Journal of Peace Research</em>, 6(3), 167-191.</li>
+        <li>Kurasawa, A. (1993). <em>Mobilisasi dan Kontrol: Studi tentang Perubahan Sosial di Pedesaan Jawa 1942-1945</em>. Jakarta: Gramedia.</li>
+        <li>Poesponegoro, M.D. & Notosusanto, N. (2008). <em>Sejarah Nasional Indonesia VI</em>. Jakarta: Balai Pustaka.</li>
+        <li>Purwanto, B. (1993). <em>Ekonomi Politik Jepang di Jawa 1942–1945</em>. Yogyakarta: Tiara Wacana.</li>
+        <li>Ricklefs, M.C. (2008). <em>Sejarah Indonesia Modern 1200–2008</em>. Jakarta: Serambi.</li>
+        <li>Sato, S. (1994). <em>War, Nationalism and Peasants: Java under the Japanese Occupation 1942-1945</em>. Armonk: M.E. Sharpe.</li>
+    </ul>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="quiz-header">
+    <h2>📋 Uji Formatif Pertemuan 4</h2>
+    <p>Dampak Penjajahan Jepang di Bidang Ekonomi, Sosial-Budaya, Politik dan Pemerintahan</p>
+    <p style="font-size:.9rem;">📝 Bagian A: Pilihan Ganda (10 soal × 10 = 100) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 = 100) &nbsp;|&nbsp; 📚 Materi: romusha, autarki, Fujinkai, jugun ianfu, Peta/Heiho, dampak multidimensi</p>
+</div>
+
+<div class="quiz-body">
+    <div class="quiz-note">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum menekan tombol kirim!</div>
+    <div class="msg err" id="msgErr"></div>
+    <div class="msg ok" id="msgOk"></div>
+
+    <!-- DATA PESERTA -->
+    <fieldset class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="form-grid">
+            <div><label>* Nama Lengkap</label><input type="text" id="dNama" placeholder="Nama lengkap..."></div>
+            <div><label>* NIS / NISN</label><input type="text" id="dNis" placeholder="Nomor induk siswa..."></div>
+            <div><label>* Kelas</label><input type="text" id="dKelas" placeholder="Contoh: XI IPS 1"></div>
+            <div><label>📅 Tanggal Ujian</label><input type="date" id="dTanggal"></div>
+            <div><label>Mata Pelajaran</label><input type="text" id="dMapel" value="Sejarah Indonesia" readonly></div>
+            <div><label>Sekolah</label><input type="text" id="dSekolah" value="SMA IT ABI Center" readonly></div>
+            <div><label>Semester</label>
+                <select id="dSemester"><option value="Genap (Semester 2)" selected>Genap (Semester 2)</option><option>Ganjil (Semester 1)</option></select>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- BAGIAN A -->
+    <fieldset class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+
+        <div class="q"><div class="q-text">1. Sistem kerja paksa pada masa pendudukan Jepang yang mengakibatkan ratusan ribu rakyat Indonesia tewas disebut...</div>
+            <label class="opt"><input type="radio" name="pg1" value="a"> a. Tanam Paksa</label>
+            <label class="opt"><input type="radio" name="pg1" value="b"> b. Kerja Rodi</label>
+            <label class="opt"><input type="radio" name="pg1" value="c"> c. Romusha</label>
+            <label class="opt"><input type="radio" name="pg1" value="d"> d. Heiho</label></div>
+
+        <div class="q"><div class="q-text">2. Kebijakan ekonomi Jepang yang mewajibkan setiap wilayah memenuhi kebutuhannya sendiri untuk perang disebut...</div>
+            <label class="opt"><input type="radio" name="pg2" value="a"> a. Liberalisme</label>
+            <label class="opt"><input type="radio" name="pg2" value="b"> b. Autarki</label>
+            <label class="opt"><input type="radio" name="pg2" value="c"> c. Merkantilisme</label>
+            <label class="opt"><input type="radio" name="pg2" value="d"> d. Globalisasi</label></div>
+
+        <div class="q"><div class="q-text">3. Organisasi wanita bentukan Jepang yang memobilisasi perempuan untuk mendukung perang disebut...</div>
+            <label class="opt"><input type="radio" name="pg3" value="a"> a. Fujinkai</label>
+            <label class="opt"><input type="radio" name="pg3" value="b"> b. Seinendan</label>
+            <label class="opt"><input type="radio" name="pg3" value="c"> c. Keibodan</label>
+            <label class="opt"><input type="radio" name="pg3" value="d"> d. Peta</label></div>
+
+        <div class="q"><div class="q-text">4. Pusat Kebudayaan bentukan Jepang yang mengontrol seniman dan sastrawan agar karya mereka mendukung propaganda perang adalah...</div>
+            <label class="opt"><input type="radio" name="pg4" value="a"> a. Putera</label>
+            <label class="opt"><input type="radio" name="pg4" value="b"> b. Jawa Hokokai</label>
+            <label class="opt"><input type="radio" name="pg4" value="c"> c. Gerakan 3A</label>
+            <label class="opt"><input type="radio" name="pg4" value="d"> d. Keimin Bunka Shidoso</label></div>
+
+        <div class="q"><div class="q-text">5. Perempuan Indonesia yang dipaksa menjadi budak seks oleh tentara Jepang disebut...</div>
+            <label class="opt"><input type="radio" name="pg5" value="a"> a. Fujinkai</label>
+            <label class="opt"><input type="radio" name="pg5" value="b"> b. Jugun Ianfu</label>
+            <label class="opt"><input type="radio" name="pg5" value="c"> c. Romusha</label>
+            <label class="opt"><input type="radio" name="pg5" value="d"> d. Geisha</label></div>
+
+        <div class="q"><div class="q-text">6. Dampak politik paling signifikan dari pendudukan Jepang yang kelak menjadi fondasi TNI adalah...</div>
+            <label class="opt"><input type="radio" name="pg6" value="a"> a. Pembubaran partai politik</label>
+            <label class="opt"><input type="radio" name="pg6" value="b"> b. Pembentukan Kempetai</label>
+            <label class="opt"><input type="radio" name="pg6" value="c"> c. Pembentukan Peta dan Heiho</label>
+            <label class="opt"><input type="radio" name="pg6" value="d"> d. Sentralisasi kekuasaan di Tokyo</label></div>
+
+        <div class="q"><div class="q-text">7. Salah satu dampak negatif paling parah di bidang ekonomi pada masa Jepang adalah...</div>
+            <label class="opt"><input type="radio" name="pg7" value="a"> a. Krisis pangan dan hiperinflasi</label>
+            <label class="opt"><input type="radio" name="pg7" value="b"> b. Berkembangnya industri tekstil</label>
+            <label class="opt"><input type="radio" name="pg7" value="c"> c. Meningkatnya ekspor kopi</label>
+            <label class="opt"><input type="radio" name="pg7" value="d"> d. Stabilnya nilai tukar Gulden</label></div>
+
+        <div class="q"><div class="q-text">8. Dampak positif di bidang budaya yang secara tidak sengaja diberikan Jepang adalah...</div>
+            <label class="opt"><input type="radio" name="pg8" value="a"> a. Bahasa Jepang menjadi bahasa ibu</label>
+            <label class="opt"><input type="radio" name="pg8" value="b"> b. Bahasa Indonesia meluas dan berkembang pesat</label>
+            <label class="opt"><input type="radio" name="pg8" value="c"> c. Sastra Belanda semakin populer</label>
+            <label class="opt"><input type="radio" name="pg8" value="d"> d. Tidak ada dampak positif di bidang budaya</label></div>
+
+        <div class="q"><div class="q-text">9. Menurut teori John W. Dower, konsep di mana seluruh rakyat (laki-laki, perempuan, anak-anak) dimobilisasi untuk perang disebut...</div>
+            <label class="opt"><input type="radio" name="pg9" value="a"> a. Ekonomi Liberal</label>
+            <label class="opt"><input type="radio" name="pg9" value="b"> b. Demokrasi Terpimpin</label>
+            <label class="opt"><input type="radio" name="pg9" value="c"> c. Total War Mobilization</label>
+            <label class="opt"><input type="radio" name="pg9" value="d"> d. Akulturasi Budaya</label></div>
+
+        <div class="q"><div class="q-text">10. Tujuan utama Jepang menerapkan sistem ekonomi autarki di Indonesia adalah...</div>
+            <label class="opt"><input type="radio" name="pg10" value="a"> a. Menunjang logistik Perang Asia Timur Raya</label>
+            <label class="opt"><input type="radio" name="pg10" value="b"> b. Mensejahterakan rakyat Indonesia</label>
+            <label class="opt"><input type="radio" name="pg10" value="c"> c. Membangun industri modern di Jawa</label>
+            <label class="opt"><input type="radio" name="pg10" value="d"> d. Mengembangkan ekspor ke Eropa</label></div>
+    </fieldset>
+
+    <!-- BAGIAN B -->
+    <fieldset class="fieldset">
+        <legend>✍️ Bagian B – Essay</legend>
+        <div class="q"><div class="q-text">1. Jelaskan secara komprehensif dampak pendudukan Jepang di bidang ekonomi, khususnya kebijakan autarki dan sistem romusha, serta bagaimana keduanya menghancurkan kehidupan rakyat kecil!</div>
+            <textarea id="e1" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">2. Analisis dampak pendudukan Jepang di bidang sosial-budaya, khususnya peran Fujinkai, tragedi jugun ianfu, dan fungsi Keimin Bunka Shidoso dalam mengontrol seni dan budaya!</div>
+            <textarea id="e2" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">3. Uraikan dampak di bidang politik dan pemerintahan, termasuk sentralisasi militeristik dan pembentukan Peta/Heiho, serta jelaskan mengapa Peta dan Heiho disebut "pedang bermata dua"!</div>
+            <textarea id="e3" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">4. Buatlah analisis paradoks (dampak positif vs negatif) dari pendudukan Jepang di Indonesia minimal pada 3 bidang, dan jelaskan mengapa sejarah tidak pernah hitam-putih!</div>
+            <textarea id="e4" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">5. Refleksi: kaitkan penderitaan romusha dan jugun ianfu dengan QS. Al-Baqarah [2]: 205 tentang larangan membuat kerusakan (fasad) di muka bumi! Apa pelajaran moral bagi generasi muda Indonesia?</div>
+            <textarea id="e5" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+    </fieldset>
+
+    <!-- HASIL -->
+    <div class="result-box" id="resultBox">
+        <div class="big" id="hasilTotal">0</div>
+        <p><strong>Nilai Total</strong> (rata-rata Bagian A & B)</p>
+        <p>🔵 Bagian A (PG): <strong id="hasilPG">0/100</strong></p>
+        <div class="bar"><div id="barPG"></div></div>
+        <p>🟠 Bagian B (Essay): <strong id="hasilEssay">0/100</strong> <small>(skor otomatis sementara — nilai final ditentukan guru)</small></p>
+        <div class="bar"><div id="barEssay"></div></div>
+    </div>
+
+    <div class="action-row">
+        <button class="btn btn-primary" id="btnKirim">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button class="btn btn-dark" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-dark" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-outline" id="btnEmail">✉️ KIRIM EMAIL GURU</button>
+        <button class="btn btn-outline" id="btnReset">🔄 MULAI ULANG</button>
+    </div>
+</div>
+
+<div class="nav-buttons" style="margin-top:2rem;">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Pertemuan</a>
+    <a href="#top" class="btn btn-gold">↑ Ke Atas</a>
+    <a href="5.html" class="btn btn-primary">Pertemuan 5: Strategi Bangsa Indonesia →</a>
+</div>
+
+</div><!-- /container -->
+
+<footer>
+    <p>© 2026 Venny Sindya Fitri — SMA IT ABI Center</p>
+    <p>📧 <a href="mailto:venny.sindya38@guru.smp.belajar.id">venny.sindya38@guru.smp.belajar.id</a> | <a href="index.html">Beranda</a> | <a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></p>
+    <p style="font-style:italic;margin-top:.5rem;color:#999;">"Bangsa yang besar adalah bangsa yang menghargai sejarahnya sendiri."</p>
+</footer>
+
+<script>
+/* =========================================================
+   UJI FORMATIF — SKOR, VALIDASI, FORMSUBMIT.CO, PDF
+   ========================================================= */
+const EMAIL_GURU = "venny.sindya38@guru.smp.belajar.id";
+const FORMSUBMIT_URL = "https://formsubmit.co/ajax/" + EMAIL_GURU;
+const JUDUL_BAB = "Pertemuan 4: Dampak Penjajahan Jepang di Bidang Ekonomi, Sosial-Budaya, Politik dan Pemerintahan";
+
+// Kunci jawaban PG
+const PG_KEY = { pg1:"c", pg2:"b", pg3:"a", pg4:"d", pg5:"b", pg6:"c", pg7:"a", pg8:"b", pg9:"c", pg10:"a" };
+const PG_LABEL = {
+ pg1:["Tanam Paksa","Kerja Rodi","Romusha","Heiho"],
+ pg2:["Liberalisme","Autarki","Merkantilisme","Globalisasi"],
+ pg3:["Fujinkai","Seinendan","Keibodan","Peta"],
+ pg4:["Putera","Jawa Hokokai","Gerakan 3A","Keimin Bunka Shidoso"],
+ pg5:["Fujinkai","Jugun Ianfu","Romusha","Geisha"],
+ pg6:["Pembubaran partai politik","Pembentukan Kempetai","Pembentukan Peta dan Heiho","Sentralisasi kekuasaan di Tokyo"],
+ pg7:["Krisis pangan dan hiperinflasi","Berkembangnya industri tekstil","Meningkatnya ekspor kopi","Stabilnya nilai tukar Gulden"],
+ pg8:["Bahasa Jepang menjadi bahasa ibu","Bahasa Indonesia meluas dan berkembang pesat","Sastra Belanda semakin populer","Tidak ada dampak positif di bidang budaya"],
+ pg9:["Ekonomi Liberal","Demokrasi Terpimpin","Total War Mobilization","Akulturasi Budaya"],
+ pg10:["Menunjang logistik Perang Asia Timur Raya","Mensejahterakan rakyat Indonesia","Membangun industri modern di Jawa","Mengembangkan ekspor ke Eropa"]
+};
+const LETTER = {a:"a",b:"b",c:"c",d:"d"};
+
+// Kata kunci untuk skor otomatis essay
+const ESSAY_KEY = {
+ e1:["autarki","romusha","ekonomi","pangan","krisis","kelaparan","kerja paksa","tewas","desa","setoran","panen","jarak","kapas","hiperinflasi"],
+ e2:["fujinkai","jugun ianfu","keimin bunka shidoso","perempuan","budaya","seni","propaganda","eksploitasi","trauma","ham","pelanggaran","mobilisasi"],
+ e3:["politik","pemerintahan","sentralisasi","militer","peta","heiho","pedang bermata dua","tni","kader","senjata","melawan","belanda","kemerdekaan"],
+ e4:["positif","negatif","paradoks","bahasa","pendidikan","penderitaan","romusha","kemerdekaan","nation-building","sejarah","hitam putih","mozaik"],
+ e5:["fasad","kerusakan","baqarah","romusha","jugun ianfu","kemanusiaan","islam","pelajaran","generasi","merdeka","taqwa","kezaliman","menyayangi"]
+};
+
+function getData(){
+    return {
+        nama: v("dNama"), nis: v("dNis"), kelas: v("dKelas"),
+        tanggal: v("dTanggal") || new Date().toLocaleDateString("id-ID"),
+        mapel: v("dMapel"), sekolah: v("dSekolah"), semester: v("dSemester")
+    };
+}
+function v(id){ return document.getElementById(id).value.trim(); }
+
+function validateData(){
+    const d = getData();
+    if(!d.nama || !d.nis || !d.kelas){ showErr("⚠️ Lengkapi terlebih dahulu: Nama, NIS/NISN, dan Kelas!"); return null; }
+    hideMsg(); return d;
+}
+
+function scorePG(){
+    let s = 0, wrong = [];
+    for(const q in PG_KEY){
+        const sel = document.querySelector(`input[name=${q}]:checked`);
+        if(sel && sel.value === PG_KEY[q]) s += 10;
+        else wrong.push(q);
+    }
+    return {score:s, wrong};
+}
+function scoreEssay(){
+    let s = 0, empty = [];
+    for(const q in ESSAY_KEY){
+        const txt = (v(q) || "").toLowerCase();
+        if(txt.length < 10){ empty.push(q); }
+        let m = 0;
+        ESSAY_KEY[q].forEach(k => { if(txt.includes(k)) m++; });
+        s += Math.min(20, m * 4);
+    }
+    return {score:s, empty};
+}
+function showErr(t){ const e=document.getElementById("msgErr"); e.textContent=t; e.style.display="block"; document.getElementById("msgOk").style.display="none"; }
+function showOk(t){ const e=document.getElementById("msgOk"); e.textContent=t; e.style.display="block"; document.getElementById("msgErr").style.display="none"; }
+function hideMsg(){ document.getElementById("msgErr").style.display="none"; document.getElementById("msgOk").style.display="none"; }
+
+function renderResult(){
+    const pg = scorePG(), es = scoreEssay();
+    const total = Math.round((pg.score + es.score)/2);
+    document.getElementById("resultBox").style.display="block";
+    document.getElementById("hasilTotal").textContent = total;
+    document.getElementById("hasilPG").textContent = pg.score + "/100";
+    document.getElementById("hasilEssay").textContent = es.score + "/100";
+    document.getElementById("barPG").style.width = pg.score + "%";
+    document.getElementById("barEssay").style.width = es.score + "%";
+    return {pg, es, total};
+}
+
+function buildPayload(){
+    const d = getData();
+    const pg = scorePG(), es = scoreEssay();
+    const total = Math.round((pg.score + es.score)/2);
+    const payload = {
+        _subject: "📩 Hasil Uji Formatif Pertemuan 4 — " + d.nama + " (" + d.kelas + ")",
+        _template: "table",
+        _captcha: "false",
+        "Nama Peserta": d.nama,
+        "NIS/NISN": d.nis,
+        "Kelas": d.kelas,
+        "Tanggal Ujian": d.tanggal,
+        "Mata Pelajaran": d.mapel,
+        "Sekolah": d.sekolah,
+        "Semester": d.semester,
+        "Bab": JUDUL_BAB,
+        "Skor PG (Bagian A)": pg.score + "/100",
+        "Skor Essay (Bagian B, otomatis)": es.score + "/100",
+        "NILAI TOTAL": total
+    };
+    for(let i=1;i<=10;i++){
+        const sel = document.querySelector(`input[name=pg${i}]:checked`);
+        payload[`Jawaban PG ${i}`] = sel ? `${LETTER[sel.value]}. ${PG_LABEL["pg"+i][["a","b","c","d"].indexOf(sel.value)]}` : "(kosong)";
+    }
+    for(let i=1;i<=5;i++){ payload[`Jawaban Essay ${i}`] = v("e"+i) || "(kosong)"; }
+    return {payload, pg, es, total};
+}
+
+/* ---- KIRIM KE FORMSUBMIT.CO (AJAX) ---- */
+document.getElementById("btnKirim").addEventListener("click", async function(){
+    const d = validateData(); if(!d) return;
+    const pg = scorePG(); if(pg.wrong.length){ showErr("⚠️ Masih ada " + pg.wrong.length + " soal PG yang belum dijawab!"); return; }
+    const es = scoreEssay(); if(es.empty.length){ showErr("⚠️ Mohon isi semua " + es.empty.length + " soal essay terlebih dahulu!"); return; }
+    const {payload, total} = buildPayload();
+    this.disabled = true; this.textContent = "⏳ Mengirim...";
+    try{
+        const res = await fetch(FORMSUBMIT_URL, {
+            method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"},
+            body: JSON.stringify(payload)
+        });
+        const j = await res.json();
+        if(j.success === "true" || res.ok){
+            renderResult();
+            showOk("✅ Jawaban berhasil dikirim ke guru (" + EMAIL_GURU + "). Nilai kamu: " + total + ". Terima kasih, " + d.nama + "!");
+        } else { throw new Error(); }
+    }catch(e){
+        showErr("❌ Gagal mengirim. Pastikan koneksi internet aktif & email sudah diaktifkan di formSubmit. Silakan coba lagi.");
+    }
+    this.disabled = false; this.textContent = "✉️ KIRIM JAWABAN & LIHAT HASIL";
+});
+
+/* ---- UNDUH PDF LENGKAP ---- */
+document.getElementById("btnPdf").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF();
+    let y = 15; const W = 190;
+    const line = (t, size=10, style="normal") => {
+        doc.setFont("helvetica", style); doc.setFontSize(size);
+        const arr = doc.splitTextToSize(t, W);
+        if(y + arr.length*6 > 280){ doc.addPage(); y = 15; }
+        doc.text(arr, 10, y); y += arr.length*6 + 2;
+    };
+    line("HASIL UJI FORMATIF — " + JUDUL_BAB.toUpperCase(), 13, "bold");
+    line("Buku: INDONESIA DI BAWAH TIRANI JEPANG — Venny Sindya Fitri", 9);
+    line("------------------------------------------------------------------", 9);
+    line(`Nama: ${d.nama}   |   NIS/NISN: ${d.nis}   |   Kelas: ${d.kelas}`);
+    line(`Mapel: ${d.mapel}   |   Sekolah: ${d.sekolah}   |   Semester: ${d.semester}`);
+    line(`Tanggal: ${d.tanggal}`);
+    line("------------------------------------------------------------------", 9);
+    line("BAGIAN A — PILIHAN GANDA (Skor: " + pg.score + "/100)", 11, "bold");
+    for(let i=1;i<=10;i++){
+        const sel = document.querySelector(`input[name=pg${i}]:checked`);
+        const benar = sel && sel.value === PG_KEY["pg"+i];
+        line(`${i}. Jawaban: ${sel ? LETTER[sel.value] : "-"} | ${benar ? "✅ BENAR" : "❌ SALAH"}`, 9);
+    }
+    line("BAGIAN B — ESSAY (Skor otomatis: " + es.score + "/100)", 11, "bold");
+    for(let i=1;i<=5;i++){ line(`Essay ${i}: ${v("e"+i) || "(kosong)"}`, 9); }
+    line("------------------------------------------------------------------", 9);
+    line("NILAI TOTAL (rata-rata A & B): " + total, 14, "bold");
+    line("Catatan: Skor essay bersifat sementara; nilai final ditentukan oleh guru.", 8);
+    doc.save(`UjiFormatif-Pertemuan4-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+});
+
+/* ---- UNDUH SKOR SAJA ---- */
+document.getElementById("btnSkor").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const txt =
+`HASIL UJI FORMATIF
+${JUDUL_BAB}
+==============================
+Nama      : ${d.nama}
+NIS/NISN  : ${d.nis}
+Kelas     : ${d.kelas}
+Tanggal   : ${d.tanggal}
+Sekolah   : ${d.sekolah}
+------------------------------
+Skor PG     : ${pg.score}/100
+Skor Essay  : ${es.score}/100
+NILAI TOTAL : ${total}
+==============================`;
+    const blob = new Blob([txt], {type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `Skor-Pertemuan4-${d.nama.replace(/[^a-z0-9]/gi,"_")}.txt`;
+    a.click();
+});
+
+/* ---- KIRIM EMAIL GURU ---- */
+document.getElementById("btnEmail").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const body =
+`Kepada Ibu Venny Sindya Fitri,
+berikut hasil Uji Formatif Pertemuan 4 saya:
+
+Nama: ${d.nama}
+NIS: ${d.nis}
+Kelas: ${d.kelas}
+Tanggal: ${d.tanggal}
+
+Skor PG: ${pg.score}/100
+Skor Essay: ${es.score}/100
+NILAI TOTAL: ${total}
+
+Wassalamu'alaikum wr. wb.`;
+    window.location.href = `mailto:${EMAIL_GURU}?subject=${encodeURIComponent("Hasil Uji Formatif Pertemuan 4 — " + d.nama)}&body=${encodeURIComponent(body)}`;
+});
+
+/* ---- RESET ---- */
+document.getElementById("btnReset").addEventListener("click", function(){
+    document.querySelectorAll("input[type=radio]").forEach(r => r.checked = false);
+    document.querySelectorAll("textarea").forEach(t => t.value = "");
+    document.getElementById("dNama").value = ""; document.getElementById("dNis").value = ""; document.getElementById("dKelas").value = "";
+    document.getElementById("resultBox").style.display = "none";
+    hideMsg();
+    showOk("🔄 Form dikosongkan. Silakan isi kembali.");
+});
+
+// Isi tanggal otomatis
+document.getElementById("dTanggal").valueAsDate = new Date();
+</script>
+</body>
+</html>

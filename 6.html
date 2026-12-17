@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian Tengah Semester (ATS) — Bab 3: Di Bawah Tirani Jepang</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; line-height:1.7; color:#333; background:#f5f5f5; }
+    a { color:#DC143C; }
+    .topnav { background:linear-gradient(135deg,#8B0000,#DC143C); padding:1rem 2rem; position:sticky; top:0; z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.3); }
+    .topnav .brand { color:#FFD700; font-weight:700; letter-spacing:2px; text-align:center; font-size:.9rem; margin-bottom:.4rem; }
+    .topnav ul { list-style:none; display:flex; justify-content:center; flex-wrap:wrap; gap:1.5rem; }
+    .topnav a { color:#fff; text-decoration:none; font-weight:500; }
+    .topnav a:hover { color:#FFD700; }
+    .chapter-banner { background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)), url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1200') center/cover; color:#fff; text-align:center; padding:3.5rem 1.5rem; }
+    .chapter-banner .label { background:#FFD700; color:#8B0000; padding:.3rem 1rem; border-radius:20px; font-size:.85rem; letter-spacing:1px; font-weight:700; }
+    .chapter-banner h1 { font-size:2.4rem; margin:1rem 0 .5rem; color:#FFD700; text-shadow:2px 2px 4px rgba(0,0,0,.6); }
+    .chapter-banner p { max-width:800px; margin:0 auto; font-style:italic; }
+    .nav-buttons { text-align:center; margin:1.5rem 0; }
+    .btn { display:inline-block; padding:.7rem 1.5rem; border:none; border-radius:5px; text-decoration:none; font-weight:700; cursor:pointer; margin:.3rem; transition:all .3s; font-size:1rem; }
+    .btn-primary { background:#DC143C; color:#fff; }
+    .btn-primary:hover { background:#8B0000; transform:translateY(-2px); }
+    .btn-gold { background:#FFD700; color:#8B0000; }
+    .btn-gold:hover { background:#fff; }
+    .btn-outline { background:transparent; border:2px solid #DC143C; color:#DC143C; }
+    .btn-outline:hover { background:#DC143C; color:#fff; }
+    .btn-dark { background:#2c2c2c; color:#fff; }
+    .btn-dark:hover { background:#555; }
+    .container { max-width:1100px; margin:0 auto; padding:2rem 1.5rem; }
+    section.content { background:#fff; border-radius:10px; padding:2rem; box-shadow:0 4px 15px rgba(0,0,0,.08); margin-bottom:2rem; }
+    h2 { color:#8B0000; border-bottom:3px solid #DC143C; padding-bottom:.5rem; margin-bottom:1.2rem; font-size:1.7rem; }
+    h3 { color:#DC143C; margin:1.5rem 0 .8rem; font-size:1.25rem; }
+    p { margin-bottom:1rem; text-align:justify; }
+    ul, ol { margin:0 0 1rem 1.5rem; }
+    li { margin-bottom:.4rem; }
+    .info-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; margin:1.5rem 0; }
+    .info-card { background:linear-gradient(135deg,#fff5f5,#ffe0e0); padding:1.2rem; border-radius:8px; border-left:4px solid #DC143C; text-align:center; }
+    .info-card .num { font-size:2rem; font-weight:800; color:#8B0000; }
+    .info-card .lbl { color:#555; font-size:.9rem; }
+    .quiz-header { background:linear-gradient(135deg,#8B0000,#DC143C); color:#fff; text-align:center; padding:2rem; border-radius:10px 10px 0 0; }
+    .quiz-header h2 { color:#FFD700; border:none; }
+    .quiz-body { background:#fff; border-radius:0 0 10px 10px; padding:2rem; box-shadow:0 4px 15px rgba(0,0,0,.1); }
+    .quiz-note { background:#fff8e1; border:1px solid #FFD700; border-radius:6px; padding:.8rem 1rem; margin-bottom:1.2rem; font-weight:600; color:#7a5c00; }
+    .fieldset { border:2px solid #eee; border-radius:8px; padding:1.2rem; margin-bottom:1.5rem; }
+    .fieldset legend { font-weight:700; color:#8B0000; padding:0 .6rem; }
+    .form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; }
+    label { font-weight:600; font-size:.9rem; display:block; margin-bottom:.3rem; }
+    input[type=text], input[type=email], input[type=date], select, textarea {
+        width:100%; padding:.6rem .8rem; border:2px solid #ddd; border-radius:6px; font-family:inherit; font-size:.95rem;
+    }
+    input:focus, select:focus, textarea:focus { outline:none; border-color:#DC143C; }
+    .q { margin-bottom:1.3rem; padding-bottom:1rem; border-bottom:1px dashed #ddd; }
+    .q:last-child { border-bottom:none; }
+    .q-text { font-weight:600; margin-bottom:.6rem; }
+    .q-badge { display:inline-block; background:#8B0000; color:#fff; padding:.15rem .5rem; border-radius:4px; font-size:.75rem; margin-right:.5rem; }
+    .opt { display:block; padding:.45rem .7rem; margin:.25rem 0; border:2px solid #eee; border-radius:6px; cursor:pointer; transition:.2s; }
+    .opt:hover { background:#fff5f5; border-color:#DC143C; }
+    .opt input { margin-right:.5rem; }
+    .opt.selected { background:#fff5f5; border-color:#DC143C; }
+    /* True/False Toggle */
+    .tf-row { display:flex; gap:1rem; margin:.3rem 0; }
+    .tf-btn { flex:1; padding:.6rem; border:2px solid #ddd; border-radius:6px; text-align:center; cursor:pointer; font-weight:600; transition:.2s; background:#fafafa; }
+    .tf-btn:hover { border-color:#DC143C; }
+    .tf-btn.active-true { background:#e8f5e9; border-color:#2E7D32; color:#1B5E20; }
+    .tf-btn.active-false { background:#fdecea; border-color:#c0392b; color:#c0392b; }
+    /* Matching */
+    .match-row { display:grid; grid-template-columns:1fr auto 1fr; gap:.8rem; align-items:center; padding:.6rem; background:#fafafa; border-radius:6px; margin:.3rem 0; }
+    .match-left { font-weight:600; padding:.5rem; background:#fff8e1; border-radius:6px; }
+    .match-arrow { color:#DC143C; font-size:1.2rem; }
+    .match-right select { width:100%; }
+    /* Result */
+    .result-box { background:#f9f9f9; border:2px solid #8B0000; border-radius:10px; padding:1.5rem; text-align:center; margin:1.5rem 0; display:none; }
+    .result-box .big { font-size:3rem; font-weight:800; color:#DC143C; }
+    .bar { height:14px; background:#eee; border-radius:7px; overflow:hidden; margin:.4rem 0 1rem; }
+    .bar > div { height:100%; background:linear-gradient(90deg,#DC143C,#FFD700); width:0; transition:width .8s; }
+    .score-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; margin:1rem 0; }
+    .score-item { background:#fff; padding:1rem; border-radius:8px; border:1px solid #eee; }
+    .score-item .val { font-size:1.5rem; font-weight:700; color:#8B0000; }
+    .msg { padding:1rem; border-radius:8px; margin:1rem 0; display:none; font-weight:600; }
+    .msg.err { background:#fdecea; color:#c0392b; border:1px solid #c0392b; }
+    .msg.ok { background:#e8f5e9; color:#1B5E20; border:1px solid #2E7D32; }
+    .action-row { text-align:center; margin-top:1.5rem; }
+    footer { background:#2c2c2c; color:#ccc; text-align:center; padding:1.8rem; margin-top:2rem; }
+    footer a { color:#FFD700; text-decoration:none; }
+    @media(max-width:700px){ .chapter-banner h1{font-size:1.6rem;} h2{font-size:1.4rem;} .match-row{grid-template-columns:1fr;} }
+</style>
+</head>
+<body id="top">
+
+<!-- NAVIGASI -->
+<nav class="topnav">
+    <div class="brand">📖 INDONESIA DI BAWAH TIRANI JEPANG — Venny Sindya Fitri</div>
+    <ul>
+        <li><a href="index.html">🏠 Beranda</a></li>
+        <li><a href="index.html#about">Tentang</a></li>
+        <li><a href="index.html#toc">📚 Daftar Pertemuan</a></li>
+        <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+</nav>
+
+<!-- BANNER -->
+<div class="chapter-banner">
+    <span class="label">🏆 UJIAN TENGAH SEMESTER (ATS)</span>
+    <h1>Bab 3 — Di Bawah Tirani Jepang</h1>
+    <p>Evaluasi komprehensif Pertemuan 1–5: Masuknya Jepang, Sistem Pemerintahan, Transformasi Politik, Dampak Multidimensi, dan Strategi Perjuangan Bangsa Indonesia.</p>
+</div>
+
+<div class="nav-buttons">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Pertemuan</a>
+    <a href="#ujian" class="btn btn-primary">🎯 Mulai Ujian</a>
+    <a href="7.html" class="btn btn-gold">Pertemuan 7 (Setelah ATS) →</a>
+</div>
+
+<div class="container">
+
+<!-- INFO UJIAN -->
+<section class="content">
+    <h2>📋 Informasi Ujian</h2>
+    <div class="info-grid">
+        <div class="info-card">
+            <div class="num">40</div>
+            <div class="lbl">Total Soal</div>
+        </div>
+        <div class="info-card">
+            <div class="num">100</div>
+            <div class="lbl">Skor Maksimal</div>
+        </div>
+        <div class="info-card">
+            <div class="num">90</div>
+            <div class="lbl">Menit (Rekomendasi)</div>
+        </div>
+        <div class="info-card">
+            <div class="num">5</div>
+            <div class="lbl">Pertemuan (Materi)</div>
+        </div>
+    </div>
+    <h3>📊 Komposisi Soal</h3>
+    <div class="table-scroll">
+    <table>
+        <tr><th>Jenis Soal</th><th>Jumlah</th><th>Bobot</th><th>Total</th></tr>
+        <tr><td>Pilihan Ganda (A-E)</td><td>20 soal</td><td>2 poin/soal</td><td>40 poin</td></tr>
+        <tr><td>Pilihan Ganda Kompleks (A-E, multi-jawaban)</td><td>10 soal</td><td>2 poin/soal</td><td>20 poin</td></tr>
+        <tr><td>Benar / Salah</td><td>5 soal</td><td>4 poin/soal</td><td>20 poin</td></tr>
+        <tr><td>Menjodohkan</td><td>5 soal</td><td>4 poin/soal</td><td>20 poin</td></tr>
+        <tr><th colspan="3">TOTAL</th><th>100 poin</th></tr>
+    </table>
+    </div>
+    <h3>📚 Cakupan Materi</h3>
+    <ul>
+        <li><strong>Pertemuan 1:</strong> Masuknya Jepang, Pearl Harbor, Kapitulasi Kalijati, ABDACOM</li>
+        <li><strong>Pertemuan 2:</strong> Sistem pemerintahan militer, 3 komando, Tonarigumi, birokrasi</li>
+        <li><strong>Pertemuan 3:</strong> Transformasi politik, Putera, Jawa Hokokai, Masyumi, Seikeirei</li>
+        <li><strong>Pertemuan 4:</strong> Romusha, Fujinkai, Jugun Ianfu, dampak multidimensi</li>
+        <li><strong>Pertemuan 5:</strong> Perlawanan fisik, gerakan bawah tanah, diplomasi, BPUPKI/PPKI</li>
+    </ul>
+    <div class="box box-warn" style="background:#fdecea; border-left:5px solid #c0392b; padding:1rem 1.5rem; border-radius:8px; margin-top:1rem;">
+        <h4 style="color:#c0392b;">⚠️ Petunjuk Pengerjaan</h4>
+        <ul style="margin:0;">
+            <li>Isi <strong>semua data diri</strong> sebelum mengerjakan soal.</li>
+            <li>Pilihan Ganda Kompleks: pilih <strong>semua jawaban yang benar</strong> (bisa lebih dari satu).</li>
+            <li>Benar/Salah: klik tombol <strong>B</strong> atau <strong>S</strong> untuk memilih.</li>
+            <li>Menjodohkan: pilih pasangan yang tepat dari dropdown.</li>
+            <li>Klik <strong>"KIRIM JAWABAN & LIHAT HASIL"</strong> untuk melihat skor dan mengirim ke guru.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ================= UJIAN ================= -->
+<div class="quiz-header" id="ujian">
+    <h2>🏆 UJIAN TENGAH SEMESTER</h2>
+    <p>Bab 3: Di Bawah Tirani Jepang</p>
+    <p style="font-size:.9rem;">📝 20 PG + 10 PG Kompleks + 5 B/S + 5 Menjodohkan | 📚 Materi: Pertemuan 1–5</p>
+</div>
+
+<div class="quiz-body">
+    <div class="quiz-note">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum menekan tombol kirim!</div>
+    <div class="msg err" id="msgErr"></div>
+    <div class="msg ok" id="msgOk"></div>
+
+    <!-- DATA PESERTA -->
+    <fieldset class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="form-grid">
+            <div><label>* Nama Lengkap</label><input type="text" id="dNama" placeholder="Nama lengkap..."></div>
+            <div><label>* NIS / NISN</label><input type="text" id="dNis" placeholder="Nomor induk siswa..."></div>
+            <div><label>* Kelas</label><input type="text" id="dKelas" placeholder="Contoh: XI IPS 1"></div>
+            <div><label>📅 Tanggal Ujian</label><input type="date" id="dTanggal"></div>
+            <div><label>Mata Pelajaran</label><input type="text" id="dMapel" value="Sejarah Indonesia" readonly></div>
+            <div><label>Sekolah</label><input type="text" id="dSekolah" value="SMA IT ABI Center" readonly></div>
+            <div><label>Semester</label>
+                <select id="dSemester"><option value="Genap (Semester 2)" selected>Genap (Semester 2)</option><option>Ganjil (Semester 1)</option></select>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- ================= BAGIAN A: PILIHAN GANDA ================= -->
+    <fieldset class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda (20 soal × 2 poin = 40 poin)</legend>
+        <p style="font-size:.9rem; color:#666; margin-bottom:1rem;">Pilih <strong>satu</strong> jawaban yang paling tepat.</p>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P1</span>1. Peristiwa yang memicu pecahnya Perang Pasifik dan menjadi pemicu masuknya Jepang ke Asia Tenggara adalah...</div>
+            <label class="opt"><input type="radio" name="pg1" value="a"> a. Invasi Manchuria 1931</label>
+            <label class="opt"><input type="radio" name="pg1" value="b"> b. Serangan ke Pearl Harbor, 7 Desember 1941</label>
+            <label class="opt"><input type="radio" name="pg1" value="c"> c. Jatuhnya Singapura, Februari 1942</label>
+            <label class="opt"><input type="radio" name="pg1" value="d"> d. Pemboman Hiroshima, 6 Agustus 1945</label>
+            <label class="opt"><input type="radio" name="pg1" value="e"> e. Kapitulasi Belanda di Kalijati</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P1</span>2. Kota pertama di Hindia Belanda yang didarati Jepang pada 11 Januari 1942 adalah...</div>
+            <label class="opt"><input type="radio" name="pg2" value="a"> a. Surabaya</label>
+            <label class="opt"><input type="radio" name="pg2" value="b"> b. Batavia</label>
+            <label class="opt"><input type="radio" name="pg2" value="c"> c. Tarakan</label>
+            <label class="opt"><input type="radio" name="pg2" value="d"> d. Palembang</label>
+            <label class="opt"><input type="radio" name="pg2" value="e"> e. Makassar</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P1</span>3. Kapitulasi Kalijati yang menandai jatuhnya Hindia Belanda kepada Jepang terjadi pada tanggal...</div>
+            <label class="opt"><input type="radio" name="pg3" value="a"> a. 7 Desember 1941</label>
+            <label class="opt"><input type="radio" name="pg3" value="b"> b. 11 Januari 1942</label>
+            <label class="opt"><input type="radio" name="pg3" value="c"> c. 27 Februari 1942</label>
+            <label class="opt"><input type="radio" name="pg3" value="d"> d. 8 Maret 1942</label>
+            <label class="opt"><input type="radio" name="pg3" value="e"> e. 17 Agustus 1945</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P2</span>4. Wilayah Jawa dan Madura pada masa pendudukan Jepang berada di bawah komando...</div>
+            <label class="opt"><input type="radio" name="pg4" value="a"> a. Angkatan Darat ke-25</label>
+            <label class="opt"><input type="radio" name="pg4" value="b"> b. Armada Selatan ke-2</label>
+            <label class="opt"><input type="radio" name="pg4" value="c"> c. Angkatan Darat ke-16</label>
+            <label class="opt"><input type="radio" name="pg4" value="d"> d. Angkatan Laut ke-3</label>
+            <label class="opt"><input type="radio" name="pg4" value="e"> e. Pemerintah Sipil Belanda</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P2</span>5. Pusat pemerintahan Tentara Angkatan Darat ke-25 yang menguasai Sumatra berkedudukan di...</div>
+            <label class="opt"><input type="radio" name="pg5" value="a"> a. Medan</label>
+            <label class="opt"><input type="radio" name="pg5" value="b"> b. Palembang</label>
+            <label class="opt"><input type="radio" name="pg5" value="c"> c. Padang</label>
+            <label class="opt"><input type="radio" name="pg5" value="d"> d. Bukittinggi</label>
+            <label class="opt"><input type="radio" name="pg5" value="e"> e. Banda Aceh</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P2</span>6. Unit kontrol sosial terkecil pada masa pendudukan Jepang yang mengikat 10–20 rumah disebut...</div>
+            <label class="opt"><input type="radio" name="pg6" value="a"> a. Rukun Warga</label>
+            <label class="opt"><input type="radio" name="pg6" value="b"> b. Ku</label>
+            <label class="opt"><input type="radio" name="pg6" value="c"> c. Son</label>
+            <label class="opt"><input type="radio" name="pg6" value="d"> d. Tonarigumi</label>
+            <label class="opt"><input type="radio" name="pg6" value="e"> e. Gun</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P3</span>7. Organisasi yang dipimpin oleh "4 Serangkai" (Soekarno, Hatta, Ki Hajar Dewantara, Mas Mansyur) pada tahun 1943 adalah...</div>
+            <label class="opt"><input type="radio" name="pg7" value="a"> a. Jawa Hokokai</label>
+            <label class="opt"><input type="radio" name="pg7" value="b"> b. Gerakan 3A</label>
+            <label class="opt"><input type="radio" name="pg7" value="c"> c. MIAI</label>
+            <label class="opt"><input type="radio" name="pg7" value="d"> d. Putera (Pusat Tenaga Rakyat)</label>
+            <label class="opt"><input type="radio" name="pg7" value="e"> e. Masyumi</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P3</span>8. Ritual wajib membungkuk ke arah Istana Kekaisaran Tokyo setiap pagi yang ditolak banyak ulama disebut...</div>
+            <label class="opt"><input type="radio" name="pg8" value="a"> a. Bushido</label>
+            <label class="opt"><input type="radio" name="pg8" value="b"> b. Seikeirei</label>
+            <label class="opt"><input type="radio" name="pg8" value="c"> c. Hakko Ichiu</label>
+            <label class="opt"><input type="radio" name="pg8" value="d"> d. Kokutai</label>
+            <label class="opt"><input type="radio" name="pg8" value="e"> e. Shinto</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P3</span>9. Organisasi pengganti MIAI yang dibentuk November 1943 sebagai wadah umat Islam adalah...</div>
+            <label class="opt"><input type="radio" name="pg9" value="a"> a. Putera</label>
+            <label class="opt"><input type="radio" name="pg9" value="b"> b. Jawa Hokokai</label>
+            <label class="opt"><input type="radio" name="pg9" value="c"> c. Masyumi</label>
+            <label class="opt"><input type="radio" name="pg9" value="d"> d. Gerakan 3A</label>
+            <label class="opt"><input type="radio" name="pg9" value="e"> e. Peta</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P4</span>10. Sistem kerja paksa pada masa pendudukan Jepang yang mengakibatkan ratusan ribu rakyat Indonesia tewas disebut...</div>
+            <label class="opt"><input type="radio" name="pg10" value="a"> a. Tanam Paksa</label>
+            <label class="opt"><input type="radio" name="pg10" value="b"> b. Kerja Rodi</label>
+            <label class="opt"><input type="radio" name="pg10" value="c"> c. Heiho</label>
+            <label class="opt"><input type="radio" name="pg10" value="d"> d. Romusha</label>
+            <label class="opt"><input type="radio" name="pg10" value="e"> e. Fujinkai</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P4</span>11. Organisasi wanita bentukan Jepang yang memobilisasi perempuan untuk mendukung perang disebut...</div>
+            <label class="opt"><input type="radio" name="pg11" value="a"> a. Keibodan</label>
+            <label class="opt"><input type="radio" name="pg11" value="b"> b. Seinendan</label>
+            <label class="opt"><input type="radio" name="pg11" value="c"> c. Fujinkai</label>
+            <label class="opt"><input type="radio" name="pg11" value="d"> d. Peta</label>
+            <label class="opt"><input type="radio" name="pg11" value="e"> e. Heiho</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P4</span>12. Perempuan Indonesia yang dipaksa menjadi budak seks oleh tentara Jepang disebut...</div>
+            <label class="opt"><input type="radio" name="pg12" value="a"> a. Geisha</label>
+            <label class="opt"><input type="radio" name="pg12" value="b"> b. Fujinkai</label>
+            <label class="opt"><input type="radio" name="pg12" value="c"> c. Romusha</label>
+            <label class="opt"><input type="radio" name="pg12" value="d"> d. Jugun Ianfu</label>
+            <label class="opt"><input type="radio" name="pg12" value="e"> e. Keimin Bunka</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P4</span>13. Kebijakan ekonomi Jepang yang mewajibkan setiap wilayah memenuhi kebutuhannya sendiri untuk perang disebut...</div>
+            <label class="opt"><input type="radio" name="pg13" value="a"> a. Liberalisme</label>
+            <label class="opt"><input type="radio" name="pg13" value="b"> b. Merkantilisme</label>
+            <label class="opt"><input type="radio" name="pg13" value="c"> c. Autarki</label>
+            <label class="opt"><input type="radio" name="pg13" value="d"> d. Globalisasi</label>
+            <label class="opt"><input type="radio" name="pg13" value="e"> e. Kapitalisme</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P5</span>14. Perlawanan Peta Blitar pada 14 Februari 1945 dipimpin oleh...</div>
+            <label class="opt"><input type="radio" name="pg14" value="a"> a. Soedirman</label>
+            <label class="opt"><input type="radio" name="pg14" value="b"> b. Soeharto</label>
+            <label class="opt"><input type="radio" name="pg14" value="c"> c. Supriyadi</label>
+            <label class="opt"><input type="radio" name="pg14" value="d"> d. Amir Sjarifuddin</label>
+            <label class="opt"><input type="radio" name="pg14" value="e"> e. Sutan Sjahrir</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P5</span>15. Tokoh ulama yang memimpin Perlawanan Singaparna pada 25 Februari 1944 dan dihukum mati oleh Jepang adalah...</div>
+            <label class="opt"><input type="radio" name="pg15" value="a"> a. KH Hasyim Asy'ari</label>
+            <label class="opt"><input type="radio" name="pg15" value="b"> b. KH Mas Mansyur</label>
+            <label class="opt"><input type="radio" name="pg15" value="c"> c. KH Ahmad Dahlan</label>
+            <label class="opt"><input type="radio" name="pg15" value="d"> d. KH Zainal Mustafa</label>
+            <label class="opt"><input type="radio" name="pg15" value="e"> e. KH Abdul Halim</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P5</span>16. Tokoh yang memimpin gerakan bawah tanah dengan menyadap radio BBC dan menerbitkan pamflet adalah...</div>
+            <label class="opt"><input type="radio" name="pg16" value="a"> a. Soekarno</label>
+            <label class="opt"><input type="radio" name="pg16" value="b"> b. Mohammad Hatta</label>
+            <label class="opt"><input type="radio" name="pg16" value="c"> c. Ki Hajar Dewantara</label>
+            <label class="opt"><input type="radio" name="pg16" value="d"> d. Sutan Sjahrir</label>
+            <label class="opt"><input type="radio" name="pg16" value="e"> e. Mas Mansyur</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P5</span>17. BPUPKI (Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia) dibentuk pada tanggal...</div>
+            <label class="opt"><input type="radio" name="pg17" value="a"> a. 29 Mei 1945</label>
+            <label class="opt"><input type="radio" name="pg17" value="b"> b. 1 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg17" value="c"> c. 22 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg17" value="d"> d. 1 Maret 1945</label>
+            <label class="opt"><input type="radio" name="pg17" value="e"> e. 7 Agustus 1945</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P5</span>18. Pancasila pertama kali disampaikan oleh Ir. Soekarno dalam sidang BPUPKI pada tanggal...</div>
+            <label class="opt"><input type="radio" name="pg18" value="a"> a. 29 Mei 1945</label>
+            <label class="opt"><input type="radio" name="pg18" value="b"> b. 31 Mei 1945</label>
+            <label class="opt"><input type="radio" name="pg18" value="c"> c. 1 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg18" value="d"> d. 22 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg18" value="e"> e. 10 Juli 1945</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P5</span>19. Piagam Jakarta (Jakarta Charter) yang merumuskan dasar negara dengan kompromi golongan Islam dan nasionalis ditandatangani pada tanggal...</div>
+            <label class="opt"><input type="radio" name="pg19" value="a"> a. 1 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg19" value="b"> b. 10 Juli 1945</label>
+            <label class="opt"><input type="radio" name="pg19" value="c"> c. 7 Agustus 1945</label>
+            <label class="opt"><input type="radio" name="pg19" value="d"> d. 22 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg19" value="e"> e. 17 Agustus 1945</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">P5</span>20. Strategi "kooperasi kritis" yang dipilih Soekarno-Hatta dalam menghadapi Jepang berarti...</div>
+            <label class="opt"><input type="radio" name="pg20" value="a"> a. Menolak segala bentuk kerja sama dengan Jepang</label>
+            <label class="opt"><input type="radio" name="pg20" value="b"> b. Kolaborasi total dengan Jepang untuk keuntungan pribadi</label>
+            <label class="opt"><input type="radio" name="pg20" value="c"> c. Bekerja sama dari dalam tanpa mengkhianati prinsip kemerdekaan</label>
+            <label class="opt"><input type="radio" name="pg20" value="d"> d. Melarikan diri ke luar negeri</label>
+            <label class="opt"><input type="radio" name="pg20" value="e"> e. Membentuk pemerintahan tandingan</label></div>
+    </fieldset>
+
+    <!-- ================= BAGIAN B: PILIHAN GANDA KOMPLEKS ================= -->
+    <fieldset class="fieldset">
+        <legend>📋 Bagian B – Pilihan Ganda Kompleks (10 soal × 2 poin = 20 poin)</legend>
+        <p style="font-size:.9rem; color:#666; margin-bottom:1rem;">Pilih <strong>SEMUA jawaban yang benar</strong> (bisa lebih dari satu). Centang semua opsi yang tepat.</p>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K1</span>1. Faktor-faktor yang menyebabkan Hindia Belanda jatuh ke tangan Jepang dalam waktu kurang dari tiga bulan adalah... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk1" value="a"> a. Belanda meremehkan kekuatan militer Jepang</label>
+            <label class="opt"><input type="checkbox" name="pk1" value="b"> b. Bantuan Sekutu terlambat dan tidak memadai</label>
+            <label class="opt"><input type="checkbox" name="pk1" value="c"> c. Jepang memiliki keunggulan udara yang signifikan</label>
+            <label class="opt"><input type="checkbox" name="pk1" value="d"> d. Moral tentara KNIL yang rendah</label>
+            <label class="opt"><input type="checkbox" name="pk1" value="e"> e. Belanda memiliki persenjataan yang lebih modern</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K2</span>2. Tiga wilayah komando militer Jepang di Indonesia adalah... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk2" value="a"> a. Jawa-Madura di bawah Angkatan Darat ke-16</label>
+            <label class="opt"><input type="checkbox" name="pk2" value="b"> b. Sumatra di bawah Angkatan Darat ke-25</label>
+            <label class="opt"><input type="checkbox" name="pk2" value="c"> c. Kalimantan di bawah Angkatan Darat ke-30</label>
+            <label class="opt"><input type="checkbox" name="pk2" value="d"> d. Indonesia Timur di bawah Armada Selatan ke-2</label>
+            <label class="opt"><input type="checkbox" name="pk2" value="e"> e. Sulawesi di bawah Angkatan Laut ke-5</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K3</span>3. Kebijakan "pro-Indonesia" yang secara paradoks justru memperkuat identitas nasional Indonesia adalah... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk3" value="a"> a. Pelarangan bahasa Belanda</label>
+            <label class="opt"><input type="checkbox" name="pk3" value="b"> b. Pengangkatan bahasa Indonesia sebagai bahasa resmi</label>
+            <label class="opt"><input type="checkbox" name="pk3" value="c"> c. Pembentukan Kokumin Gakko (Sekolah Rakyat)</label>
+            <label class="opt"><input type="checkbox" name="pk3" value="d"> d. Pembubaran semua organisasi pergerakan</label>
+            <label class="opt"><input type="checkbox" name="pk3" value="e"> e. Pelatihan militer Peta dan Heiho</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K4</span>4. Organisasi bentukan Jepang yang menjadi "pedang bermata dua" bagi pergerakan nasional Indonesia adalah... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk4" value="a"> a. Putera (Pusat Tenaga Rakyat)</label>
+            <label class="opt"><input type="checkbox" name="pk4" value="b"> b. Kempetai</label>
+            <label class="opt"><input type="checkbox" name="pk4" value="c"> c. Jawa Hokokai</label>
+            <label class="opt"><input type="checkbox" name="pk4" value="d"> d. Masyumi</label>
+            <label class="opt"><input type="checkbox" name="pk4" value="e"> e. Tonarigumi</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K5</span>5. Dampak negatif pendudukan Jepang di bidang sosial-budaya meliputi... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk5" value="a"> a. Penderitaan romusha yang menelan ratusan ribu nyawa</label>
+            <label class="opt"><input type="checkbox" name="pk5" value="b"> b. Tragedi jugun ianfu (budak seks)</label>
+            <label class="opt"><input type="checkbox" name="pk5" value="c"> c. Bahasa Indonesia berkembang pesat</label>
+            <label class="opt"><input type="checkbox" name="pk5" value="d"> d. Seni dikekang untuk propaganda melalui Keimin Bunka Shidoso</label>
+            <label class="opt"><input type="checkbox" name="pk5" value="e"> e. Pemaksaan Seikeirei yang bertentangan dengan akidah Islam</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K6</span>6. Perlawanan fisik bersenjata terhadap Jepang terjadi di daerah... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk6" value="a"> a. Blitar (Peta Blitar, Supriyadi)</label>
+            <label class="opt"><input type="checkbox" name="pk6" value="b"> b. Cot Plieng, Aceh (Teuku Abdul Jalil)</label>
+            <label class="opt"><input type="checkbox" name="pk6" value="c"> c. Singaparna, Tasikmalaya (KH Zainal Mustafa)</label>
+            <label class="opt"><input type="checkbox" name="pk6" value="d"> d. Jakarta (Soekarno-Hatta)</label>
+            <label class="opt"><input type="checkbox" name="pk6" value="e"> e. Biak, Irian (Silas Papare)</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K7</span>7. Tokoh-tokoh yang memilih strategi non-kooperasi dan membangun gerakan bawah tanah adalah... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk7" value="a"> a. Sutan Sjahrir</label>
+            <label class="opt"><input type="checkbox" name="pk7" value="b"> b. Soekarno</label>
+            <label class="opt"><input type="checkbox" name="pk7" value="c"> c. Amir Sjarifuddin</label>
+            <label class="opt"><input type="checkbox" name="pk7" value="d"> d. Mohammad Hatta</label>
+            <label class="opt"><input type="checkbox" name="pk7" value="e"> e. Sukarni, Adam Malik, Chaerul Saleh</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K8</span>8. Tokoh yang menyampaikan pidato tentang dasar negara dalam sidang BPUPKI I (29 Mei – 1 Juni 1945) adalah... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk8" value="a"> a. Mr. Muhammad Yamin (29 Mei 1945)</label>
+            <label class="opt"><input type="checkbox" name="pk8" value="b"> b. Prof. Dr. Soepomo (31 Mei 1945)</label>
+            <label class="opt"><input type="checkbox" name="pk8" value="c"> c. Ir. Soekarno (1 Juni 1945)</label>
+            <label class="opt"><input type="checkbox" name="pk8" value="d"> d. Mohammad Hatta (2 Juni 1945)</label>
+            <label class="opt"><input type="checkbox" name="pk8" value="e"> e. Sutan Sjahrir (3 Juni 1945)</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K9</span>9. Dampak positif (tak sengaja) dari pendudukan Jepang bagi nation-building Indonesia adalah... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk9" value="a"> a. Bahasa Indonesia meluas sebagai bahasa resmi</label>
+            <label class="opt"><input type="checkbox" name="pk9" value="b"> b. Terbentuknya kader militer Peta dan Heiho</label>
+            <label class="opt"><input type="checkbox" name="pk9" value="c"> c. Struktur RT/RW (tonarigumi) yang efisien</label>
+            <label class="opt"><input type="checkbox" name="pk9" value="d"> d. Penderitaan romusha yang massal</label>
+            <label class="opt"><input type="checkbox" name="pk9" value="e"> e. Kesadaran nasional yang matang</label></div>
+
+        <div class="q"><div class="q-text"><span class="q-badge">K10</span>10. Anggota Panitia Sembilan yang merumuskan Piagam Jakarta (22 Juni 1945) antara lain... <em>(pilih semua yang benar)</em></div>
+            <label class="opt"><input type="checkbox" name="pk10" value="a"> a. Ir. Soekarno</label>
+            <label class="opt"><input type="checkbox" name="pk10" value="b"> b. Mohammad Hatta</label>
+            <label class="opt"><input type="checkbox" name="pk10" value="c"> c. Mr. Muhammad Yamin</label>
+            <label class="opt"><input type="checkbox" name="pk10" value="d"> d. KH Wahid Hasyim</label>
+            <label class="opt"><input type="checkbox" name="pk10" value="e"> e. Sutan Sjahrir</label></div>
+    </fieldset>
+
+    <!-- ================= BAGIAN C: BENAR/SALAH ================= -->
+    <fieldset class="fieldset">
+        <legend>📋 Bagian C – Benar / Salah (5 soal × 4 poin = 20 poin)</legend>
+        <p style="font-size:.9rem; color:#666; margin-bottom:1rem;">Tentukan apakah pernyataan berikut <strong>Benar (B)</strong> atau <strong>Salah (S)</strong>. Klik tombol B atau S.</p>
+
+        <div class="q">
+            <div class="q-text"><span class="q-badge">BS1</span>1. Jepang mendarat pertama kali di Hindia Belanda di kota Surabaya pada tanggal 11 Januari 1942.</div>
+            <div class="tf-row">
+                <div class="tf-btn" data-q="bs1" data-v="B" onclick="setTF('bs1','B',this)">B (Benar)</div>
+                <div class="tf-btn" data-q="bs1" data-v="S" onclick="setTF('bs1','S',this)">S (Salah)</div>
+            </div>
+        </div>
+
+        <div class="q">
+            <div class="q-text"><span class="q-badge">BS2</span>2. Sistem Tonarigumi pada masa pendudukan Jepang diadopsi menjadi sistem RT/RW yang kita kenal hingga hari ini.</div>
+            <div class="tf-row">
+                <div class="tf-btn" data-q="bs2" data-v="B" onclick="setTF('bs2','B',this)">B (Benar)</div>
+                <div class="tf-btn" data-q="bs2" data-v="S" onclick="setTF('bs2','S',this)">S (Salah)</div>
+            </div>
+        </div>
+
+        <div class="q">
+            <div class="q-text"><span class="q-badge">BS3</span>3. Putera (Pusat Tenaga Rakyat) dibubarkan Jepang karena dianggap terlalu nasionalis dan diganti dengan Jawa Hokokai yang lebih dikontrol militer.</div>
+            <div class="tf-row">
+                <div class="tf-btn" data-q="bs3" data-v="B" onclick="setTF('bs3','B',this)">B (Benar)</div>
+                <div class="tf-btn" data-q="bs3" data-v="S" onclick="setTF('bs3','S',this)">S (Salah)</div>
+            </div>
+        </div>
+
+        <div class="q">
+            <div class="q-text"><span class="q-badge">BS4</span>4. Perlawanan Peta Blitar yang dipimpin Supriyadi berhasil menggulingkan kekuasaan Jepang di Jawa Timur.</div>
+            <div class="tf-row">
+                <div class="tf-btn" data-q="bs4" data-v="B" onclick="setTF('bs4','B',this)">B (Benar)</div>
+                <div class="tf-btn" data-q="bs4" data-v="S" onclick="setTF('bs4','S',this)">S (Salah)</div>
+            </div>
+        </div>
+
+        <div class="q">
+            <div class="q-text"><span class="q-badge">BS5</span>5. BPUPKI diketuai oleh Ir. Soekarno dan PPKI diketuai oleh Dr. Radjiman Wedyodiningrat.</div>
+            <div class="tf-row">
+                <div class="tf-btn" data-q="bs5" data-v="B" onclick="setTF('bs5','B',this)">B (Benar)</div>
+                <div class="tf-btn" data-q="bs5" data-v="S" onclick="setTF('bs5','S',this)">S (Salah)</div>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- ================= BAGIAN D: MENJODOHKAN ================= -->
+    <fieldset class="fieldset">
+        <legend>📋 Bagian D – Menjodohkan (5 soal × 4 poin = 20 poin)</legend>
+        <p style="font-size:.9rem; color:#666; margin-bottom:1rem;">Jodohkan istilah di kolom kiri dengan penjelasan yang tepat di kolom kanan.</p>
+
+        <div class="q">
+            <div class="q-text"><span class="q-badge">MJ</span>Pasangkan setiap istilah dengan penjelasannya:</div>
+            
+            <div class="match-row">
+                <div class="match-left">1. Romusha</div>
+                <div class="match-arrow">➜</div>
+                <div class="match-right">
+                    <select id="mj1">
+                        <option value="">-- Pilih Pasangan --</option>
+                        <option value="a">a. Organisasi wanita bentukan Jepang</option>
+                        <option value="b">b. Sistem kerja paksa pada masa Jepang</option>
+                        <option value="c">c. Polisi militer Jepang yang kejam</option>
+                        <option value="d">d. Badan penyelidik persiapan kemerdekaan</option>
+                        <option value="e">e. Prajurit Indonesia di angkatan perang Jepang</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="match-row">
+                <div class="match-left">2. Fujinkai</div>
+                <div class="match-arrow">➜</div>
+                <div class="match-right">
+                    <select id="mj2">
+                        <option value="">-- Pilih Pasangan --</option>
+                        <option value="a">a. Organisasi wanita bentukan Jepang</option>
+                        <option value="b">b. Sistem kerja paksa pada masa Jepang</option>
+                        <option value="c">c. Polisi militer Jepang yang kejam</option>
+                        <option value="d">d. Badan penyelidik persiapan kemerdekaan</option>
+                        <option value="e">e. Prajurit Indonesia di angkatan perang Jepang</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="match-row">
+                <div class="match-left">3. Kempetai</div>
+                <div class="match-arrow">➜</div>
+                <div class="match-right">
+                    <select id="mj3">
+                        <option value="">-- Pilih Pasangan --</option>
+                        <option value="a">a. Organisasi wanita bentukan Jepang</option>
+                        <option value="b">b. Sistem kerja paksa pada masa Jepang</option>
+                        <option value="c">c. Polisi militer Jepang yang kejam</option>
+                        <option value="d">d. Badan penyelidik persiapan kemerdekaan</option>
+                        <option value="e">e. Prajurit Indonesia di angkatan perang Jepang</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="match-row">
+                <div class="match-left">4. BPUPKI</div>
+                <div class="match-arrow">➜</div>
+                <div class="match-right">
+                    <select id="mj4">
+                        <option value="">-- Pilih Pasangan --</option>
+                        <option value="a">a. Organisasi wanita bentukan Jepang</option>
+                        <option value="b">b. Sistem kerja paksa pada masa Jepang</option>
+                        <option value="c">c. Polisi militer Jepang yang kejam</option>
+                        <option value="d">d. Badan penyelidik persiapan kemerdekaan</option>
+                        <option value="e">e. Prajurit Indonesia di angkatan perang Jepang</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="match-row">
+                <div class="match-left">5. Heiho</div>
+                <div class="match-arrow">➜</div>
+                <div class="match-right">
+                    <select id="mj5">
+                        <option value="">-- Pilih Pasangan --</option>
+                        <option value="a">a. Organisasi wanita bentukan Jepang</option>
+                        <option value="b">b. Sistem kerja paksa pada masa Jepang</option>
+                        <option value="c">c. Polisi militer Jepang yang kejam</option>
+                        <option value="d">d. Badan penyelidik persiapan kemerdekaan</option>
+                        <option value="e">e. Prajurit Indonesia di angkatan perang Jepang</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- HASIL -->
+    <div class="result-box" id="resultBox">
+        <div class="big" id="hasilTotal">0</div>
+        <p style="font-size:1.2rem;"><strong>Nilai Total ATS</strong> (dari 100)</p>
+        <div class="score-grid">
+            <div class="score-item">
+                <div class="val" id="hasilA">0/40</div>
+                <div>Bagian A: Pilihan Ganda</div>
+            </div>
+            <div class="score-item">
+                <div class="val" id="hasilB">0/20</div>
+                <div>Bagian B: PG Kompleks</div>
+            </div>
+            <div class="score-item">
+                <div class="val" id="hasilC">0/20</div>
+                <div>Bagian C: Benar/Salah</div>
+            </div>
+            <div class="score-item">
+                <div class="val" id="hasilD">0/20</div>
+                <div>Bagian D: Menjodohkan</div>
+            </div>
+        </div>
+        <div class="bar"><div id="barTotal"></div></div>
+        <p id="predikat" style="font-size:1.1rem; font-weight:700; color:#8B0000;"></p>
+    </div>
+
+    <div class="action-row">
+        <button class="btn btn-primary" id="btnKirim">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button class="btn btn-dark" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-dark" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-outline" id="btnEmail">✉️ KIRIM EMAIL GURU</button>
+        <button class="btn btn-outline" id="btnReset">🔄 MULAI ULANG</button>
+    </div>
+</div>
+
+<div class="nav-buttons" style="margin-top:2rem;">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Pertemuan</a>
+    <a href="#top" class="btn btn-gold">↑ Ke Atas</a>
+    <a href="7.html" class="btn btn-primary">Pertemuan 7: Kekalahan Jepang & Menjelang Proklamasi →</a>
+</div>
+
+</div><!-- /container -->
+
+<footer>
+    <p>© 2026 Venny Sindya Fitri — SMA IT ABI Center</p>
+    <p>📧 <a href="mailto:venny.sindya38@guru.smp.belajar.id">venny.sindya38@guru.smp.belajar.id</a> | <a href="index.html">Beranda</a> | <a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></p>
+    <p style="font-style:italic;margin-top:.5rem;color:#999;">"Bangsa yang besar adalah bangsa yang menghargai sejarahnya sendiri."</p>
+</footer>
+
+<script>
+/* =========================================================
+   ATS — SKOR, VALIDASI, FORMSUBMIT.CO, PDF
+   ========================================================= */
+const EMAIL_GURU = "venny.sindya38@guru.smp.belajar.id";
+const FORMSUBMIT_URL = "https://formsubmit.co/ajax/" + EMAIL_GURU;
+const JUDUL_BAB = "Ujian Tengah Semester (ATS) — Bab 3: Di Bawah Tirani Jepang";
+
+// ===== KUNCI JAWABAN =====
+// Bagian A: PG (20 soal × 2 poin)
+const PG_KEY = {
+    pg1:"b", pg2:"c", pg3:"d", pg4:"c", pg5:"d", pg6:"d", pg7:"d", pg8:"b", pg9:"c", pg10:"d",
+    pg11:"c", pg12:"d", pg13:"c", pg14:"c", pg15:"d", pg16:"d", pg17:"d", pg18:"c", pg19:"d", pg20:"c"
+};
+const PG_LABEL = {
+    pg1:["Invasi Manchuria 1931","Serangan ke Pearl Harbor, 7 Desember 1941","Jatuhnya Singapura, Februari 1942","Pemboman Hiroshima, 6 Agustus 1945","Kapitulasi Belanda di Kalijati"],
+    pg2:["Surabaya","Batavia","Tarakan","Palembang","Makassar"],
+    pg3:["7 Desember 1941","11 Januari 1942","27 Februari 1942","8 Maret 1942","17 Agustus 1945"],
+    pg4:["Angkatan Darat ke-25","Armada Selatan ke-2","Angkatan Darat ke-16","Angkatan Laut ke-3","Pemerintah Sipil Belanda"],
+    pg5:["Medan","Palembang","Padang","Bukittinggi","Banda Aceh"],
+    pg6:["Rukun Warga","Ku","Son","Tonarigumi","Gun"],
+    pg7:["Jawa Hokokai","Gerakan 3A","MIAI","Putera (Pusat Tenaga Rakyat)","Masyumi"],
+    pg8:["Bushido","Seikeirei","Hakko Ichiu","Kokutai","Shinto"],
+    pg9:["Putera","Jawa Hokokai","Masyumi","Gerakan 3A","Peta"],
+    pg10:["Tanam Paksa","Kerja Rodi","Heiho","Romusha","Fujinkai"],
+    pg11:["Keibodan","Seinendan","Fujinkai","Peta","Heiho"],
+    pg12:["Geisha","Fujinkai","Romusha","Jugun Ianfu","Keimin Bunka"],
+    pg13:["Liberalisme","Merkantilisme","Autarki","Globalisasi","Kapitalisme"],
+    pg14:["Soedirman","Soeharto","Supriyadi","Amir Sjarifuddin","Sutan Sjahrir"],
+    pg15:["KH Hasyim Asy'ari","KH Mas Mansyur","KH Ahmad Dahlan","KH Zainal Mustafa","KH Abdul Halim"],
+    pg16:["Soekarno","Mohammad Hatta","Ki Hajar Dewantara","Sutan Sjahrir","Mas Mansyur"],
+    pg17:["29 Mei 1945","1 Juni 1945","22 Juni 1945","1 Maret 1945","7 Agustus 1945"],
+    pg18:["29 Mei 1945","31 Mei 1945","1 Juni 1945","22 Juni 1945","10 Juli 1945"],
+    pg19:["1 Juni 1945","10 Juli 1945","7 Agustus 1945","22 Juni 1945","17 Agustus 1945"],
+    pg20:["Menolak segala bentuk kerja sama dengan Jepang","Kolaborasi total dengan Jepang untuk keuntungan pribadi","Bekerja sama dari dalam tanpa mengkhianati prinsip kemerdekaan","Melarikan diri ke luar negeri","Membentuk pemerintahan tandingan"]
+};
+
+// Bagian B: PG Kompleks (10 soal × 2 poin)
+const PK_KEY = {
+    pk1:["a","b","c","d"],          // e salah (Belanda TIDAK punya senjata lebih modern)
+    pk2:["a","b","d"],              // c, e salah
+    pk3:["a","b","c","e"],          // d salah (pembubaran organisasi bukan pro-Indonesia)
+    pk4:["a","c","d"],              // b, e salah (Kempetai & Tonarigumi bukan pedang bermata dua)
+    pk5:["a","b","d","e"],          // c salah (bahasa Indonesia berkembang = positif)
+    pk6:["a","b","c","e"],          // d salah (Jakarta bukan lokasi perlawanan fisik)
+    pk7:["a","c","e"],              // b, d salah (Soekarno-Hatta = kooperasi)
+    pk8:["a","b","c"],              // d, e salah
+    pk9:["a","b","c","e"],          // d salah (romusha = negatif)
+    pk10:["a","b","c","d"]          // e salah (Sjahrir bukan anggota Panitia Sembilan)
+};
+
+// Bagian C: Benar/Salah (5 soal × 4 poin)
+const BS_KEY = { bs1:"S", bs2:"B", bs3:"B", bs4:"S", bs5:"S" };
+// bs1: Salah (Tarakan, bukan Surabaya)
+// bs2: Benar
+// bs3: Benar
+// bs4: Salah (dipadamkan, tidak berhasil)
+// bs5: Salah (terbalik: BPUPKI-Radjiman, PPKI-Soekarno)
+
+// Bagian D: Menjodohkan (5 soal × 4 poin)
+const MJ_KEY = { mj1:"b", mj2:"a", mj3:"c", mj4:"d", mj5:"e" };
+
+const LETTER = {a:"A",b:"B",c:"C",d:"D",e:"E"};
+
+// ===== DATA & VALIDASI =====
+function getData(){
+    return {
+        nama: v("dNama"), nis: v("dNis"), kelas: v("dKelas"),
+        tanggal: v("dTanggal") || new Date().toLocaleDateString("id-ID"),
+        mapel: v("dMapel"), sekolah: v("dSekolah"), semester: v("dSemester")
+    };
+}
+function v(id){ return document.getElementById(id).value.trim(); }
+
+function validateData(){
+    const d = getData();
+    if(!d.nama || !d.nis || !d.kelas){ showErr("⚠️ Lengkapi terlebih dahulu: Nama, NIS/NISN, dan Kelas!"); return null; }
+    hideMsg(); return d;
+}
+
+// ===== SKORING =====
+function scorePG(){
+    let s = 0, wrong = [];
+    for(const q in PG_KEY){
+        const sel = document.querySelector(`input[name=${q}]:checked`);
+        if(sel && sel.value === PG_KEY[q]) s += 2;
+        else wrong.push(q);
+    }
+    return {score:s, wrong};
+}
+
+function scorePK(){
+    let s = 0, wrong = [];
+    for(const q in PK_KEY){
+        const checked = Array.from(document.querySelectorAll(`input[name=${q}]:checked`)).map(x => x.value).sort();
+        const correct = [...PK_KEY[q]].sort();
+        const isCorrect = checked.length === correct.length && checked.every((v,i) => v === correct[i]);
+        if(isCorrect) s += 2;
+        else wrong.push(q);
+    }
+    return {score:s, wrong};
+}
+
+function scoreBS(){
+    let s = 0, wrong = [];
+    for(const q in BS_KEY){
+        const sel = document.querySelector(`.tf-btn[data-q="${q}"].active-true, .tf-btn[data-q="${q}"].active-false`);
+        if(!sel){ wrong.push(q); continue; }
+        if(sel.dataset.v === BS_KEY[q]) s += 4;
+        else wrong.push(q);
+    }
+    return {score:s, wrong};
+}
+
+function scoreMJ(){
+    let s = 0, wrong = [];
+    for(const q in MJ_KEY){
+        const sel = document.getElementById(q).value;
+        if(!sel){ wrong.push(q); continue; }
+        if(sel === MJ_KEY[q]) s += 4;
+        else wrong.push(q);
+    }
+    return {score:s, wrong};
+}
+
+// ===== TOGGLE B/S =====
+function setTF(q, val, el){
+    document.querySelectorAll(`.tf-btn[data-q="${q}"]`).forEach(b => {
+        b.classList.remove('active-true','active-false');
+    });
+    el.classList.add(val === 'B' ? 'active-true' : 'active-false');
+}
+
+// ===== UI MESSAGES =====
+function showErr(t){ const e=document.getElementById("msgErr"); e.textContent=t; e.style.display="block"; document.getElementById("msgOk").style.display="none"; }
+function showOk(t){ const e=document.getElementById("msgOk"); e.textContent=t; e.style.display="block"; document.getElementById("msgErr").style.display="none"; }
+function hideMsg(){ document.getElementById("msgErr").style.display="none"; document.getElementById("msgOk").style.display="none"; }
+
+function renderResult(){
+    const a = scorePG(), b = scorePK(), c = scoreBS(), d = scoreMJ();
+    const total = a.score + b.score + c.score + d.score;
+    document.getElementById("resultBox").style.display="block";
+    document.getElementById("hasilTotal").textContent = total;
+    document.getElementById("hasilA").textContent = a.score + "/40";
+    document.getElementById("hasilB").textContent = b.score + "/20";
+    document.getElementById("hasilC").textContent = c.score + "/20";
+    document.getElementById("hasilD").textContent = d.score + "/20";
+    document.getElementById("barTotal").style.width = total + "%";
+    
+    let predikat = "";
+    if(total >= 90) predikat = "🏆 LUAR BIASA! (A)";
+    else if(total >= 80) predikat = "🌟 BAIK SEKALI (B+)";
+    else if(total >= 70) predikat = "👍 BAIK (B)";
+    else if(total >= 60) predikat = "✓ CUKUP (C)";
+    else predikat = "⚠️ PERLU PERBAIKAN (D)";
+    document.getElementById("predikat").textContent = predikat;
+    
+    return {a, b, c, d, total};
+}
+
+function buildPayload(){
+    const d = getData();
+    const a = scorePG(), b = scorePK(), c = scoreBS(), d2 = scoreMJ();
+    const total = a.score + b.score + c.score + d2.score;
+    const payload = {
+        _subject: "🏆 Hasil ATS Bab 3 — " + d.nama + " (" + d.kelas + ")",
+        _template: "table",
+        _captcha: "false",
+        "Nama Peserta": d.nama,
+        "NIS/NISN": d.nis,
+        "Kelas": d.kelas,
+        "Tanggal Ujian": d.tanggal,
+        "Mata Pelajaran": d.mapel,
+        "Sekolah": d.sekolah,
+        "Semester": d.semester,
+        "Jenis Ujian": JUDUL_BAB,
+        "Bagian A (PG 20 soal)": a.score + "/40",
+        "Bagian B (PG Kompleks 10 soal)": b.score + "/20",
+        "Bagian C (Benar/Salah 5 soal)": c.score + "/20",
+        "Bagian D (Menjodohkan 5 soal)": d2.score + "/20",
+        "NILAI TOTAL": total + "/100"
+    };
+    // Detail PG
+    for(let i=1;i<=20;i++){
+        const sel = document.querySelector(`input[name=pg${i}]:checked`);
+        payload[`PG ${i}`] = sel ? `${LETTER[sel.value]}. ${PG_LABEL["pg"+i][["a","b","c","d","e"].indexOf(sel.value)]}` : "(kosong)";
+    }
+    // Detail PG Kompleks
+    for(let i=1;i<=10;i++){
+        const checked = Array.from(document.querySelectorAll(`input[name=pk${i}]:checked`)).map(x => LETTER[x.value]).join(", ") || "(kosong)";
+        payload[`PG Kompleks ${i}`] = checked;
+    }
+    // Detail B/S
+    for(let i=1;i<=5;i++){
+        const sel = document.querySelector(`.tf-btn[data-q="bs${i}"].active-true, .tf-btn[data-q="bs${i}"].active-false`);
+        payload[`Benar/Salah ${i}`] = sel ? sel.dataset.v : "(kosong)";
+    }
+    // Detail Menjodohkan
+    for(let i=1;i<=5;i++){
+        payload[`Menjodohkan ${i}`] = document.getElementById(`mj${i}`).value || "(kosong)";
+    }
+    return {payload, a, b, c, d:d2, total};
+}
+
+// ===== KIRIM KE FORMSUBMIT.CO =====
+document.getElementById("btnKirim").addEventListener("click", async function(){
+    const d = validateData(); if(!d) return;
+    const a = scorePG(), b = scorePK(), c = scoreBS(), d2 = scoreMJ();
+    const totalWrong = a.wrong.length + b.wrong.length + c.wrong.length + d2.wrong.length;
+    if(totalWrong > 0){ 
+        showErr(`⚠️ Masih ada ${totalWrong} soal yang belum dijawab atau salah format! Periksa kembali.`); 
+        return; 
+    }
+    const {payload, total} = buildPayload();
+    this.disabled = true; this.textContent = "⏳ Mengirim...";
+    try{
+        const res = await fetch(FORMSUBMIT_URL, {
+            method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"},
+            body: JSON.stringify(payload)
+        });
+        const j = await res.json();
+        if(j.success === "true" || res.ok){
+            renderResult();
+            showOk(`✅ Jawaban ATS berhasil dikirim ke guru (${EMAIL_GURU}). Nilai kamu: ${total}/100. Terima kasih, ${d.nama}!`);
+            document.getElementById("resultBox").scrollIntoView({behavior:'smooth'});
+        } else { throw new Error(); }
+    }catch(e){
+        showErr("❌ Gagal mengirim. Pastikan koneksi internet aktif & email sudah diaktifkan di formSubmit. Silakan coba lagi.");
+    }
+    this.disabled = false; this.textContent = "✉️ KIRIM JAWABAN & LIHAT HASIL";
+});
+
+// ===== UNDUH PDF LENGKAP =====
+document.getElementById("btnPdf").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {a, b, c, d:d2, total, payload} = buildPayload();
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF();
+    let y = 15; const W = 190;
+    const line = (t, size=10, style="normal") => {
+        doc.setFont("helvetica", style); doc.setFontSize(size);
+        const arr = doc.splitTextToSize(t, W);
+        if(y + arr.length*6 > 280){ doc.addPage(); y = 15; }
+        doc.text(arr, 10, y); y += arr.length*6 + 2;
+    };
+    line("HASIL UJIAN TENGAH SEMESTER (ATS)", 13, "bold");
+    line(JUDUL_BAB, 11, "bold");
+    line("Buku: INDONESIA DI BAWAH TIRANI JEPANG — Venny Sindya Fitri", 9);
+    line("------------------------------------------------------------------", 9);
+    line(`Nama: ${d.nama}   |   NIS/NISN: ${d.nis}   |   Kelas: ${d.kelas}`);
+    line(`Mapel: ${d.mapel}   |   Sekolah: ${d.sekolah}   |   Semester: ${d.semester}`);
+    line(`Tanggal: ${d.tanggal}`);
+    line("------------------------------------------------------------------", 9);
+    line(`BAGIAN A — PILIHAN GANDA (20 soal): ${a.score}/40`, 11, "bold");
+    for(let i=1;i<=20;i++){
+        const sel = document.querySelector(`input[name=pg${i}]:checked`);
+        const benar = sel && sel.value === PG_KEY["pg"+i];
+        line(`${i}. Jawaban: ${sel ? LETTER[sel.value] : "-"} | ${benar ? "✅ BENAR" : "❌ SALAH"}`, 9);
+    }
+    line(`BAGIAN B — PG KOMPLEKS (10 soal): ${b.score}/20`, 11, "bold");
+    for(let i=1;i<=10;i++){
+        const checked = Array.from(document.querySelectorAll(`input[name=pk${i}]:checked`)).map(x => LETTER[x.value]).join(", ") || "-";
+        line(`Soal ${i}: ${checked}`, 9);
+    }
+    line(`BAGIAN C — BENAR/SALAH (5 soal): ${c.score}/20`, 11, "bold");
+    for(let i=1;i<=5;i++){
+        const sel = document.querySelector(`.tf-btn[data-q="bs${i}"].active-true, .tf-btn[data-q="bs${i}"].active-false`);
+        line(`Soal ${i}: ${sel ? sel.dataset.v : "-"}`, 9);
+    }
+    line(`BAGIAN D — MENJODOHKAN (5 soal): ${d2.score}/20`, 11, "bold");
+    for(let i=1;i<=5;i++){
+        line(`Soal ${i}: ${document.getElementById(`mj${i}`).value || "-"}`, 9);
+    }
+    line("------------------------------------------------------------------", 9);
+    line(`NILAI TOTAL: ${total}/100`, 14, "bold");
+    line("Catatan: Nilai final ditentukan oleh guru setelah review.", 8);
+    doc.save(`ATS-Bab3-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+});
+
+// ===== UNDUH SKOR SAJA =====
+document.getElementById("btnSkor").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {a, b, c, d:d2, total} = buildPayload();
+    const txt =
+`HASIL UJIAN TENGAH SEMESTER (ATS)
+${JUDUL_BAB}
+==============================
+Nama      : ${d.nama}
+NIS/NISN  : ${d.nis}
+Kelas     : ${d.kelas}
+Tanggal   : ${d.tanggal}
+Sekolah   : ${d.sekolah}
+------------------------------
+Bagian A (PG 20 soal)     : ${a.score}/40
+Bagian B (PG Kompleks)    : ${b.score}/20
+Bagian C (Benar/Salah)    : ${c.score}/20
+Bagian D (Menjodohkan)    : ${d2.score}/20
+------------------------------
+NILAI TOTAL               : ${total}/100
+==============================`;
+    const blob = new Blob([txt], {type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `Skor-ATS-Bab3-${d.nama.replace(/[^a-z0-9]/gi,"_")}.txt`;
+    a.click();
+});
+
+// ===== KIRIM EMAIL GURU =====
+document.getElementById("btnEmail").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {a, b, c, d:d2, total} = buildPayload();
+    const body =
+`Kepada Ibu Venny Sindya Fitri,
+berikut hasil Ujian Tengah Semester (ATS) Bab 3 saya:
+
+Nama: ${d.nama}
+NIS: ${d.nis}
+Kelas: ${d.kelas}
+Tanggal: ${d.tanggal}
+
+Bagian A (PG 20 soal): ${a.score}/40
+Bagian B (PG Kompleks 10 soal): ${b.score}/20
+Bagian C (Benar/Salah 5 soal): ${c.score}/20
+Bagian D (Menjodohkan 5 soal): ${d2.score}/20
+NILAI TOTAL: ${total}/100
+
+Wassalamu'alaikum wr. wb.`;
+    window.location.href = `mailto:${EMAIL_GURU}?subject=${encodeURIComponent("Hasil ATS Bab 3 — " + d.nama)}&body=${encodeURIComponent(body)}`;
+});
+
+// ===== RESET =====
+document.getElementById("btnReset").addEventListener("click", function(){
+    document.querySelectorAll("input[type=radio], input[type=checkbox]").forEach(r => r.checked = false);
+    document.querySelectorAll("textarea").forEach(t => t.value = "");
+    document.querySelectorAll(".tf-btn").forEach(b => b.classList.remove('active-true','active-false'));
+    for(let i=1;i<=5;i++) document.getElementById(`mj${i}`).value = "";
+    document.getElementById("dNama").value = ""; document.getElementById("dNis").value = ""; document.getElementById("dKelas").value = "";
+    document.getElementById("resultBox").style.display = "none";
+    hideMsg();
+    showOk("🔄 Form dikosongkan. Silakan isi kembali.");
+    window.scrollTo({top:0, behavior:'smooth'});
+});
+
+// Isi tanggal otomatis
+document.getElementById("dTanggal").valueAsDate = new Date();
+</script>
+</body>
+</html>

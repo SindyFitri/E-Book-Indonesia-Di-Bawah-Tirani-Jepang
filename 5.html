@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5: Strategi Bangsa Indonesia Menghadapi Tirani Jepang — Indonesia di Bawah Tirani Jepang</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; line-height:1.7; color:#333; background:#f5f5f5; }
+    a { color:#DC143C; }
+    .topnav { background:linear-gradient(135deg,#8B0000,#DC143C); padding:1rem 2rem; position:sticky; top:0; z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,.3); }
+    .topnav .brand { color:#FFD700; font-weight:700; letter-spacing:2px; text-align:center; font-size:.9rem; margin-bottom:.4rem; }
+    .topnav ul { list-style:none; display:flex; justify-content:center; flex-wrap:wrap; gap:1.5rem; }
+    .topnav a { color:#fff; text-decoration:none; font-weight:500; }
+    .topnav a:hover { color:#FFD700; }
+    .chapter-banner { background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)), url('https://images.unsplash.com/photo-1533613220915-609f661a6fe1?w=1200') center/cover; color:#fff; text-align:center; padding:3.5rem 1.5rem; }
+    .chapter-banner .label { background:#DC143C; color:#fff; padding:.3rem 1rem; border-radius:20px; font-size:.85rem; letter-spacing:1px; }
+    .chapter-banner h1 { font-size:2.4rem; margin:1rem 0 .5rem; color:#FFD700; text-shadow:2px 2px 4px rgba(0,0,0,.6); }
+    .chapter-banner p { max-width:800px; margin:0 auto; font-style:italic; }
+    .nav-buttons { text-align:center; margin:1.5rem 0; }
+    .btn { display:inline-block; padding:.7rem 1.5rem; border:none; border-radius:5px; text-decoration:none; font-weight:700; cursor:pointer; margin:.3rem; transition:all .3s; font-size:1rem; }
+    .btn-primary { background:#DC143C; color:#fff; }
+    .btn-primary:hover { background:#8B0000; transform:translateY(-2px); }
+    .btn-gold { background:#FFD700; color:#8B0000; }
+    .btn-gold:hover { background:#fff; }
+    .btn-outline { background:transparent; border:2px solid #DC143C; color:#DC143C; }
+    .btn-outline:hover { background:#DC143C; color:#fff; }
+    .btn-dark { background:#2c2c2c; color:#fff; }
+    .btn-dark:hover { background:#555; }
+    .container { max-width:1000px; margin:0 auto; padding:2rem 1.5rem; }
+    section.content { background:#fff; border-radius:10px; padding:2rem; box-shadow:0 4px 15px rgba(0,0,0,.08); margin-bottom:2rem; }
+    h2 { color:#8B0000; border-bottom:3px solid #DC143C; padding-bottom:.5rem; margin-bottom:1.2rem; font-size:1.7rem; }
+    h3 { color:#DC143C; margin:1.5rem 0 .8rem; font-size:1.25rem; }
+    h4 { color:#8B0000; margin:1.2rem 0 .6rem; }
+    p { margin-bottom:1rem; text-align:justify; }
+    ul, ol { margin:0 0 1rem 1.5rem; }
+    li { margin-bottom:.4rem; }
+    .box { border-radius:8px; padding:1.2rem 1.5rem; margin:1.5rem 0; }
+    .box-video { background:#111; color:#fff; text-align:center; }
+    .box-video .frame { background:#333; border:2px dashed #666; border-radius:8px; padding:2.5rem 1rem; margin:.8rem 0; font-size:1.1rem; }
+    .box-key { background:#fff8e1; border-left:5px solid #FFD700; }
+    .box-key h4 { color:#8B0000; }
+    .box-case { background:#eef6ff; border-left:5px solid #1565C0; }
+    .box-case h4 { color:#0D47A1; }
+    .box-reflect { background:#f3fff3; border-left:5px solid #2E7D32; }
+    .box-reflect h4 { color:#1B5E20; }
+    .box-tip { background:#fff5f5; border-left:5px solid #DC143C; }
+    .box-warn { background:#fdecea; border-left:5px solid #c0392b; }
+    .box-warn h4 { color:#c0392b; }
+    .box-quran { background:linear-gradient(135deg,#e8f5e9,#f1f8e9); border:2px solid #2E7D32; border-radius:10px; padding:1.3rem 1.5rem; margin:1.5rem 0; }
+    .box-quran .arab { font-size:1.5rem; text-align:right; direction:rtl; color:#1B5E20; margin:.5rem 0; line-height:2; }
+    .box-quran .translation { font-style:italic; }
+    .box-quran .source { font-weight:700; color:#2E7D32; font-size:.9rem; }
+    table { width:100%; border-collapse:collapse; margin:1.2rem 0; font-size:.95rem; }
+    th { background:#8B0000; color:#fff; padding:.7rem .8rem; text-align:left; }
+    td { padding:.6rem .8rem; border-bottom:1px solid #eee; vertical-align:top; }
+    tr:nth-child(even) td { background:#faf6f6; }
+    .table-scroll { overflow-x:auto; }
+    .quiz-header { background:linear-gradient(135deg,#8B0000,#DC143C); color:#fff; text-align:center; padding:2rem; border-radius:10px 10px 0 0; }
+    .quiz-header h2 { color:#FFD700; border:none; }
+    .quiz-body { background:#fff; border-radius:0 0 10px 10px; padding:2rem; box-shadow:0 4px 15px rgba(0,0,0,.1); }
+    .quiz-note { background:#fff8e1; border:1px solid #FFD700; border-radius:6px; padding:.8rem 1rem; margin-bottom:1.2rem; font-weight:600; color:#7a5c00; }
+    .fieldset { border:2px solid #eee; border-radius:8px; padding:1.2rem; margin-bottom:1.5rem; }
+    .fieldset legend { font-weight:700; color:#8B0000; padding:0 .6rem; }
+    .form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; }
+    label { font-weight:600; font-size:.9rem; display:block; margin-bottom:.3rem; }
+    input[type=text], input[type=email], input[type=date], select, textarea {
+        width:100%; padding:.6rem .8rem; border:2px solid #ddd; border-radius:6px; font-family:inherit; font-size:.95rem;
+    }
+    input:focus, select:focus, textarea:focus { outline:none; border-color:#DC143C; }
+    .q { margin-bottom:1.3rem; padding-bottom:1rem; border-bottom:1px dashed #ddd; }
+    .q:last-child { border-bottom:none; }
+    .q-text { font-weight:600; margin-bottom:.6rem; }
+    .opt { display:block; padding:.45rem .7rem; margin:.25rem 0; border:2px solid #eee; border-radius:6px; cursor:pointer; transition:.2s; }
+    .opt:hover { background:#fff5f5; border-color:#DC143C; }
+    .opt input { margin-right:.5rem; }
+    textarea { min-height:90px; resize:vertical; }
+    .result-box { background:#f9f9f9; border:2px solid #8B0000; border-radius:10px; padding:1.5rem; text-align:center; margin:1.5rem 0; display:none; }
+    .result-box .big { font-size:2.5rem; font-weight:800; color:#DC143C; }
+    .bar { height:14px; background:#eee; border-radius:7px; overflow:hidden; margin:.4rem 0 1rem; }
+    .bar > div { height:100%; background:linear-gradient(90deg,#DC143C,#FFD700); width:0; transition:width .8s; }
+    .msg { padding:1rem; border-radius:8px; margin:1rem 0; display:none; font-weight:600; }
+    .msg.err { background:#fdecea; color:#c0392b; border:1px solid #c0392b; }
+    .msg.ok { background:#e8f5e9; color:#1B5E20; border:1px solid #2E7D32; }
+    .action-row { text-align:center; }
+    footer { background:#2c2c2c; color:#ccc; text-align:center; padding:1.8rem; margin-top:2rem; }
+    footer a { color:#FFD700; text-decoration:none; }
+    @media(max-width:700px){ .chapter-banner h1{font-size:1.6rem;} h2{font-size:1.4rem;} }
+</style>
+</head>
+<body id="top">
+
+<!-- NAVIGASI -->
+<nav class="topnav">
+    <div class="brand">📖 INDONESIA DI BAWAH TIRANI JEPANG — Venny Sindya Fitri</div>
+    <ul>
+        <li><a href="index.html">🏠 Beranda</a></li>
+        <li><a href="index.html#about">Tentang</a></li>
+        <li><a href="index.html#toc">📚 Daftar Pertemuan</a></li>
+        <li><a href="index.html#author">Penulis</a></li>
+    </ul>
+</nav>
+
+<!-- BANNER BAB -->
+<div class="chapter-banner">
+    <span class="label">BAB 3 — DI BAWAH TIRANI JEPANG</span>
+    <h1>Pertemuan ke-5<br>Strategi Bangsa Indonesia Menghadapi Tirani Jepang</h1>
+    <p>Perlawanan fisik bersenjata, gerakan bawah tanah, dan diplomasi para pemimpin nasional — tiga jalur perjuangan yang bermuara pada Proklamasi 17 Agustus 1945.</p>
+</div>
+
+<div class="nav-buttons">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Pertemuan</a>
+    <a href="#pendahuluan" class="btn btn-primary">Mulai Membaca</a>
+    <a href="6.html" class="btn btn-gold">Pertemuan Berikutnya (ATS) →</a>
+</div>
+
+<div class="container">
+
+<!-- PENDAHULUAN -->
+<section class="content" id="pendahuluan">
+    <h2>Pendahuluan</h2>
+    <p>
+        Empat pertemuan pertama telah mengantar kita memahami <em>mengapa</em> Jepang datang, <em>bagaimana</em> 
+        mereka membangun mesin pemerintahan, <em>apa</em> yang mereka transformasi, dan <em>seberapa dalam</em> 
+        dampaknya. Pertemuan kelima ini menjawab pertanyaan paling krusial: <strong>bagaimana bangsa Indonesia 
+        merespons tirani tersebut?</strong>
+    </p>
+    <p>
+        Respons bangsa Indonesia terhadap pendudukan Jepang tidak tunggal, melainkan <strong>multijalur</strong>. 
+        Setidaknya ada tiga strategi besar yang dijalankan secara paralel: (1) <strong>perlawanan fisik 
+        bersenjata</strong> di berbagai daerah — dari Blitar, Aceh, Singaparna, hingga Irian; (2) <strong>gerakan 
+        bawah tanah</strong> yang dipimpin tokoh-tokoh non-kooperasi seperti Sutan Sjahrir dan Amir Sjarifuddin; 
+        dan (3) <strong>diplomasi para pemimpin nasional</strong> — Soekarno, Hatta, dan tokoh lainnya yang 
+        memanfaatkan fasilitas Jepang (Putera, BPUPKI, PPKI) untuk mempersiapkan kemerdekaan.
+    </p>
+    <p>
+        Menariknya, ketiga strategi ini — yang sekilas tampak bertolak belakang — justru saling melengkapi. 
+        Perlawanan fisik melemahkan moral Jepang; gerakan bawah tanah membangun jaringan intelijen dan 
+        persiapan ideologis; diplomasi menciptakan legitimasi politik internasional. Ketika <em>vacuum of 
+        power</em> terjadi pada Agustus 1945, ketiga jalur ini bertemu dalam satu momentum: 
+        <strong>Proklamasi Kemerdekaan 17 Agustus 1945</strong>. Memahami dinamika ini penting agar kita tidak 
+        jatuh dalam simplifikasi sejarah yang hanya melihat satu sisi perjuangan.
+    </p>
+</section>
+
+<!-- VIDEO 1 -->
+<section class="content">
+    <h2>🎥 Video: Tiga Jalur Perjuangan Menghadapi Jepang</h2>
+    <p>Simak video berikut untuk memahami bagaimana perlawanan fisik, gerakan bawah tanah, dan diplomasi saling melengkapi.</p>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+    <div class="box box-key">
+        <h4>🔑 Konsep Kunci</h4>
+        <p><strong>Perlawanan Fisik Bersenjata:</strong> Pemberontakan terbuka dengan senjata, seperti Perlawanan Peta Blitar (Supriyadi), Perlawanan Aceh (Teuku Abdul Jalil), Perlawanan Singaparna (KH Zainal Mustafa).</p>
+        <p><strong>Gerakan Bawah Tanah:</strong> Perlawanan diam-diam melalui jaringan intelijen, penyebaran informasi, dan persiapan ideologis — dipelopori Sutan Sjahrir dan Amir Sjarifuddin.</p>
+        <p><strong>Diplomasi Para Pemimpin Nasional:</strong> Memanfaatkan fasilitas Jepang (BPUPKI, PPKI) untuk mempersiapkan kemerdekaan secara legal-formal.</p>
+        <p><strong>Vacuum of Power:</strong> Kekosongan kekuasaan ketika Jepang menyerah kepada Sekutu (15 Agustus 1945) tetapi Sekutu belum datang — momentum emas Proklamasi.</p>
+        <p><strong>BPUPKI:</strong> Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia (1 Maret 1945 – 7 Agustus 1945).</p>
+        <p><strong>PPKI:</strong> Panitia Persiapan Kemerdekaan Indonesia (7 Agustus 1945), diketuai Soekarno.</p>
+    </div>
+</section>
+
+<!-- STUDI KASUS 1 -->
+<section class="content">
+    <h2>📖 Studi Kasus 1: Perlawanan Peta Blitar — Supriyadi, 14 Februari 1945</h2>
+    <div class="box box-case">
+        <h4>Kasus: Pemberontakan Paling Berani di Jawa</h4>
+        <p>
+            Pada dini hari <strong>14 Februari 1945</strong>, <strong>Supriyadi</strong>, seorang <em>shodancho</em> 
+            (komandan peleton) Peta di Blitar, memimpin pemberontakan paling berani di Jawa. Bersama sekitar 
+            200 prajurit Peta, ia menyerang asrama militer Jepang, membunuh beberapa perwira Jepang, dan 
+            merebut senjata. Pemicunya: penderitaan rakyat akibat romusha, kekejaman Kempetai, dan penghinaan 
+            terhadap martabat prajurit Peta yang diperlakukan sebagai "tentara kelas dua".
+        </p>
+        <p>
+            Pemberontakan ini dengan cepat dipadamkan karena ketidakseimbangan kekuatan. Supriyadi dan 
+            beberapa rekannya hilang — tidak pernah diketahui nasib akhirnya. Jepang kemudian membubarkan 
+            seluruh batalyon Peta di Blitar dan mengadili 78 prajurit; beberapa dijatuhi hukuman mati, 
+            lainnya dipenjara. Namun, perlawanan ini meninggalkan jejak yang dalam: ia membuktikan bahwa 
+            <em>semangat perlawanan tidak bisa dipadamkan</em>, bahkan di dalam tubuh tentara bentukan Jepang 
+            sendiri.
+        </p>
+        <p><strong>Pelajaran:</strong> Keberanian Supriyadi mengajarkan bahwa martabat manusia tidak bisa dibeli dengan jabatan atau fasilitas. Ketika kezaliman mencapai puncak, perlawanan adalah kewajiban — meskipun harganya nyawa. Semangat ini kelak diwarisi oleh Jenderal Soedirman dalam Perang Kemerdekaan.</p>
+    </div>
+    <div class="box box-reflect">
+        <h4>💭 Refleksi untuk Peserta Didik Indonesia</h4>
+        <p>
+            Supriyadi berusia sekitar 22 tahun ketika memimpin perlawanan — sebaya dengan kalian, para pelajar 
+            SMA. Ia tidak menunggu "waktu yang tepat" atau "kondisi yang ideal". Ia bertindak karena 
+            <em>keyakinan</em>. Pertanyaannya: apa yang membuat kita hari ini — generasi yang menikmati 
+            kemerdekaan — masih takut membela kebenaran di lingkungan kecil kita (sekolah, masyarakat)? 
+            Rasulullah ﷺ bersabda: <em>"Sebaik-baik jihad adalah mengucapkan kalimat yang benar (haq) di 
+            hadapan penguasa yang zalim."</em> (HR. Abu Dawud, At-Tirmidzi, Ibnu Majah). Jihad tidak selalu 
+            berarti perang; ia juga berarti berani berkata benar di saat yang tepat.
+        </p>
+    </div>
+</section>
+
+<!-- 5.1 LANDASAN TEORETIS -->
+<section class="content">
+    <h2>5.1 Landasan Teoretis: Strategi Perlawanan terhadap Penjajah</h2>
+    <p>
+        Respons bangsa Indonesia terhadap pendudukan Jepang dapat dianalisis melalui beberapa kerangka 
+        teoretis tentang perlawanan, gerakan sosial, dan diplomasi.
+    </p>
+
+    <h3>5.1.1 Teori Perlawanan Rakyat (People's Resistance)</h3>
+    <p>
+        Sejarawan <strong>James C. Scott</strong> (1985) dalam <em>"Weapons of the Weak"</em> membedakan dua 
+        bentuk perlawanan: <strong>perlawanan terbuka</strong> (pemberontakan, revolusi) dan 
+        <strong>perlawanan tersembunyi</strong> (<em>everyday resistance</em>: sabotase, pembangkangan diam-diam, 
+        humor subversif). Di Indonesia, kedua bentuk ini berjalan paralel: perlawanan Peta Blitar adalah 
+        perlawanan terbuka; gerakan bawah tanah Sjahrir adalah perlawanan tersembunyi.
+    </p>
+
+    <h3>5.1.2 Teori Gerakan Sosial (Social Movement Theory)</h3>
+    <p>
+        <strong>Sidney Tarrow</strong> (1994) dan <strong>Charles Tilly</strong> (1978) menjelaskan bahwa 
+        gerakan sosial berhasil ketika memiliki tiga unsur: <strong>peluang politik</strong> (political 
+        opportunity), <strong>struktur mobilisasi</strong> (mobilizing structures), dan <strong>bingkai 
+        makna</strong> (framing processes). Dalam konteks Indonesia:
+    </p>
+    <ul>
+        <li><em>Peluang politik</em>: kelemahan Jepang di akhir perang (1944-1945).</li>
+        <li><em>Struktur mobilisasi</em>: Peta, Heiho, Putera, Masyumi, jaringan bawah tanah.</li>
+        <li><em>Bingkai makna</em>: "Merdeka atau mati!", "Indonesia Raya!", "Hakko Ichiu" dibalik menjadi alat perlawanan.</li>
+    </ul>
+
+    <h3>5.1.3 Teori Diplomasi dan Negosiasi (Fisher & Ury)</h3>
+    <p>
+        <strong>Roger Fisher dan William Ury</strong> (1981) dalam <em>"Getting to Yes"</em> merumuskan 
+        prinsip <strong>negosiasi berbasis kepentingan</strong> (<em>interest-based negotiation</em>): 
+        fokus pada kepentingan bersama, bukan posisi yang bertentangan. Soekarno-Hatta menerapkan ini 
+        ketika berunding dengan Jepang: mereka tidak menolak mentah-mentah permintaan Jepang, tetapi 
+        <em>mengarahkan</em> fasilitas Jepang (BPUPKI, PPKI) untuk kepentingan kemerdekaan Indonesia. 
+        Ini adalah diplomasi cerdik yang memanfaatkan "pedang bermata dua".
+    </p>
+
+    <h3>5.1.4 Teori Non-Violent Resistance (Gene Sharp)</h3>
+    <p>
+        <strong>Gene Sharp</strong> (1973) mengidentifikasi <strong>198 metode perlawanan non-kekerasan</strong>, 
+        termasuk protes simbolis, boikot, mogok kerja, dan pembentukan institusi alternatif. Gerakan bawah 
+        tanah Sutan Sjahrir — yang menyebarkan radio BBC, menerbitkan pamflet, dan membangun jaringan 
+        intelijen — adalah contoh perlawanan non-kekerasan yang efektif di Indonesia.
+    </p>
+
+    <div class="table-scroll">
+    <table>
+        <tr><th>Teori</th><th>Pencetus</th><th>Inti Penjelasan</th><th>Relevansi dengan Strategi Indonesia</th></tr>
+        <tr><td>Perlawanan Rakyat</td><td>James C. Scott (1985)</td><td>Perlawanan terbuka vs tersembunyi</td><td>Peta Blitar (terbuka) + gerakan bawah tanah (tersembunyi)</td></tr>
+        <tr><td>Gerakan Sosial</td><td>Tarrow (1994), Tilly (1978)</td><td>Peluang politik, struktur mobilisasi, framing</td><td>Kelemahan Jepang + Peta/Putra + "Merdeka atau mati!"</td></tr>
+        <tr><td>Diplomasi Berbasis Kepentingan</td><td>Fisher & Ury (1981)</td><td>Negosiasi fokus pada kepentingan, bukan posisi</td><td>Soekarno-Hatta memanfaatkan BPUPKI/PPKI untuk kemerdekaan</td></tr>
+        <tr><td>Perlawanan Non-Kekerasan</td><td>Gene Sharp (1973)</td><td>198 metode perlawanan tanpa senjata</td><td>Sjahrir: radio BBC, pamflet, jaringan intelijen</td></tr>
+        <tr><td>Kooperasi Kritis</td><td>Kahin (1952)</td><td>Kerja sama dari dalam tanpa mengkhianati prinsip</td><td>Soekarno-Hatta di Putera & Jawa Hokokai</td></tr>
+    </table>
+    </div>
+
+    <div class="box box-quran">
+        <h4>🕌 Dalil: Izin Berperang bagi yang Dizalimi</h4>
+        <div class="arab">أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا ۚ وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ</div>
+        <p class="translation">"Telah diizinkan (berperang) bagi orang-orang yang diperangi, karena sesungguhnya mereka telah dianiaya. Dan sesungguhnya Allah, benar-benar Maha Kuasa menolong mereka itu." <span class="source">(QS. Al-Hajj [22]: 39)</span></p>
+        <p>Ayat ini adalah <em>ayat pertama</em> yang mengizinkan umat Islam berperang — turun ketika kaum muslimin Mekah dizalimi Quraisy. Prinsipnya jelas: perlawanan terhadap kezaliman adalah hak yang dilindungi Allah. Perlawanan Peta Blitar, Aceh, Singaparna, dan lainnya adalah manifestasi dari hak ini. Namun, ayat berikutnya (22:40) mengingatkan: <em>"(Yaitu) orang-orang yang telah diusir dari kampung halaman mereka tanpa alasan yang benar, kecuali karena mereka berkata: 'Tuhan kami hanyalah Allah'..."</em> — perlawanan harus dilandasi prinsip kebenaran, bukan ambisi pribadi.</p>
+    </div>
+
+    <div class="box box-quran">
+        <h4>🕌 Dalil: Menyiapkan Kekuatan untuk Membela Kebenaran</h4>
+        <div class="arab">وَأَعِدُّوا لَهُمْ مَا اسْتَطَعْتُمْ مِنْ قُوَّةٍ وَمِنْ رِبَاطِ الْخَيْلِ تُرْهِبُونَ بِهِ عَدُوَّ اللَّهِ وَعَدُوَّكُمْ</div>
+        <p class="translation">"Dan siapkanlah untuk menghadapi mereka kekuatan apa saja yang kamu sanggupi dan dari kuda-kuda yang ditambat untuk berperang (yang dengan persiapan itu) kamu menggentarkan musuh Allah dan musuhmu..." <span class="source">(QS. Al-Anfal [8]: 60)</span></p>
+        <p>Ayat ini menjadi landasan bagi <strong>strategi persiapan</strong> yang dijalankan Soekarno-Hatta melalui BPUPKI dan PPKI. "Kekuatan" di sini bukan hanya senjata, tetapi juga <em>kekuatan politik, hukum, dan diplomasi</em>. Pancasila, UUD 1945, dan struktur negara yang dipersiapkan melalui BPUPKI/PPKI adalah "kuda-kuda yang ditambat" — persiapan matang sebelum kemerdekaan diproklamasikan. Rasulullah ﷺ juga bersabda: <em>"Jika kamu mendengar wabah penyakit di suatu negeri, jangan masuk ke dalamnya; dan jika wabah itu berjangkit ketika kamu berada di dalamnya, jangan keluar darinya."</em> (HR. Bukhari) — hadis ini mengajarkan strategi: <em>siap di dalam, tetapi tidak terpancing keluar sebelum waktu tepat</em>. Inilah yang dilakukan Sjahrir: tetap di dalam, membangun kekuatan, menunggu momentum.</p>
+    </div>
+
+    <div class="box box-key">
+        <h4>📚 Referensi Teoretis</h4>
+        <p>Fisher, R., & Ury, W. (1981). <em>Getting to Yes: Negotiating Agreement Without Giving In</em>. Boston: Houghton Mifflin.</p>
+        <p>Kahin, G.M. (1952). <em>Nationalism and Revolution in Indonesia</em>. Ithaca: Cornell University Press.</p>
+        <p>Scott, J. C. (1985). <em>Weapons of the Weak: Everyday Forms of Peasant Resistance</em>. New Haven: Yale University Press.</p>
+        <p>Sharp, G. (1973). <em>The Politics of Nonviolent Action</em>. Boston: Porter Sargent.</p>
+        <p>Tarrow, S. (1994). <em>Power in Movement: Social Movements, Collective Action and Politics</em>. Cambridge: Cambridge University Press.</p>
+        <p>Tilly, C. (1978). <em>From Mobilization to Revolution</em>. Reading: Addison-Wesley.</p>
+    </div>
+</section>
+
+<!-- VIDEO 2 -->
+<section class="content">
+    <h2>🎥 Video: Landasan Teoretis Strategi Perlawanan</h2>
+    <p>Video ini menjelaskan teori perlawanan rakyat, gerakan sosial, dan diplomasi dalam konteks perjuangan Indonesia.</p>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+</section>
+
+<!-- 5.2 PERLAWANAN FISIK -->
+<section class="content">
+    <h2>5.2 Perlawanan Fisik Bersenjata di Berbagai Daerah</h2>
+    <p>
+        Perlawanan fisik bersenjata terjadi di berbagai penjuru Nusantara, dipicu oleh penderitaan romusha, 
+        kekejaman Kempetai, penghinaan terhadap martabat pribumi, dan penolakan terhadap kebijakan yang 
+        bertentangan dengan agama (seperti Seikeirei). Berikut adalah perlawanan-perlawanan paling signifikan:
+    </p>
+    <div class="table-scroll">
+    <table>
+        <tr><th>Perlawanan</th><th>Tanggal</th><th>Lokasi</th><th>Tokoh</th><th>Penyebab</th><th>Hasil</th></tr>
+        <tr><td><strong>Perlawanan Peta Blitar</strong></td><td>14 Feb 1945</td><td>Blitar, Jawa Timur</td><td>Supriyadi (shodancho Peta)</td><td>Penderitaan romusha, kekejaman Kempetai, penghinaan terhadap prajurit Peta</td><td>Dipadamkan; Supriyadi hilang; 78 prajurit diadili; menjadi simbol perlawanan paling heroik di Jawa</td></tr>
+        <tr><td><strong>Perlawanan Cot Plieng (Aceh)</strong></td><td>Nov 1942</td><td>Cot Plieng, Aceh Utara</td><td>Teuku Abdul Jalil</td><td>Penolakan Seikeirei (dianggap syirik), penderitaan rakyat</td><td>Teuku Abdul Jalil gugur; perlawanan dilanjutkan tokoh Aceh lain</td></tr>
+        <tr><td><strong>Perlawanan Singaparna</strong></td><td>25 Feb 1944</td><td>Singaparna, Tasikmalaya</td><td>KH Zainal Mustafa</td><td>Penolakan Seikeirei, kewajiban hormat kepada Kaisar Jepang</td><td>KH Zainal Mustafa ditangkap, dihukum mati di Ancol (1944); menjadi martir Islam</td></tr>
+        <tr><td><strong>Perlawanan Sukamanah</strong></td><td>1944</td><td>Sukamanah, Tasikmalaya</td><td>KH Zainal Mustafa</td><td>Lanjutan perlawanan Singaparna; penolakan kerja paksa</td><td>Banyak korban di pihak rakyat; KH Zainal Mustafa akhirnya dieksekusi</td></tr>
+        <tr><td><strong>Perlawanan Irian (Papua)</strong></td><td>1943</td><td>Biak, Irian Jaya</td><td>Silas Papare</td><td>Penindasan Jepang terhadap suku-suku Papua</td><td>Silas Papare menjadi tokoh penting; pasca-kemerdekaan ikut memperjuangkan Irian kembali ke RI</td></tr>
+        <tr><td><strong>Perlawanan Peta Gumilir</strong></td><td>1945</td><td>Gumilir, Cilacap</td><td>Kusaeri (shodancho Peta)</td><td>Penolakan romusha, kekejaman Jepang</td><td>Dipadamkan; beberapa prajurit dihukum</td></tr>
+        <tr><td><strong>Perlawanan Indramayu</strong></td><td>30 Juli 1944</td><td>Indramayu, Jawa Barat</td><td>Haji Madriyas & Haji Umar Fatah</td><td>Penolakan setoran padi, romusha</td><td>Ratusan rakyat tewas; pemimpin ditangkap</td></tr>
+    </table>
+    </div>
+    <div class="box box-tip">
+        <h4>💡 Pola Umum Perlawanan Fisik</h4>
+        <p>
+            Semua perlawanan fisik di atas memiliki pola yang sama: (1) dipicu oleh <em>penderitaan konkret</em> 
+            (romusha, Seikeirei, perampasan); (2) dipimpin oleh tokoh lokal yang dihormati (ulama, perwira Peta); 
+            (3) berakhir dengan <em>kegagalan militer</em> karena ketidakseimbangan kekuatan; tetapi (4) 
+            meninggalkan <em>warisan moral</em> yang menginspirasi perlawanan berikutnya. Inilah yang disebut 
+            sejarawan <strong>Benedict Anderson</strong> sebagai <em>"moral victory in military defeat"</em> — 
+            kemenangan moral dalam kekalahan militer.
+        </p>
+    </div>
+</section>
+
+<!-- 5.3 GERAKAN BAWAH TANAH -->
+<section class="content">
+    <h2>5.3 Gerakan Bawah Tanah: Perlawanan Diam-diam</h2>
+    <p>
+        Sementara perlawanan fisik terbuka mudah dipadamkan, <strong>gerakan bawah tanah</strong> justru 
+        berkembang pesat karena sulit dideteksi Kempetai. Gerakan ini dipimpin oleh tokoh-tokoh 
+        <strong>non-kooperasi</strong> yang menolak segala bentuk kerja sama dengan Jepang.
+    </p>
+    <h3>5.3.1 Kelompok Sutan Sjahrir</h3>
+    <p>
+        <strong>Sutan Sjahrir</strong>, seorang intelektual sosialis yang pernah belajar di Belanda, 
+        membangun jaringan bawah tanah sejak 1942. Ia dan para pengikutnya:
+    </p>
+    <ul>
+        <li><strong>Menyadap radio BBC</strong> (London) dan <em>Radio Australia</em> untuk mengetahui perkembangan perang — informasi yang dilarang Jepang.</li>
+        <li><strong>Menerbitkan pamflet dan selebaran</strong> yang menyebarkan berita kekalahan Jepang.</li>
+        <li><strong>Membangun jaringan intelijen</strong> di kota-kota besar (Jakarta, Bandung, Surabaya).</li>
+        <li><strong>Menyiapkan kader-kader politik</strong> untuk pemerintahan pasca-kemerdekaan.</li>
+    </ul>
+    <p>
+        Sjahrir pernah ditangkap Kempetai pada 1944 dan dipenjara, tetapi terus membangun jaringan dari 
+        dalam penjara. Setelah kemerdekaan, ia menjadi <strong>Perdana Menteri RI pertama</strong> (1945-1947) 
+        dan arsitek diplomasi internasional Indonesia.
+    </p>
+    <h3>5.3.2 Kelompok Amir Sjarifuddin</h3>
+    <p>
+        <strong>Amir Sjarifuddin</strong>, tokoh Kristen sosialis, membangun gerakan bawah tanah berbasis 
+        <strong>anti-fasis</strong>. Ia menerima dana dari Belanda (melalui intelijen) untuk mengorganisir 
+        perlawanan, tetapi ketika ketahuan pada 1943, ia dijatuhi hukuman mati. Soekarno-Hatta memohon 
+        pengampunan, dan Amir dibebaskan. Setelah bebas, ia masuk ke dalam Putera untuk menggerakkan 
+        perlawanan dari dalam. Pasca-kemerdekaan, Amir menjadi Perdana Menteri (1947-1948).
+    </p>
+    <h3>5.3.3 Golongan Muda: Sukarni, Adam Malik, Chaerul Saleh</h3>
+    <p>
+        Kelompok pemuda radikal — <strong>Sukarni, Adam Malik, Chaerul Saleh, Wikana</strong> — membangun 
+        jaringan bawah tanah yang lebih militan. Mereka:
+    </p>
+    <ul>
+        <li>Menyebarkan berita kekalahan Jepang melalui radio gelap.</li>
+        <li>Menyiapkan rencana "perebutan kekuasaan" ketika Jepang kalah.</li>
+        <li>Memimpin <strong>Peristiwa Rengasdengklok</strong> (16 Agustus 1945) — "penculikan" Soekarno-Hatta untuk mempercepat Proklamasi.</li>
+    </ul>
+    <p>
+        Kelompok inilah yang paling "tidak sabar" dan paling radikal. Mereka tidak percaya pada diplomasi 
+        Soekarno-Hatta yang dianggap "terlalu lambat". Perbedaan sikap antara golongan tua (Soekarno-Hatta) 
+        dan golongan muda ini kelak menjadi <strong>dinamika paling dramatis</strong> menjelang Proklamasi — 
+        topik yang akan kita bahas mendalam di Pertemuan ke-7 dan ke-8.
+    </p>
+</section>
+
+<!-- 5.4 DIPLOMASI -->
+<section class="content">
+    <h2>5.4 Diplomasi Para Pemimpin Nasional: Memanfaatkan Fasilitas Jepang</h2>
+    <p>
+        Strategi ketiga — dan paling kontroversial — adalah <strong>diplomasi</strong> yang dijalankan 
+        Soekarno, Hatta, dan tokoh nasional lainnya. Mereka memilih <em>kooperasi kritis</em>: bekerja sama 
+        dengan Jepang <strong>tanpa mengkhianati tujuan kemerdekaan</strong>. Logikanya: "Daripada Jepang 
+        menggunakan orang Jepang yang tidak paham Indonesia, lebih baik kita yang mengisi posisi itu — 
+        dan kita gunakan untuk mempersiapkan kemerdekaan."
+    </p>
+    <h3>5.4.1 Pembentukan BPUPKI (1 Maret 1945)</h3>
+    <p>
+        Ketika Jepang mulai terdesak dalam Perang Pasifik (1944), Perdana Menteri <strong>Kuniaki Koiso</strong> 
+        menjanjikan "kemerdekaan di kemudian hari" kepada Indonesia untuk mendapat dukungan rakyat. Sebagai 
+        realisasi janji ini, pada <strong>1 Maret 1945</strong>, Jepang membentuk <strong>BPUPKI</strong> 
+        (Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia / <em>Dokuritsu Junbi Cosakai</em>), 
+        beranggotakan 67 orang (62 Indonesia + 5 Jepang tanpa hak suara), diketuai <strong>Dr. K.R.T. 
+        Radjiman Wedyodiningrat</strong>.
+    </p>
+    <h3>5.4.2 Sidang BPUPKI I (29 Mei – 1 Juni 1945)</h3>
+    <p>
+        Sidang pertama BPUPKI membahas <strong>dasar negara</strong>. Tiga tokoh utama menyampaikan 
+        pidatonya:
+    </p>
+    <ul>
+        <li><strong>Mr. Muhammad Yamin</strong> (29 Mei 1945): Mengusulkan 5 asas dasar negara ( Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat).</li>
+        <li><strong>Prof. Dr. Soepomo</strong> (31 Mei 1945): Mengusulkan negara integralistik (bersatu antara pemimpin dan rakyat).</li>
+        <li><strong>Ir. Soekarno</strong> (1 Juni 1945): Mengusulkan <strong>Pancasila</strong> — (1) Kebangsaan Indonesia, (2) Internasionalisme/Peri Kemanusiaan, (3) Mufakat/Demokrasi, (4) Kesejahteraan Sosial, (5) Ketuhanan Yang Maha Esa. Soekarno juga mengusulkan nama <strong>"Pancasila"</strong> atas saran teman ahli bahasa.</li>
+    </ul>
+    <p>
+        Tanggal <strong>1 Juni 1945</strong> kini diperingati sebagai <strong>Hari Lahir Pancasila</strong>. 
+        Ini adalah pencapaian diplomatik terbesar Soekarno: merumuskan dasar negara yang diterima semua 
+        golongan (nasionalis, Islam, sosialis) dalam satu pidato berapi-api.
+    </p>
+    <h3>5.4.3 Piagam Jakarta (22 Juni 1945)</h3>
+    <p>
+        Panitia Sembilan (Soekarno, Hatta, Yamin, Soebardjo, Maramis, Abikoesno Tjokrosoejoso, Agus Salim, 
+        Wachid Hasjim, A.A. Maramis) merumuskan <strong>Piagam Jakarta</strong> (<em>Jakarta Charter</em>) 
+        pada 22 Juni 1945. Piagam ini mencantumkan <strong>Pancasila</strong> dengan sila pertama: 
+        <em>"Ketuhanan dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya"</em>. Rumusan 
+        ini menjadi kompromi antara golongan nasionalis dan Islam.
+    </p>
+    <h3>5.4.4 Sidang BPUPKI II (10-17 Juli 1945)</h3>
+    <p>
+        Sidang kedua membahas <strong>Undang-Undang Dasar</strong>. Panitia Perancang UUD (diketuai 
+        Soekarno) menghasilkan <strong>UUD 1945</strong> yang disahkan pada 18 Agustus 1945 oleh PPKI. 
+        UUD ini menjadi konstitusi pertama Republik Indonesia.
+    </p>
+    <h3>5.4.5 Pembentukan PPKI (7 Agustus 1945)</h3>
+    <p>
+        BPUPKI dibubarkan pada 7 Agustus 1945 dan digantikan <strong>PPKI</strong> (Panitia Persiapan 
+        Kemerdekaan Indonesia / <em>Dokuritsu Junbi Iinkai</em>), beranggotakan 21 orang (kemudian ditambah 
+        6 tanpa sepengetahuan Jepang), diketuai <strong>Soekarno</strong> dengan wakil <strong>Mohammad 
+        Hatta</strong>. PPKI inilah yang kelak <em>mengesahkan Proklamasi, UUD 1945, dan memilih 
+        Soekarno-Hatta sebagai Presiden-Wakil Presiden</strong> pada 18 Agustus 1945.
+    </p>
+    <div class="box box-case">
+        <h4>📖 Studi Kasus 2: Kejeniusan Diplomasi Soekarno</h4>
+        <p>
+            Ketika Jepang meminta Soekarno berpidato di depan <em>Gunseikan</em> untuk mendukung Perang Asia 
+            Timur Raya, Soekarno menerima — tetapi isi pidatonya bukan pro-Jepang. Ia berbicara tentang 
+            <em>"nasionalisme, Islamisme, dan Marxisme"</em> yang harus bersatu untuk Indonesia. Jepang 
+            mengira pidato itu pro-mereka; rakyat Indonesia mendengar pesan persatuan. Ini adalah diplomasi 
+            tingkat tinggi: <em>menggunakan mimbar penjajah untuk menyebarkan benih kemerdekaan</em>.
+        </p>
+        <p><strong>Pelajaran:</strong> Diplomasi yang efektif bukan berarti kompromi pada prinsip, tetapi <em>kecerdikan memanfaatkan situasi</em> untuk mencapai tujuan. Dalam Islam, ini disebut <em>"al-hikmah"</em> (kebijaksanaan) — sebagaimana firman Allah: <em>"Serulah (manusia) kepada jalan Tuhan-mu dengan hikmah dan pelajaran yang baik..."</em> (QS. An-Nahl [16]: 125).</p>
+    </div>
+</section>
+
+<!-- 5.5 PERBANDINGAN STRATEGI -->
+<section class="content">
+    <h2>5.5 Perbandingan Tiga Strategi Perjuangan</h2>
+    <div class="table-scroll">
+    <table>
+        <tr><th>Aspek</th><th>Perlawanan Fisik</th><th>Gerakan Bawah Tanah</th><th>Diplomasi</th></tr>
+        <tr><td><strong>Tokoh</strong></td><td>Supriyadi, Teuku Abdul Jalil, KH Zainal Mustafa, Silas Papare</td><td>Sutan Sjahrir, Amir Sjarifuddin, Sukarni, Adam Malik, Chaerul Saleh</td><td>Soekarno, Hatta, Ki Hajar Dewantara, Mas Mansyur, Radjiman Wedyodiningrat</td></tr>
+        <tr><td><strong>Strategi</strong></td><td>Bersenjata, terbuka, frontal</td><td>Diam-diam, intelijen, propaganda</td><td>Kooperasi kritis, negosiasi, lembaga legal</td></tr>
+        <tr><td><strong>Media</strong></td><td>Senjata, massa bersenjata</td><td>Radio BBC, pamflet, jaringan rahasia</td><td>BPUPKI, PPKI, Putera, Jawa Hokokai, pidato publik</td></tr>
+        <tr><td><strong>Risiko</strong></td><td>Hukuman mati, penyiksaan Kempetai</td><td>Penangkapan, penyiksaan, hukuman mati</td><td>Dicurigai "kolaborator" oleh rakyat; tekanan Jepang</td></tr>
+        <tr><td><strong>Hasil Langsung</strong></td><td>Gagal militer, tetapi kemenangan moral</td><td>Jaringan intelijen matang; kader siap</td><td>Pancasila, UUD 1945, legitimasi internasional</td></tr>
+        <tr><td><strong>Kontribusi pada Proklamasi</strong></td><td>Melemahkan moral Jepang; membuktikan rakyat tidak bisa ditekan</td><td>Informasi kekalahan Jepang; persiapan perebutan kekuasaan</td><td>Dasar negara, konstitusi, struktur pemerintahan siap</td></tr>
+        <tr><td><strong>Teori yang Relevan</strong></td><td>Scott (perlawanan terbuka), Sharp (aksi langsung)</td><td>Scott (perlawanan tersembunyi), Sharp (non-violent)</td><td>Fisher & Ury (diplomasi), Kahin (kooperasi kritis)</td></tr>
+    </table>
+    </div>
+    <p>
+        Tabel ini menunjukkan bahwa ketiga strategi <strong>saling melengkapi</strong>, bukan saling 
+        meniadakan. Perlawanan fisik melemahkan musuh; gerakan bawah tanah membangun infrastruktur 
+        perlawanan; diplomasi menciptakan fondasi hukum. Ketika <em>vacuum of power</em> terjadi pada 
+        15-17 Agustus 1945, ketiga jalur ini bertemu: informasi dari gerakan bawah tanah (Jepang sudah 
+        menyerah) + keberanian golongan muda (Rengasdengklok) + kesiapan struktur negara dari BPUPKI/PPKI 
+        = <strong>Proklamasi 17 Agustus 1945</strong>.
+    </p>
+</section>
+
+<!-- VIDEO 3 -->
+<section class="content">
+    <h2>🎥 Video: Detik-Detik Perlawanan dan Diplomasi</h2>
+    <div class="box box-video">
+        <div class="frame">▶️ [Ruang Video — Embed YouTube di sini]</div>
+        <small>Sumber: YouTube / Kanal Pendidikan Sejarah Indonesia</small>
+    </div>
+</section>
+
+<!-- KESIMPULAN -->
+<section class="content">
+    <h2>Kesimpulan</h2>
+    <p>
+        Strategi bangsa Indonesia dalam menghadapi tirani Jepang bersifat <strong>multijalur dan saling 
+        melengkapi</strong>. Perlawanan fisik bersenjata (Peta Blitar, Aceh, Singaparna, Irian) meskipun 
+        secara militer gagal, meninggalkan warisan moral yang tak ternilai. Gerakan bawah tanah (Sjahrir, 
+        Amir Sjarifuddin, golongan muda) membangun jaringan intelijen dan persiapan ideologis yang matang. 
+        Diplomasi para pemimpin nasional (Soekarno-Hatta melalui BPUPKI dan PPKI) menciptakan fondasi 
+        hukum — Pancasila, UUD 1945, struktur negara — yang membuat Proklamasi 17 Agustus 1945 bukan 
+        sekadar deklarasi kosong, melainkan <em>kelahiran negara yang siap berdiri</em>.
+    </p>
+    <p>
+        Renungkan QS. Al-Hujurat [49]: 13 — <em>"Hai manusia, sesungguhnya Kami menciptakan kamu dari 
+        seorang laki-laki dan seorang perempuan dan menjadikan kamu berbangsa-bangsa dan bersuku-suku 
+        supaya kamu saling kenal-mengenal..."</em> Keberagaman strategi perjuangan — dari ulama Aceh 
+        hingga intelektual Jakarta, dari perwira Peta hingga pemuda sosialis — adalah bukti bahwa 
+        kemerdekaan Indonesia adalah <em>karya kolektif</em> seluruh anak bangsa, bukan hasil satu 
+        kelompok saja. Inilah kekuatan <em>ukhuwah wathaniyah</em> (persatuan kebangsaan) yang menjadi 
+        warisan paling berharga bagi generasi muda Indonesia.
+    </p>
+</section>
+
+<!-- DAFTAR PUSTAKA -->
+<section class="content">
+    <h2>📚 Daftar Pustaka</h2>
+    <ul>
+        <li>Anderson, B. (1972). <em>Java in a Time of Revolution: Occupation and Resistance, 1944–1946</em>. Ithaca: Cornell University Press.</li>
+        <li>Fisher, R., & Ury, W. (1981). <em>Getting to Yes: Negotiating Agreement Without Giving In</em>. Boston: Houghton Mifflin.</li>
+        <li>Kahin, G.M. (1952). <em>Nationalism and Revolution in Indonesia</em>. Ithaca: Cornell University Press.</li>
+        <li>Poesponegoro, M.D. & Notosusanto, N. (2008). <em>Sejarah Nasional Indonesia VI</em>. Jakarta: Balai Pustaka.</li>
+        <li>Ricklefs, M.C. (2008). <em>Sejarah Indonesia Modern 1200–2008</em>. Jakarta: Serambi.</li>
+        <li>Scott, J. C. (1985). <em>Weapons of the Weak: Everyday Forms of Peasant Resistance</em>. New Haven: Yale University Press.</li>
+        <li>Sharp, G. (1973). <em>The Politics of Nonviolent Action</em>. Boston: Porter Sargent.</li>
+        <li>Suhartono, W. (2001). <em>Sejarah Gerakan-gerakan Rakyat di Indonesia</em>. Yogyakarta: Pustaka Pelajar.</li>
+        <li>Tarrow, S. (1994). <em>Power in Movement: Social Movements, Collective Action and Politics</em>. Cambridge: Cambridge University Press.</li>
+        <li>Tilly, C. (1978). <em>From Mobilization to Revolution</em>. Reading: Addison-Wesley.</li>
+    </ul>
+</section>
+
+<!-- ================= UJI FORMATIF ================= -->
+<div class="quiz-header">
+    <h2>📋 Uji Formatif Pertemuan 5</h2>
+    <p>Strategi Bangsa Indonesia Menghadapi Tirani Jepang</p>
+    <p style="font-size:.9rem;">📝 Bagian A: Pilihan Ganda (10 soal × 10 = 100) &nbsp;|&nbsp; ✍️ Bagian B: Essay (5 soal × 20 = 100) &nbsp;|&nbsp; 📚 Materi: perlawanan fisik, gerakan bawah tanah, diplomasi, BPUPKI, PPKI, Pancasila</p>
+</div>
+
+<div class="quiz-body">
+    <div class="quiz-note">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu sebelum menekan tombol kirim!</div>
+    <div class="msg err" id="msgErr"></div>
+    <div class="msg ok" id="msgOk"></div>
+
+    <!-- DATA PESERTA -->
+    <fieldset class="fieldset">
+        <legend>📋 Data Peserta Didik</legend>
+        <div class="form-grid">
+            <div><label>* Nama Lengkap</label><input type="text" id="dNama" placeholder="Nama lengkap..."></div>
+            <div><label>* NIS / NISN</label><input type="text" id="dNis" placeholder="Nomor induk siswa..."></div>
+            <div><label>* Kelas</label><input type="text" id="dKelas" placeholder="Contoh: XI IPS 1"></div>
+            <div><label>📅 Tanggal Ujian</label><input type="date" id="dTanggal"></div>
+            <div><label>Mata Pelajaran</label><input type="text" id="dMapel" value="Sejarah Indonesia" readonly></div>
+            <div><label>Sekolah</label><input type="text" id="dSekolah" value="SMA IT ABI Center" readonly></div>
+            <div><label>Semester</label>
+                <select id="dSemester"><option value="Genap (Semester 2)" selected>Genap (Semester 2)</option><option>Ganjil (Semester 1)</option></select>
+            </div>
+        </div>
+    </fieldset>
+
+    <!-- BAGIAN A -->
+    <fieldset class="fieldset">
+        <legend>📋 Bagian A – Pilihan Ganda</legend>
+
+        <div class="q"><div class="q-text">1. Perlawanan Peta Blitar pada 14 Februari 1945 dipimpin oleh...</div>
+            <label class="opt"><input type="radio" name="pg1" value="a"> a. Soedirman</label>
+            <label class="opt"><input type="radio" name="pg1" value="b"> b. Supriyadi</label>
+            <label class="opt"><input type="radio" name="pg1" value="c"> c. Soeharto</label>
+            <label class="opt"><input type="radio" name="pg1" value="d"> d. Amir Sjarifuddin</label></div>
+
+        <div class="q"><div class="q-text">2. Perlawanan di Aceh pada November 1942 yang dipimpin Teuku Abdul Jalil dipicu terutama oleh...</div>
+            <label class="opt"><input type="radio" name="pg2" value="a"> a. Penolakan terhadap romusha</label>
+            <label class="opt"><input type="radio" name="pg2" value="b"> b. Penolakan Seikeirei yang dianggap syirik</label>
+            <label class="opt"><input type="radio" name="pg2" value="c"> c. Perebutan kekuasaan lokal</label>
+            <label class="opt"><input type="radio" name="pg2" value="d"> d. Dukungan terhadap Sekutu</label></div>
+
+        <div class="q"><div class="q-text">3. Tokoh ulama yang memimpin Perlawanan Singaparna pada 25 Februari 1944 dan dihukum mati oleh Jepang adalah...</div>
+            <label class="opt"><input type="radio" name="pg3" value="a"> a. KH Hasyim Asy'ari</label>
+            <label class="opt"><input type="radio" name="pg3" value="b"> b. KH Mas Mansyur</label>
+            <label class="opt"><input type="radio" name="pg3" value="c"> c. KH Zainal Mustafa</label>
+            <label class="opt"><input type="radio" name="pg3" value="d"> d. KH Ahmad Dahlan</label></div>
+
+        <div class="q"><div class="q-text">4. Tokoh yang memimpin gerakan bawah tanah dengan menyadap radio BBC dan menerbitkan pamflet adalah...</div>
+            <label class="opt"><input type="radio" name="pg4" value="a"> a. Soekarno</label>
+            <label class="opt"><input type="radio" name="pg4" value="b"> b. Mohammad Hatta</label>
+            <label class="opt"><input type="radio" name="pg4" value="c"> c. Sutan Sjahrir</label>
+            <label class="opt"><input type="radio" name="pg4" value="d"> d. Ki Hajar Dewantara</label></div>
+
+        <div class="q"><div class="q-text">5. BPUPKI (Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia) dibentuk pada tanggal...</div>
+            <label class="opt"><input type="radio" name="pg5" value="a"> a. 1 Maret 1945</label>
+            <label class="opt"><input type="radio" name="pg5" value="b"> b. 29 Mei 1945</label>
+            <label class="opt"><input type="radio" name="pg5" value="c"> c. 1 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg5" value="d"> d. 22 Juni 1945</label></div>
+
+        <div class="q"><div class="q-text">6. Pancasila pertama kali disampaikan oleh Ir. Soekarno dalam sidang BPUPKI pada tanggal...</div>
+            <label class="opt"><input type="radio" name="pg6" value="a"> a. 29 Mei 1945</label>
+            <label class="opt"><input type="radio" name="pg6" value="b"> b. 31 Mei 1945</label>
+            <label class="opt"><input type="radio" name="pg6" value="c"> c. 1 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg6" value="d"> d. 22 Juni 1945</label></div>
+
+        <div class="q"><div class="q-text">7. Piagam Jakarta (Jakarta Charter) yang merumuskan dasar negara dengan kompromi golongan Islam dan nasionalis ditandatangani pada tanggal...</div>
+            <label class="opt"><input type="radio" name="pg7" value="a"> a. 1 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg7" value="b"> b. 10 Juli 1945</label>
+            <label class="opt"><input type="radio" name="pg7" value="c"> c. 22 Juni 1945</label>
+            <label class="opt"><input type="radio" name="pg7" value="d"> d. 7 Agustus 1945</label></div>
+
+        <div class="q"><div class="q-text">8. PPKI (Panitia Persiapan Kemerdekaan Indonesia) dibentuk pada tanggal 7 Agustus 1945 dengan ketua...</div>
+            <label class="opt"><input type="radio" name="pg8" value="a"> a. Mohammad Hatta</label>
+            <label class="opt"><input type="radio" name="pg8" value="b"> b. Ir. Soekarno</label>
+            <label class="opt"><input type="radio" name="pg8" value="c"> c. Radjiman Wedyodiningrat</label>
+            <label class="opt"><input type="radio" name="pg8" value="d"> d. Sutan Sjahrir</label></div>
+
+        <div class="q"><div class="q-text">9. Tokoh yang memimpin perlawanan di Irian (Papua) pada 1943 dan kelak memperjuangkan Irian kembali ke RI adalah...</div>
+            <label class="opt"><input type="radio" name="pg9" value="a"> a. Frans Kaisiepo</label>
+            <label class="opt"><input type="radio" name="pg9" value="b"> b. Silas Papare</label>
+            <label class="opt"><input type="radio" name="pg9" value="c"> c. Marthen Indey</label>
+            <label class="opt"><input type="radio" name="pg9" value="d"> d. Lukas Rumkorem</label></div>
+
+        <div class="q"><div class="q-text">10. Strategi "kooperasi kritis" yang dipilih Soekarno-Hatta dalam menghadapi Jepang berarti...</div>
+            <label class="opt"><input type="radio" name="pg10" value="a"> a. Menolak segala bentuk kerja sama dengan Jepang</label>
+            <label class="opt"><input type="radio" name="pg10" value="b"> b. Bekerja sama dari dalam tanpa mengkhianati prinsip kemerdekaan</label>
+            <label class="opt"><input type="radio" name="pg10" value="c"> c. Kolaborasi total dengan Jepang untuk keuntungan pribadi</label>
+            <label class="opt"><input type="radio" name="pg10" value="d"> d. Melarikan diri ke luar negeri</label></div>
+    </fieldset>
+
+    <!-- BAGIAN B -->
+    <fieldset class="fieldset">
+        <legend>✍️ Bagian B – Essay</legend>
+        <div class="q"><div class="q-text">1. Jelaskan tiga strategi besar bangsa Indonesia dalam menghadapi tirani Jepang (perlawanan fisik, gerakan bawah tanah, diplomasi), lengkap dengan tokoh, bentuk perlawanan, dan kontribusi masing-masing terhadap Proklamasi 1945!</div>
+            <textarea id="e1" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">2. Analisis Perlawanan Peta Blitar (14 Februari 1945) yang dipimpin Supriyadi: latar belakang, kronologi, hasil, dan mengapa perlawanan ini disebut "kemenangan moral dalam kekalahan militer"!</div>
+            <textarea id="e2" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">3. Uraikan peran gerakan bawah tanah yang dipimpin Sutan Sjahrir dan Amir Sjarifuddin, serta jelaskan bagaimana mereka membangun jaringan intelijen dan persiapan ideologis di tengah represi Kempetai!</div>
+            <textarea id="e3" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">4. Jelaskan proses diplomasi Soekarno-Hatta melalui BPUPKI dan PPKI: dari pembentukan BPUPKI (1 Maret 1945), sidang pertama (Pancasila 1 Juni 1945), Piagam Jakarta (22 Juni 1945), hingga pembentukan PPKI (7 Agustus 1945)!</div>
+            <textarea id="e4" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+        <div class="q"><div class="q-text">5. Refleksi: kaitkan tiga strategi perjuangan (fisik, bawah tanah, diplomasi) dengan QS. Al-Hajj [22]: 39 (izin berperang bagi yang dizalimi) dan QS. Al-Anfal [8]: 60 (menyiapkan kekuatan)! Apa pelajaran bagi generasi muda Indonesia masa kini?</div>
+            <textarea id="e5" placeholder="Tuliskan jawabanmu di sini..."></textarea></div>
+    </fieldset>
+
+    <!-- HASIL -->
+    <div class="result-box" id="resultBox">
+        <div class="big" id="hasilTotal">0</div>
+        <p><strong>Nilai Total</strong> (rata-rata Bagian A & B)</p>
+        <p>🔵 Bagian A (PG): <strong id="hasilPG">0/100</strong></p>
+        <div class="bar"><div id="barPG"></div></div>
+        <p>🟠 Bagian B (Essay): <strong id="hasilEssay">0/100</strong> <small>(skor otomatis sementara — nilai final ditentukan guru)</small></p>
+        <div class="bar"><div id="barEssay"></div></div>
+    </div>
+
+    <div class="action-row">
+        <button class="btn btn-primary" id="btnKirim">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+        <button class="btn btn-dark" id="btnPdf">📥 UNDUH PDF LENGKAP</button>
+        <button class="btn btn-dark" id="btnSkor">📊 UNDUH SKOR SAJA</button>
+        <button class="btn btn-outline" id="btnEmail">✉️ KIRIM EMAIL GURU</button>
+        <button class="btn btn-outline" id="btnReset">🔄 MULAI ULANG</button>
+    </div>
+</div>
+
+<div class="nav-buttons" style="margin-top:2rem;">
+    <a href="index.html" class="btn btn-outline">← Kembali ke Daftar Pertemuan</a>
+    <a href="#top" class="btn btn-gold">↑ Ke Atas</a>
+    <a href="6.html" class="btn btn-primary">Pertemuan 6: Ujian Tengah Semester (ATS) →</a>
+</div>
+
+</div><!-- /container -->
+
+<footer>
+    <p>© 2026 Venny Sindya Fitri — SMA IT ABI Center</p>
+    <p>📧 <a href="mailto:venny.sindya38@guru.smp.belajar.id">venny.sindya38@guru.smp.belajar.id</a> | <a href="index.html">Beranda</a> | <a href="respon-pembaca.html" target="_blank">Respon Pembaca</a></p>
+    <p style="font-style:italic;margin-top:.5rem;color:#999;">"Bangsa yang besar adalah bangsa yang menghargai sejarahnya sendiri."</p>
+</footer>
+
+<script>
+/* =========================================================
+   UJI FORMATIF — SKOR, VALIDASI, FORMSUBMIT.CO, PDF
+   ========================================================= */
+const EMAIL_GURU = "venny.sindya38@guru.smp.belajar.id";
+const FORMSUBMIT_URL = "https://formsubmit.co/ajax/" + EMAIL_GURU;
+const JUDUL_BAB = "Pertemuan 5: Strategi Bangsa Indonesia Menghadapi Tirani Jepang";
+
+// Kunci jawaban PG
+const PG_KEY = { pg1:"b", pg2:"b", pg3:"c", pg4:"c", pg5:"a", pg6:"c", pg7:"c", pg8:"b", pg9:"b", pg10:"b" };
+const PG_LABEL = {
+ pg1:["Soedirman","Supriyadi","Soeharto","Amir Sjarifuddin"],
+ pg2:["Penolakan terhadap romusha","Penolakan Seikeirei yang dianggap syirik","Perebutan kekuasaan lokal","Dukungan terhadap Sekutu"],
+ pg3:["KH Hasyim Asy'ari","KH Mas Mansyur","KH Zainal Mustafa","KH Ahmad Dahlan"],
+ pg4:["Soekarno","Mohammad Hatta","Sutan Sjahrir","Ki Hajar Dewantara"],
+ pg5:["1 Maret 1945","29 Mei 1945","1 Juni 1945","22 Juni 1945"],
+ pg6:["29 Mei 1945","31 Mei 1945","1 Juni 1945","22 Juni 1945"],
+ pg7:["1 Juni 1945","10 Juli 1945","22 Juni 1945","7 Agustus 1945"],
+ pg8:["Mohammad Hatta","Ir. Soekarno","Radjiman Wedyodiningrat","Sutan Sjahrir"],
+ pg9:["Frans Kaisiepo","Silas Papare","Marthen Indey","Lukas Rumkorem"],
+ pg10:["Menolak segala bentuk kerja sama dengan Jepang","Bekerja sama dari dalam tanpa mengkhianati prinsip kemerdekaan","Kolaborasi total dengan Jepang untuk keuntungan pribadi","Melarikan diri ke luar negeri"]
+};
+const LETTER = {a:"a",b:"b",c:"c",d:"d"};
+
+// Kata kunci untuk skor otomatis essay
+const ESSAY_KEY = {
+ e1:["perlawanan fisik","gerakan bawah tanah","diplomasi","supriyadi","sjahrir","soekarno","hatta","bpupki","ppki","proklamasi","strategi","multijalur","peta blitar","aceh","singaparna"],
+ e2:["peta blitar","supriyadi","14 februari 1945","romusha","kempetai","shodancho","dipadamkan","kemenangan moral","kekalahan militer","heroik","anderson","martabat"],
+ e3:["sjahrir","amir sjarifuddin","bawah tanah","radio bbc","pamflet","intelijen","kempetai","non-kooperasi","jaringan","perdana menteri","sosialis","radikal"],
+ e4:["bpupki","ppki","1 maret 1945","29 mei","1 juni","pancasila","soekarno","radjiman","piagam jakarta","22 juni","uud 1945","koiso","janji kemerdekaan"],
+ e5:["al-hajj","al-anfal","kekuatan","dizalimi","perlawanan","diplomasi","persiapan","pelajaran","generasi","merdeka","ukhuwah","kebenaran","kebijaksanaan","hikmah"]
+};
+
+function getData(){
+    return {
+        nama: v("dNama"), nis: v("dNis"), kelas: v("dKelas"),
+        tanggal: v("dTanggal") || new Date().toLocaleDateString("id-ID"),
+        mapel: v("dMapel"), sekolah: v("dSekolah"), semester: v("dSemester")
+    };
+}
+function v(id){ return document.getElementById(id).value.trim(); }
+
+function validateData(){
+    const d = getData();
+    if(!d.nama || !d.nis || !d.kelas){ showErr("⚠️ Lengkapi terlebih dahulu: Nama, NIS/NISN, dan Kelas!"); return null; }
+    hideMsg(); return d;
+}
+
+function scorePG(){
+    let s = 0, wrong = [];
+    for(const q in PG_KEY){
+        const sel = document.querySelector(`input[name=${q}]:checked`);
+        if(sel && sel.value === PG_KEY[q]) s += 10;
+        else wrong.push(q);
+    }
+    return {score:s, wrong};
+}
+function scoreEssay(){
+    let s = 0, empty = [];
+    for(const q in ESSAY_KEY){
+        const txt = (v(q) || "").toLowerCase();
+        if(txt.length < 10){ empty.push(q); }
+        let m = 0;
+        ESSAY_KEY[q].forEach(k => { if(txt.includes(k)) m++; });
+        s += Math.min(20, m * 4);
+    }
+    return {score:s, empty};
+}
+function showErr(t){ const e=document.getElementById("msgErr"); e.textContent=t; e.style.display="block"; document.getElementById("msgOk").style.display="none"; }
+function showOk(t){ const e=document.getElementById("msgOk"); e.textContent=t; e.style.display="block"; document.getElementById("msgErr").style.display="none"; }
+function hideMsg(){ document.getElementById("msgErr").style.display="none"; document.getElementById("msgOk").style.display="none"; }
+
+function renderResult(){
+    const pg = scorePG(), es = scoreEssay();
+    const total = Math.round((pg.score + es.score)/2);
+    document.getElementById("resultBox").style.display="block";
+    document.getElementById("hasilTotal").textContent = total;
+    document.getElementById("hasilPG").textContent = pg.score + "/100";
+    document.getElementById("hasilEssay").textContent = es.score + "/100";
+    document.getElementById("barPG").style.width = pg.score + "%";
+    document.getElementById("barEssay").style.width = es.score + "%";
+    return {pg, es, total};
+}
+
+function buildPayload(){
+    const d = getData();
+    const pg = scorePG(), es = scoreEssay();
+    const total = Math.round((pg.score + es.score)/2);
+    const payload = {
+        _subject: "📩 Hasil Uji Formatif Pertemuan 5 — " + d.nama + " (" + d.kelas + ")",
+        _template: "table",
+        _captcha: "false",
+        "Nama Peserta": d.nama,
+        "NIS/NISN": d.nis,
+        "Kelas": d.kelas,
+        "Tanggal Ujian": d.tanggal,
+        "Mata Pelajaran": d.mapel,
+        "Sekolah": d.sekolah,
+        "Semester": d.semester,
+        "Bab": JUDUL_BAB,
+        "Skor PG (Bagian A)": pg.score + "/100",
+        "Skor Essay (Bagian B, otomatis)": es.score + "/100",
+        "NILAI TOTAL": total
+    };
+    for(let i=1;i<=10;i++){
+        const sel = document.querySelector(`input[name=pg${i}]:checked`);
+        payload[`Jawaban PG ${i}`] = sel ? `${LETTER[sel.value]}. ${PG_LABEL["pg"+i][["a","b","c","d"].indexOf(sel.value)]}` : "(kosong)";
+    }
+    for(let i=1;i<=5;i++){ payload[`Jawaban Essay ${i}`] = v("e"+i) || "(kosong)"; }
+    return {payload, pg, es, total};
+}
+
+/* ---- KIRIM KE FORMSUBMIT.CO (AJAX) ---- */
+document.getElementById("btnKirim").addEventListener("click", async function(){
+    const d = validateData(); if(!d) return;
+    const pg = scorePG(); if(pg.wrong.length){ showErr("⚠️ Masih ada " + pg.wrong.length + " soal PG yang belum dijawab!"); return; }
+    const es = scoreEssay(); if(es.empty.length){ showErr("⚠️ Mohon isi semua " + es.empty.length + " soal essay terlebih dahulu!"); return; }
+    const {payload, total} = buildPayload();
+    this.disabled = true; this.textContent = "⏳ Mengirim...";
+    try{
+        const res = await fetch(FORMSUBMIT_URL, {
+            method:"POST", headers:{"Content-Type":"application/json","Accept":"application/json"},
+            body: JSON.stringify(payload)
+        });
+        const j = await res.json();
+        if(j.success === "true" || res.ok){
+            renderResult();
+            showOk("✅ Jawaban berhasil dikirim ke guru (" + EMAIL_GURU + "). Nilai kamu: " + total + ". Terima kasih, " + d.nama + "!");
+        } else { throw new Error(); }
+    }catch(e){
+        showErr("❌ Gagal mengirim. Pastikan koneksi internet aktif & email sudah diaktifkan di formSubmit. Silakan coba lagi.");
+    }
+    this.disabled = false; this.textContent = "✉️ KIRIM JAWABAN & LIHAT HASIL";
+});
+
+/* ---- UNDUH PDF LENGKAP ---- */
+document.getElementById("btnPdf").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF();
+    let y = 15; const W = 190;
+    const line = (t, size=10, style="normal") => {
+        doc.setFont("helvetica", style); doc.setFontSize(size);
+        const arr = doc.splitTextToSize(t, W);
+        if(y + arr.length*6 > 280){ doc.addPage(); y = 15; }
+        doc.text(arr, 10, y); y += arr.length*6 + 2;
+    };
+    line("HASIL UJI FORMATIF — " + JUDUL_BAB.toUpperCase(), 13, "bold");
+    line("Buku: INDONESIA DI BAWAH TIRANI JEPANG — Venny Sindya Fitri", 9);
+    line("------------------------------------------------------------------", 9);
+    line(`Nama: ${d.nama}   |   NIS/NISN: ${d.nis}   |   Kelas: ${d.kelas}`);
+    line(`Mapel: ${d.mapel}   |   Sekolah: ${d.sekolah}   |   Semester: ${d.semester}`);
+    line(`Tanggal: ${d.tanggal}`);
+    line("------------------------------------------------------------------", 9);
+    line("BAGIAN A — PILIHAN GANDA (Skor: " + pg.score + "/100)", 11, "bold");
+    for(let i=1;i<=10;i++){
+        const sel = document.querySelector(`input[name=pg${i}]:checked`);
+        const benar = sel && sel.value === PG_KEY["pg"+i];
+        line(`${i}. Jawaban: ${sel ? LETTER[sel.value] : "-"} | ${benar ? "✅ BENAR" : "❌ SALAH"}`, 9);
+    }
+    line("BAGIAN B — ESSAY (Skor otomatis: " + es.score + "/100)", 11, "bold");
+    for(let i=1;i<=5;i++){ line(`Essay ${i}: ${v("e"+i) || "(kosong)"}`, 9); }
+    line("------------------------------------------------------------------", 9);
+    line("NILAI TOTAL (rata-rata A & B): " + total, 14, "bold");
+    line("Catatan: Skor essay bersifat sementara; nilai final ditentukan oleh guru.", 8);
+    doc.save(`UjiFormatif-Pertemuan5-${d.nama.replace(/[^a-z0-9]/gi,"_")}.pdf`);
+});
+
+/* ---- UNDUH SKOR SAJA ---- */
+document.getElementById("btnSkor").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const txt =
+`HASIL UJI FORMATIF
+${JUDUL_BAB}
+==============================
+Nama      : ${d.nama}
+NIS/NISN  : ${d.nis}
+Kelas     : ${d.kelas}
+Tanggal   : ${d.tanggal}
+Sekolah   : ${d.sekolah}
+------------------------------
+Skor PG     : ${pg.score}/100
+Skor Essay  : ${es.score}/100
+NILAI TOTAL : ${total}
+==============================`;
+    const blob = new Blob([txt], {type:"text/plain;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `Skor-Pertemuan5-${d.nama.replace(/[^a-z0-9]/gi,"_")}.txt`;
+    a.click();
+});
+
+/* ---- KIRIM EMAIL GURU ---- */
+document.getElementById("btnEmail").addEventListener("click", function(){
+    const d = validateData(); if(!d) return;
+    const {pg, es, total} = buildPayload();
+    const body =
+`Kepada Ibu Venny Sindya Fitri,
+berikut hasil Uji Formatif Pertemuan 5 saya:
+
+Nama: ${d.nama}
+NIS: ${d.nis}
+Kelas: ${d.kelas}
+Tanggal: ${d.tanggal}
+
+Skor PG: ${pg.score}/100
+Skor Essay: ${es.score}/100
+NILAI TOTAL: ${total}
+
+Wassalamu'alaikum wr. wb.`;
+    window.location.href = `mailto:${EMAIL_GURU}?subject=${encodeURIComponent("Hasil Uji Formatif Pertemuan 5 — " + d.nama)}&body=${encodeURIComponent(body)}`;
+});
+
+/* ---- RESET ---- */
+document.getElementById("btnReset").addEventListener("click", function(){
+    document.querySelectorAll("input[type=radio]").forEach(r => r.checked = false);
+    document.querySelectorAll("textarea").forEach(t => t.value = "");
+    document.getElementById("dNama").value = ""; document.getElementById("dNis").value = ""; document.getElementById("dKelas").value = "";
+    document.getElementById("resultBox").style.display = "none";
+    hideMsg();
+    showOk("🔄 Form dikosongkan. Silakan isi kembali.");
+});
+
+// Isi tanggal otomatis
+document.getElementById("dTanggal").valueAsDate = new Date();
+</script>
+</body>
+</html>
